@@ -1,7 +1,7 @@
 # ROS 2 / Colcon
-/t3_m4/build/
-/t3_m4/install/
-/t3_m4/log/
+build/
+install/
+log/
 
 # C/C++ build artifacts
 *.o

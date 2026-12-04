@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+    <xacro:macro name="t3_m4_body">
+        <link name="base_link">
+            <xacro:mesh_visual filename="main_center_left.stl" xyz="0.0345 -0.61275 -0.3" rpy="0 0 -1.57079633" material="shell"/>
+            <xacro:mesh_visual filename="main_center_right.stl" xyz="0.0345 -0.61275 -0.3" rpy="0 0 -1.57079633" material="shell"/>
+            <xacro:mesh_visual filename="main_neck_swivel_post_short_with_ball.stl" xyz="0.0345 -0.61275 -0.3" rpy="0 0 -1.57079633" material="dark"/>
+            <xacro:mesh_visual filename="probe_connector.stl" xyz="0.0345 -0.61275 -0.3" rpy="0 0 -1.57079633" material="dark"/>
+            <xacro:mesh_visual filename="pipe_cannister_left_box.stl" xyz="0.5345 -0.61275 -0.3" rpy="0 0 -1.57079633" material="shell"/>
+            <xacro:mesh_visual filename="pipe_cannister_right_box.stl" xyz="0.5345 -0.61275 -0.3" rpy="0 0 -1.57079633" material="shell"/>
+            <xacro:mesh_visual filename="pipe_cannister_bottom_whole.stl" xyz="0.0345 -1.11275 -0.3" rpy="0 0 -1.57079633" material="dark"/>
+            <xacro:mesh_visual filename="piper_cannister_top.stl" xyz="0.0345 -1.11275 -0.3" rpy="0 0 -1.57079633" material="dark"/>
+            <xacro:mesh_visual filename="probe_pins_x3.stl" xyz="0.0345 -0.61275 -0.45266" rpy="0 0 -1.57079633" material="dark"/>
+        </link>
+        <link name="probe_back_link">
+            <xacro:mesh_visual filename="probe_back_hinge.stl" xyz="-0.125025 -0.5605 -0.42951" rpy="0 0 -1.57079633" material="dark"/>
+            <xacro:mesh_visual filename="probe_pins_x3.stl" xyz="-0.125025 -0.5605 -0.42951" rpy="0 0 -1.57079633" material="dark"/>
+        </link>
+        <xacro:revolute_joint name="probe_deploy_joint" parent="base_link" child="probe_back_link" xyz="0.159525 -0.05225 0.12951" axis="0 1 0" lower="0.00000000" upper="0.78539816" effort="1.0" velocity="1.0"/>
+        <link name="probe_top_link">
+            <xacro:mesh_visual filename="probe_top_hinge.stl" xyz="-0.125025 -0.5605 -0.58217" rpy="0 0 -1.57079633" material="dark"/>
+            <xacro:mesh_visual filename="probe_pins_x3.stl" xyz="-0.07703 -0.5605 -0.58217" rpy="0 0 -1.57079633" material="dark"/>
+        </link>
+        <joint name="probe_top_joint" type="revolute">
+            <parent link="probe_back_link"/>
+            <child link="probe_top_link"/>
+            <origin xyz="0 0 0.15266" rpy="0 0 0"/>
+            <axis xyz="0 1 0"/>
+            <limit lower="-0.78539816" upper="0.0" effort="1.0" velocity="1.0"/>
+            <mimic joint="probe_deploy_joint" multiplier="-1.0" offset="0.0"/>
+        </joint>
+        <link name="probe_front_link">
+            <xacro:mesh_visual filename="probe_front.stl" xyz="-0.17302 -0.5605 -0.58217" rpy="0 0 -1.57079633" material="dark"/>
+        </link>
+        <joint name="probe_front_joint" type="revolute">
+            <parent link="probe_top_link"/>
+            <child link="probe_front_link"/>
+            <origin xyz="0.047995 0 0" rpy="0 0 0"/>
+            <axis xyz="0 1 0"/>
+            <limit lower="-0.78539816" upper="0.0" effort="1.0" velocity="1.0"/>
+            <mimic joint="probe_deploy_joint" multiplier="-1.0" offset="0.0"/>
+        </joint>
+    </xacro:macro>
+</robot>
