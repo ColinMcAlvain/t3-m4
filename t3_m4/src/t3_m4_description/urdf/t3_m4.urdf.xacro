@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<robot name="t3_m4" xmlns:xacro="http://www.ros.org/wiki/xacro">
+    <xacro:include filename="common.xacro"/>
+    <xacro:include filename="body.xacro"/>
+    <xacro:include filename="head.xacro"/>
+    <xacro:include filename="front_legs.xacro"/>
+    <xacro:include filename="rear_legs.xacro"/>
+    <xacro:t3_m4_body/>
+    <xacro:t3_m4_head/>
+    <xacro:t3_m4_front_legs/>
+    <xacro:t3_m4_rear_legs/>
+</robot>

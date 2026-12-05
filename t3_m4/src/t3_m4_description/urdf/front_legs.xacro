@@ -1,0 +1,67 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+    <xacro:macro name="t3_m4_front_legs">
+        <link name="left_shoulder_link">
+            <xacro:mesh_visual filename="left_shoulder.stl" xyz="0.038 -1.3775 -0.538" rpy="0 0 -1.57079633" material="shell"/>
+            <xacro:mesh_visual filename="left_shoulder_spacer_and_connector.stl" xyz="0.038 -1.3775 -0.538" rpy="0 0 -1.57079633" material="dark"/>
+        </link>
+        <xacro:revolute_joint name="left_shoulder_joint" parent="base_link" child="left_shoulder_link" xyz="-0.0035 0.25975 0.23725" axis="0 1 0" lower="-0.34906585" upper="0.34906585" effort="1.0" velocity="1.0"/>
+        <link name="left_front_arm_link">
+            <xacro:mesh_visual filename="left_front_wheel_arm.stl" xyz="-0.018 -1.3775 -0.49575" rpy="0 0 -1.57079633" material="shell"/>
+        </link>
+        <xacro:revolute_joint name="left_front_arm_joint" parent="left_shoulder_link" child="left_front_arm_link" xyz="0.056 0 -0.04225" axis="0 1 0" lower="-0.52359878" upper="0.52359878" effort="1.0" velocity="1.0"/>
+        <link name="left_front_foot_link">
+            <xacro:mesh_visual filename="left_front_wheel_spacer.stl" xyz="-0.38845 -0.0928 -0.1538" rpy="0 0 -1.57079633" material="dark"/>
+            <xacro:mesh_visual filename="front_wheel_hubs_x4.stl" xyz="-0.38845 -1.3785 -0.1538" rpy="0 0 -1.57079633" material="shell"/>
+            <xacro:mesh_visual filename="front_wheel_hubs_x4.stl" xyz="-0.38845 -1.5085 -0.1538" rpy="0 0 -1.57079633" material="shell"/>
+        </link>
+        <xacro:revolute_joint name="left_front_foot_joint" parent="left_front_arm_link" child="left_front_foot_link" xyz="0.37045 0 -0.3412" axis="0 1 0" lower="-0.52359878" upper="0.52359878" effort="1.0" velocity="1.0"/>
+        <link name="left_front_wheel_a1_link">
+            <xacro:mesh_visual filename="wheel_x12.stl" xyz="-0.3479 -1.3125 -0.0602" rpy="0 0 -1.57079633" material="rubber"/>
+        </link>
+        <xacro:continuous_joint name="left_front_wheel_a1_joint" parent="left_front_foot_link" child="left_front_wheel_a1_link" xyz="-0.04055 0.065 -0.0936" axis="0 1 0" effort="1.0" velocity="1.0"/>
+        <link name="left_front_wheel_a2_link">
+            <xacro:mesh_visual filename="wheel_x12.stl" xyz="-0.3479 -1.3125 -0.0602" rpy="0 0 -1.57079633" material="rubber"/>
+        </link>
+        <xacro:continuous_joint name="left_front_wheel_a2_joint" parent="left_front_foot_link" child="left_front_wheel_a2_link" xyz="0.07445 0.065 -0.0936" axis="0 1 0" effort="1.0" velocity="1.0"/>
+        <link name="left_front_wheel_b1_link">
+            <xacro:mesh_visual filename="wheel_x12.stl" xyz="-0.3479 -1.3125 -0.0602" rpy="0 0 -1.57079633" material="rubber"/>
+        </link>
+        <xacro:continuous_joint name="left_front_wheel_b1_joint" parent="left_front_foot_link" child="left_front_wheel_b1_link" xyz="-0.04055 -0.065 -0.0936" axis="0 1 0" effort="1.0" velocity="1.0"/>
+        <link name="left_front_wheel_b2_link">
+            <xacro:mesh_visual filename="wheel_x12.stl" xyz="-0.3479 -1.3125 -0.0602" rpy="0 0 -1.57079633" material="rubber"/>
+        </link>
+        <xacro:continuous_joint name="left_front_wheel_b2_joint" parent="left_front_foot_link" child="left_front_wheel_b2_link" xyz="0.07445 -0.065 -0.0936" axis="0 1 0" effort="1.0" velocity="1.0"/>
+        <link name="right_shoulder_link">
+            <xacro:mesh_visual filename="right_shoulder.stl" xyz="0.038 -0.0928 -0.53725" rpy="0 0 -1.57079633" material="shell"/>
+            <xacro:mesh_visual filename="right_shoulder_connector.stl" xyz="0.038 -0.0928 -0.53725" rpy="0 0 -1.57079633" material="dark"/>
+        </link>
+        <xacro:revolute_joint name="right_shoulder_joint" parent="base_link" child="right_shoulder_link" xyz="-0.0035 -0.26025 0.23725" axis="0 1 0" lower="-0.34906585" upper="0.34906585" effort="1.0" velocity="1.0"/>
+        <link name="right_front_arm_link">
+            <xacro:mesh_visual filename="right_front_arm.stl" xyz="-0.018 -0.0928 -0.495" rpy="0 0 -1.57079633" material="shell"/>
+        </link>
+        <xacro:revolute_joint name="right_front_arm_joint" parent="right_shoulder_link" child="right_front_arm_link" xyz="0.056 0 -0.04225" axis="0 1 0" lower="-0.52359878" upper="0.52359878" effort="1.0" velocity="1.0"/>
+        <link name="right_front_foot_link">
+            <xacro:mesh_visual filename="right_front_wheel_spacer.stl" xyz="-0.38845 -0.0928 -0.1538" rpy="0 0 -1.57079633" material="dark"/>
+            <xacro:mesh_visual filename="front_wheel_hubs_x4.stl" xyz="-0.38845 -1.3785 -0.1538" rpy="0 0 -1.57079633" material="shell"/>
+            <xacro:mesh_visual filename="front_wheel_hubs_x4.stl" xyz="-0.38845 -1.5085 -0.1538" rpy="0 0 -1.57079633" material="shell"/>
+        </link>
+        <xacro:revolute_joint name="right_front_foot_joint" parent="right_front_arm_link" child="right_front_foot_link" xyz="0.37045 0 -0.3412" axis="0 1 0" lower="-0.52359878" upper="0.52359878" effort="1.0" velocity="1.0"/>
+        <link name="right_front_wheel_a1_link">
+            <xacro:mesh_visual filename="wheel_x12.stl" xyz="-0.3479 -1.3125 -0.0602" rpy="0 0 -1.57079633" material="rubber"/>
+        </link>
+        <xacro:continuous_joint name="right_front_wheel_a1_joint" parent="right_front_foot_link" child="right_front_wheel_a1_link" xyz="-0.04055 0.065 -0.0936" axis="0 1 0" effort="1.0" velocity="1.0"/>
+        <link name="right_front_wheel_a2_link">
+            <xacro:mesh_visual filename="wheel_x12.stl" xyz="-0.3479 -1.3125 -0.0602" rpy="0 0 -1.57079633" material="rubber"/>
+        </link>
+        <xacro:continuous_joint name="right_front_wheel_a2_joint" parent="right_front_foot_link" child="right_front_wheel_a2_link" xyz="0.07445 0.065 -0.0936" axis="0 1 0" effort="1.0" velocity="1.0"/>
+        <link name="right_front_wheel_b1_link">
+            <xacro:mesh_visual filename="wheel_x12.stl" xyz="-0.3479 -1.3125 -0.0602" rpy="0 0 -1.57079633" material="rubber"/>
+        </link>
+        <xacro:continuous_joint name="right_front_wheel_b1_joint" parent="right_front_foot_link" child="right_front_wheel_b1_link" xyz="-0.04055 -0.065 -0.0936" axis="0 1 0" effort="1.0" velocity="1.0"/>
+        <link name="right_front_wheel_b2_link">
+            <xacro:mesh_visual filename="wheel_x12.stl" xyz="-0.3479 -1.3125 -0.0602" rpy="0 0 -1.57079633" material="rubber"/>
+        </link>
+        <xacro:continuous_joint name="right_front_wheel_b2_joint" parent="right_front_foot_link" child="right_front_wheel_b2_link" xyz="0.07445 -0.065 -0.0936" axis="0 1 0" effort="1.0" velocity="1.0"/>
+    </xacro:macro>
+</robot>
