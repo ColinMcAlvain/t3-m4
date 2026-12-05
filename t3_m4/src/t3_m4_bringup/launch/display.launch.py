@@ -17,6 +17,12 @@ def generate_launch_description():
         value_type=str
     )
 
+    rviz_config = PathJoinSubstitution([
+        FindPackageShare('t3_m4_bringup'),
+        'config',
+        'display.rviz'
+    ])
+
     return LaunchDescription([
         Node(
             package='robot_state_publisher',
@@ -29,6 +35,7 @@ def generate_launch_description():
         ),
         Node(
             package='rviz2',
-            executable='rviz2'
+            executable='rviz2',
+            arguments=['-d', rviz_config]
         )
     ])
