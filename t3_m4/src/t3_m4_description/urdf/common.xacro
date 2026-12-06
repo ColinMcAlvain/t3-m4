@@ -45,4 +45,46 @@
             <limit effort="${effort}" velocity="${velocity}"/>
         </joint>
     </xacro:macro>
+
+    <xacro:macro name="collision_box" params="size xyz rpy">
+        <collision>
+            <origin xyz="${xyz}" rpy="${rpy}"/>
+            <geometry>
+                <box size="${size}"/>
+            </geometry>
+        </collision>
+    </xacro:macro>
+
+    <xacro:macro name="collision_cylinder" params="radius length xyz rpy">
+        <collision>
+            <origin xyz="${xyz}" rpy="${rpy}"/>
+            <geometry>
+                <cylinder radius="${radius}" length="${length}"/>
+            </geometry>
+        </collision>
+    </xacro:macro>
+
+    <xacro:macro name="collision_sphere" params="radius xyz rpy">
+        <collision>
+            <origin xyz="${xyz}" rpy="${rpy}"/>
+            <geometry>
+                <sphere radius="${radius}"/>
+            </geometry>
+        </collision>
+    </xacro:macro>
+
+    <xacro:macro name="inertial_properties" params="mass xyz rpy ixx ixy ixz iyy iyz izz">
+        <inertial>
+            <origin xyz="${xyz}" rpy="${rpy}"/>
+            <mass value="${mass}"/>
+            <inertia
+                ixx="${ixx}"
+                ixy="${ixy}"
+                ixz="${ixz}"
+                iyy="${iyy}"
+                iyz="${iyz}"
+                izz="${izz}"/>
+        </inertial>
+    </xacro:macro>
+
 </robot>
