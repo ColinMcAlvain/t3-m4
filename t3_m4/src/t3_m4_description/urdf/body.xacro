@@ -11,15 +11,30 @@
             <xacro:mesh_visual filename="pipe_cannister_bottom_whole.stl" xyz="0.0345 -1.11275 -0.3" rpy="0 0 -1.57079633" material="dark"/>
             <xacro:mesh_visual filename="piper_cannister_top.stl" xyz="0.0345 -1.11275 -0.3" rpy="0 0 -1.57079633" material="dark"/>
             <xacro:mesh_visual filename="probe_pins_x3.stl" xyz="0.0345 -0.61275 -0.45266" rpy="0 0 -1.57079633" material="dark"/>
+            <xacro:collision_box size="0.2953192458 0.3050000009 0.1058504804" xyz="-0.3285534456 -0.0002499988364 -0.2003738092" rpy="0 0 0"/>
+            <xacro:collision_box size="0.4183982846 0.3050000013 0.1058504804" xyz="-0.2691092669 -0.0002499990269 -0.09452332878" rpy="0 0 0"/>
+            <xacro:collision_box size="0.5285578458 0.3050000016 0.1058504804" xyz="-0.203205357 -0.000249999263 0.01132715162" rpy="0 0 0"/>
+            <xacro:collision_box size="0.6045498511 0.3050000018 0.1058504804" xyz="-0.1315816248 -0.0002499995531 0.117177632" rpy="0 0 0"/>
+            <xacro:collision_box size="0.5220397345 0.3050000015 0.1058504804" xyz="-0.09032656646 -0.0002499996674 0.2230281124" rpy="0 0 0"/>
+            <xacro:collision_box size="0.4563152233 0.3050000013 0.1058504804" xyz="-0.05746431085 -0.0002499997818 0.3288785928" rpy="0 0 0"/>
+            <xacro:collision_box size="0.1369999934 0.02000000042 0.06" xyz="0.1101933035 -0.05225000025 0.1245052185" rpy="0 0 0"/>
+            <xacro:collision_cylinder radius="0.0075" length="0.04" xyz="0.159525 -0.05225 0.12951" rpy="1.570796327 0 0"/>
+            <xacro:inertial_properties mass="23.98514854" xyz="-0.1671436966 0.009507179844 0.1030510952" rpy="0 0 0" ixx="0.9081733165" ixy="-0.003856116215" ixz="-0.4760687801" iyy="1.429851288" iyz="0.0163155315" izz="0.9296875167"/>
         </link>
         <link name="probe_back_link">
             <xacro:mesh_visual filename="probe_back_hinge.stl" xyz="-0.125025 -0.5605 -0.42951" rpy="0 0 -1.57079633" material="dark"/>
             <xacro:mesh_visual filename="probe_pins_x3.stl" xyz="-0.125025 -0.5605 -0.42951" rpy="0 0 -1.57079633" material="dark"/>
+            <xacro:collision_box size="0.03229472358 0.04 0.1842555542" xyz="-0.001172359957 -4.007205678e-10 0.07699259399" rpy="0 0 0"/>
+            <xacro:collision_cylinder radius="0.0075" length="0.04" xyz="0 0 0.15266" rpy="1.570796327 0 0"/>
+            <xacro:inertial_properties mass="0.06768279748" xyz="-0.0006827663479 -4.40551262e-09 0.08526674985" rpy="0 0 0" ixx="0.0001311339937" ixy="0" ixz="-3.620353914e-07" iyy="0.0001272161452" iyz="0" izz="1.245177979e-05"/>
         </link>
         <xacro:revolute_joint name="probe_deploy_joint" parent="base_link" child="probe_back_link" xyz="0.159525 -0.05225 0.12951" axis="0 1 0" lower="0.00000000" upper="1.57079633" effort="1.0" velocity="1.0"/>
         <link name="probe_top_link">
             <xacro:mesh_visual filename="probe_top_hinge.stl" xyz="-0.125025 -0.5605 -0.58217" rpy="0 0 -1.57079633" material="dark"/>
             <xacro:mesh_visual filename="probe_pins_x3.stl" xyz="-0.07703 -0.5605 -0.58217" rpy="0 0 -1.57079633" material="dark"/>
+            <xacro:collision_box size="0.08299999243 0.02000000027 0.055" xyz="0.023968307 -4.775389528e-10 0.007035200195" rpy="0 0 0"/>
+            <xacro:collision_cylinder radius="0.0075" length="0.04" xyz="0.048 0 0" rpy="1.570796327 0 0"/>
+            <xacro:inertial_properties mass="0.05349499446" xyz="0.02602580751 -4.70926876e-10 0.007035200207" rpy="0 0 0" ixx="1.41676301e-05" ixy="0" ixz="7.745795857e-07" iyy="3.790046875e-05" iyz="0" izz="2.821770577e-05"/>
         </link>
         <joint name="probe_top_joint" type="revolute">
             <parent link="probe_back_link"/>
@@ -30,6 +45,8 @@
         </joint>
         <link name="probe_front_link">
             <xacro:mesh_visual filename="probe_front.stl" xyz="-0.17302 -0.5605 -0.58217" rpy="0 0 -1.57079633" material="dark"/>
+            <xacro:collision_box size="0.03464102179 0.04 0.2172999878" xyz="6.464229939e-05 -5.547541315e-10 -0.0921896228" rpy="0 0 0"/>
+            <xacro:inertial_properties mass="0.1275381996" xyz="6.464311894e-05 -5.547541662e-10 -0.07933490322" rpy="0 0 0" ixx="0.0004067850955" ixy="0" ixz="0" iyy="0.0004067655851" iyz="0" izz="2.012126141e-05"/>
         </link>
         <joint name="probe_front_joint" type="revolute">
             <parent link="probe_top_link"/>

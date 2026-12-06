@@ -4,63 +4,105 @@
         <link name="left_shoulder_link">
             <xacro:mesh_visual filename="left_shoulder.stl" xyz="0.038 -1.3775 -0.538" rpy="0 0 -1.57079633" material="shell"/>
             <xacro:mesh_visual filename="left_shoulder_spacer_and_connector.stl" xyz="0.038 -1.3775 -0.538" rpy="0 0 -1.57079633" material="dark"/>
+            <xacro:collision_cylinder radius="0.129" length="0.136" xyz="0 0.0363 0" rpy="1.570796327 0 0"/>
+            <xacro:collision_cylinder radius="0.056" length="0.225" xyz="0 -0.075 0" rpy="1.570796327 0 0"/>
+            <xacro:inertial_properties mass="3.959402423" xyz="-0.000192491405 0.002492648306 0.0001240683776" rpy="0 0 0" ixx="0.02718376683" ixy="-4.388670387e-05" ixz="-3.174725924e-06" iyy="0.02210851194" iyz="3.208682039e-05" izz="0.02718295356"/>
         </link>
         <xacro:revolute_joint name="left_shoulder_joint" parent="base_link" child="left_shoulder_link" xyz="-0.0035 0.25975 0.23725" axis="0 1 0" lower="-0.34906585" upper="0.34906585" effort="1.0" velocity="1.0"/>
         <link name="left_front_arm_link">
             <xacro:mesh_visual filename="left_front_wheel_arm.stl" xyz="-0.018 -1.3775 -0.49575" rpy="0 0 -1.57079633" material="shell"/>
+            <xacro:collision_box size="0.544981922 0.05500000119 0.1374558675" xyz="0.1968177098 -6.260324481e-10 -0.1843155893" rpy="0 0.7443196198 0"/>
+            <xacro:inertial_properties mass="1.143560393" xyz="0.1797889782 -0.0001516239739 -0.1683122268" rpy="0 0 0" ixx="0.01075175315" ixy="5.161551255e-07" ixz="0.009746839824" iyy="0.02293440534" iyz="3.499135227e-07" izz="0.01267551113"/>
         </link>
         <xacro:revolute_joint name="left_front_arm_joint" parent="left_shoulder_link" child="left_front_arm_link" xyz="0.056 0 -0.04225" axis="0 1 0" lower="-0.52359878" upper="0.52359878" effort="1.0" velocity="1.0"/>
         <link name="left_front_foot_link">
             <xacro:mesh_visual filename="left_front_wheel_spacer.stl" xyz="-0.38845 -0.0928 -0.1538" rpy="0 0 -1.57079633" material="dark"/>
             <xacro:mesh_visual filename="front_wheel_hubs_x4.stl" xyz="-0.38845 -1.3785 -0.1538" rpy="0 0 -1.57079633" material="shell"/>
             <xacro:mesh_visual filename="front_wheel_hubs_x4.stl" xyz="-0.38845 -1.5085 -0.1538" rpy="0 0 -1.57079633" material="shell"/>
+            <xacro:collision_box size="0.1557039335 0.05500000051 0.1493762309" xyz="0.004381348883 -2.973656194e-06 -0.009397672156" rpy="0 -0.53 0"/>
+            <xacro:collision_box size="0.3246563921 0.07500000104 0.06486176046" xyz="0.01708112266 0.0649999987 -0.09136911977" rpy="0 0 0"/>
+            <xacro:collision_box size="0.3046425324 0.07500000098 0.06486176046" xyz="-0.010737616 0.06499999879 -0.02650735931" rpy="0 0 0"/>
+            <xacro:collision_box size="0.2085120681 0.07500000067 0.06486176046" xyz="-0.03402033119 0.06499999886 0.03835440114" rpy="0 0 0"/>
+            <xacro:collision_box size="0.3246563921 0.07500000104 0.06486176046" xyz="0.01708112266 -0.0650000013 -0.09136911977" rpy="0 0 0"/>
+            <xacro:collision_box size="0.3046425324 0.07500000098 0.06486176046" xyz="-0.010737616 -0.06500000121 -0.02650735931" rpy="0 0 0"/>
+            <xacro:collision_box size="0.2085120681 0.07500000067 0.06486176046" xyz="-0.03402033119 -0.06500000114 0.03835440114" rpy="0 0 0"/>
+            <xacro:inertial_properties mass="2.789080354" xyz="-0.01563232069 -0.0002066455556 -0.02826556895" rpy="0 0 0" ixx="0.01858725197" ixy="2.891698306e-05" ixz="0.003298190977" iyy="0.02514931808" iyz="1.24679761e-05" izz="0.02973374308"/>
         </link>
         <xacro:revolute_joint name="left_front_foot_joint" parent="left_front_arm_link" child="left_front_foot_link" xyz="0.37045 0 -0.3412" axis="0 1 0" lower="-0.52359878" upper="0.52359878" effort="1.0" velocity="1.0"/>
         <link name="left_front_wheel_a1_link">
             <xacro:mesh_visual filename="wheel_x12.stl" xyz="-0.3479 -1.3125 -0.0602" rpy="0 0 -1.57079633" material="rubber"/>
+            <xacro:collision_cylinder radius="0.04" length="0.04" xyz="0 0 0" rpy="1.570796327 0 0"/>
+            <xacro:inertial_properties mass="0.1252686571" xyz="-2.137274811e-06 -1.115048626e-09 4.793349493e-05" rpy="0 0 0" ixx="8.71456929e-05" ixy="0" ixz="0" iyy="0.0001408864047" iyz="0" izz="8.714568702e-05"/>
         </link>
         <xacro:continuous_joint name="left_front_wheel_a1_joint" parent="left_front_foot_link" child="left_front_wheel_a1_link" xyz="-0.04055 0.065 -0.0936" axis="0 1 0" effort="1.0" velocity="1.0"/>
         <link name="left_front_wheel_a2_link">
             <xacro:mesh_visual filename="wheel_x12.stl" xyz="-0.3479 -1.3125 -0.0602" rpy="0 0 -1.57079633" material="rubber"/>
+            <xacro:collision_cylinder radius="0.04" length="0.04" xyz="0 0 0" rpy="1.570796327 0 0"/>
+            <xacro:inertial_properties mass="0.1252686571" xyz="-2.137274811e-06 -1.115048626e-09 4.793349493e-05" rpy="0 0 0" ixx="8.71456929e-05" ixy="0" ixz="0" iyy="0.0001408864047" iyz="0" izz="8.714568702e-05"/>
         </link>
         <xacro:continuous_joint name="left_front_wheel_a2_joint" parent="left_front_foot_link" child="left_front_wheel_a2_link" xyz="0.07445 0.065 -0.0936" axis="0 1 0" effort="1.0" velocity="1.0"/>
         <link name="left_front_wheel_b1_link">
             <xacro:mesh_visual filename="wheel_x12.stl" xyz="-0.3479 -1.3125 -0.0602" rpy="0 0 -1.57079633" material="rubber"/>
+            <xacro:collision_cylinder radius="0.04" length="0.04" xyz="0 0 0" rpy="1.570796327 0 0"/>
+            <xacro:inertial_properties mass="0.1252686571" xyz="-2.137274811e-06 -1.115048626e-09 4.793349493e-05" rpy="0 0 0" ixx="8.71456929e-05" ixy="0" ixz="0" iyy="0.0001408864047" iyz="0" izz="8.714568702e-05"/>
         </link>
         <xacro:continuous_joint name="left_front_wheel_b1_joint" parent="left_front_foot_link" child="left_front_wheel_b1_link" xyz="-0.04055 -0.065 -0.0936" axis="0 1 0" effort="1.0" velocity="1.0"/>
         <link name="left_front_wheel_b2_link">
             <xacro:mesh_visual filename="wheel_x12.stl" xyz="-0.3479 -1.3125 -0.0602" rpy="0 0 -1.57079633" material="rubber"/>
+            <xacro:collision_cylinder radius="0.04" length="0.04" xyz="0 0 0" rpy="1.570796327 0 0"/>
+            <xacro:inertial_properties mass="0.1252686571" xyz="-2.137274811e-06 -1.115048626e-09 4.793349493e-05" rpy="0 0 0" ixx="8.71456929e-05" ixy="0" ixz="0" iyy="0.0001408864047" iyz="0" izz="8.714568702e-05"/>
         </link>
         <xacro:continuous_joint name="left_front_wheel_b2_joint" parent="left_front_foot_link" child="left_front_wheel_b2_link" xyz="0.07445 -0.065 -0.0936" axis="0 1 0" effort="1.0" velocity="1.0"/>
         <link name="right_shoulder_link">
             <xacro:mesh_visual filename="right_shoulder.stl" xyz="0.038 -0.0928 -0.53725" rpy="0 0 -1.57079633" material="shell"/>
             <xacro:mesh_visual filename="right_shoulder_connector.stl" xyz="0.038 -0.0928 -0.53725" rpy="0 0 -1.57079633" material="dark"/>
+            <xacro:collision_cylinder radius="0.129" length="0.136" xyz="0 -0.0363 0" rpy="1.570796327 0 0"/>
+            <xacro:collision_cylinder radius="0.056" length="0.225" xyz="0 0.075 0" rpy="1.570796327 0 0"/>
+            <xacro:inertial_properties mass="3.959402504" xyz="-0.0001924953905 -0.002495625492 0.0001162787207" rpy="0 0 0" ixx="0.02718376825" ixy="4.388671213e-05" ixz="-3.174600879e-06" iyy="0.02210851004" iyz="-3.208720895e-05" izz="0.027182956"/>
         </link>
         <xacro:revolute_joint name="right_shoulder_joint" parent="base_link" child="right_shoulder_link" xyz="-0.0035 -0.26025 0.23725" axis="0 1 0" lower="-0.34906585" upper="0.34906585" effort="1.0" velocity="1.0"/>
         <link name="right_front_arm_link">
             <xacro:mesh_visual filename="right_front_arm.stl" xyz="-0.018 -0.0928 -0.495" rpy="0 0 -1.57079633" material="shell"/>
+            <xacro:collision_box size="0.5449819013 0.05500000119 0.1374558563" xyz="0.1968177095 -2.973038142e-06 -0.1843233825" rpy="0 0.7443196198 0"/>
+            <xacro:inertial_properties mass="1.14356034" xyz="0.1797889815 0.0001486499259 -0.1683200286" rpy="0 0 0" ixx="0.01075175244" ixy="-5.16080778e-07" ixz="0.009746839598" iyy="0.02293440447" iyz="-3.499680038e-07" izz="0.01267551093"/>
         </link>
         <xacro:revolute_joint name="right_front_arm_joint" parent="right_shoulder_link" child="right_front_arm_link" xyz="0.056 0 -0.04225" axis="0 1 0" lower="-0.52359878" upper="0.52359878" effort="1.0" velocity="1.0"/>
         <link name="right_front_foot_link">
             <xacro:mesh_visual filename="right_front_wheel_spacer.stl" xyz="-0.38845 -0.0928 -0.1538" rpy="0 0 -1.57079633" material="dark"/>
             <xacro:mesh_visual filename="front_wheel_hubs_x4.stl" xyz="-0.38845 -1.3785 -0.1538" rpy="0 0 -1.57079633" material="shell"/>
             <xacro:mesh_visual filename="front_wheel_hubs_x4.stl" xyz="-0.38845 -1.5085 -0.1538" rpy="0 0 -1.57079633" material="shell"/>
+            <xacro:collision_box size="0.1557039335 0.05500000051 0.1493762309" xyz="0.004381348883 -2.973656194e-06 -0.009397672156" rpy="0 -0.53 0"/>
+            <xacro:collision_box size="0.3246563921 0.07500000104 0.06486176046" xyz="0.01708112266 0.0649999987 -0.09136911977" rpy="0 0 0"/>
+            <xacro:collision_box size="0.3046425324 0.07500000098 0.06486176046" xyz="-0.010737616 0.06499999879 -0.02650735931" rpy="0 0 0"/>
+            <xacro:collision_box size="0.2085120681 0.07500000067 0.06486176046" xyz="-0.03402033119 0.06499999886 0.03835440114" rpy="0 0 0"/>
+            <xacro:collision_box size="0.3246563921 0.07500000104 0.06486176046" xyz="0.01708112266 -0.0650000013 -0.09136911977" rpy="0 0 0"/>
+            <xacro:collision_box size="0.3046425324 0.07500000098 0.06486176046" xyz="-0.010737616 -0.06500000121 -0.02650735931" rpy="0 0 0"/>
+            <xacro:collision_box size="0.2085120681 0.07500000067 0.06486176046" xyz="-0.03402033119 -0.06500000114 0.03835440114" rpy="0 0 0"/>
+            <xacro:inertial_properties mass="2.789128572" xyz="-0.01561009654 -0.000206598827 -0.02826254268" rpy="0 0 0" ixx="0.01858485866" ixy="2.874922593e-05" ixz="0.00330053618" iyy="0.02514910157" iyz="1.244499284e-05" izz="0.02973658397"/>
         </link>
         <xacro:revolute_joint name="right_front_foot_joint" parent="right_front_arm_link" child="right_front_foot_link" xyz="0.37045 0 -0.3412" axis="0 1 0" lower="-0.52359878" upper="0.52359878" effort="1.0" velocity="1.0"/>
         <link name="right_front_wheel_a1_link">
             <xacro:mesh_visual filename="wheel_x12.stl" xyz="-0.3479 -1.3125 -0.0602" rpy="0 0 -1.57079633" material="rubber"/>
+            <xacro:collision_cylinder radius="0.04" length="0.04" xyz="0 0 0" rpy="1.570796327 0 0"/>
+            <xacro:inertial_properties mass="0.1252686571" xyz="-2.137274811e-06 -1.115048626e-09 4.793349493e-05" rpy="0 0 0" ixx="8.71456929e-05" ixy="0" ixz="0" iyy="0.0001408864047" iyz="0" izz="8.714568702e-05"/>
         </link>
         <xacro:continuous_joint name="right_front_wheel_a1_joint" parent="right_front_foot_link" child="right_front_wheel_a1_link" xyz="-0.04055 0.065 -0.0936" axis="0 1 0" effort="1.0" velocity="1.0"/>
         <link name="right_front_wheel_a2_link">
             <xacro:mesh_visual filename="wheel_x12.stl" xyz="-0.3479 -1.3125 -0.0602" rpy="0 0 -1.57079633" material="rubber"/>
+            <xacro:collision_cylinder radius="0.04" length="0.04" xyz="0 0 0" rpy="1.570796327 0 0"/>
+            <xacro:inertial_properties mass="0.1252686571" xyz="-2.137274811e-06 -1.115048626e-09 4.793349493e-05" rpy="0 0 0" ixx="8.71456929e-05" ixy="0" ixz="0" iyy="0.0001408864047" iyz="0" izz="8.714568702e-05"/>
         </link>
         <xacro:continuous_joint name="right_front_wheel_a2_joint" parent="right_front_foot_link" child="right_front_wheel_a2_link" xyz="0.07445 0.065 -0.0936" axis="0 1 0" effort="1.0" velocity="1.0"/>
         <link name="right_front_wheel_b1_link">
             <xacro:mesh_visual filename="wheel_x12.stl" xyz="-0.3479 -1.3125 -0.0602" rpy="0 0 -1.57079633" material="rubber"/>
+            <xacro:collision_cylinder radius="0.04" length="0.04" xyz="0 0 0" rpy="1.570796327 0 0"/>
+            <xacro:inertial_properties mass="0.1252686571" xyz="-2.137274811e-06 -1.115048626e-09 4.793349493e-05" rpy="0 0 0" ixx="8.71456929e-05" ixy="0" ixz="0" iyy="0.0001408864047" iyz="0" izz="8.714568702e-05"/>
         </link>
         <xacro:continuous_joint name="right_front_wheel_b1_joint" parent="right_front_foot_link" child="right_front_wheel_b1_link" xyz="-0.04055 -0.065 -0.0936" axis="0 1 0" effort="1.0" velocity="1.0"/>
         <link name="right_front_wheel_b2_link">
             <xacro:mesh_visual filename="wheel_x12.stl" xyz="-0.3479 -1.3125 -0.0602" rpy="0 0 -1.57079633" material="rubber"/>
+            <xacro:collision_cylinder radius="0.04" length="0.04" xyz="0 0 0" rpy="1.570796327 0 0"/>
+            <xacro:inertial_properties mass="0.1252686571" xyz="-2.137274811e-06 -1.115048626e-09 4.793349493e-05" rpy="0 0 0" ixx="8.71456929e-05" ixy="0" ixz="0" iyy="0.0001408864047" iyz="0" izz="8.714568702e-05"/>
         </link>
         <xacro:continuous_joint name="right_front_wheel_b2_joint" parent="right_front_foot_link" child="right_front_wheel_b2_link" xyz="0.07445 -0.065 -0.0936" axis="0 1 0" effort="1.0" velocity="1.0"/>
     </xacro:macro>
