@@ -7,12 +7,13 @@ setup(
     data_files=[
         ('share/ament_index/resource_index/packages', ['resource/t3_m4_control']),
         ('share/t3_m4_control', ['package.xml']),
+        ('share/t3_m4_control/config', ['config/controllers.yaml']),
     ],
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='TODO',
     maintainer_email='todo@todo.todo',
-    description='RViz-only kinematic deployment and articulation prototype.',
+    description='T3-M4 articulation and controller configuration.',
     license='TODO',
     entry_points={'console_scripts': [
         'articulation_gui = t3_m4_control.articulation_gui:main',

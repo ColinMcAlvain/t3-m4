@@ -3,9 +3,19 @@ import os
 from ament_index_python.packages import get_package_share_directory
 
 from launch import LaunchDescription
-from launch.actions import IncludeLaunchDescription, AppendEnvironmentVariable
+from launch.actions import (
+    IncludeLaunchDescription,
+    AppendEnvironmentVariable,
+    DeclareLaunchArgument,
+    RegisterEventHandler,
+    LogInfo,
+    EmitEvent
+)
+from launch.conditions import IfCondition
+from launch.event_handlers import OnProcessExit
+from launch.events import Shutdown
 from launch.launch_description_sources import PythonLaunchDescriptionSource
-from launch.substitutions import Command
+from launch.substitutions import Command, LaunchConfiguration
 
 from launch_ros.actions import Node
 from launch_ros.parameter_descriptions import ParameterValue
@@ -16,6 +26,22 @@ def generate_launch_description():
     description_pkg = get_package_share_directory('t3_m4_description')
     gazebo_pkg = get_package_share_directory('t3_m4_gazebo')
     ros_gz_sim_pkg = get_package_share_directory('ros_gz_sim')
+    control_pkg = get_package_share_directory('t3_m4_control')
+    bringup_pkg = get_package_share_directory('t3_m4_bringup')
+
+    rviz_config = os.path.join(bringup_pkg, 'config', 'display.rviz')
+
+    rviz_arg = DeclareLaunchArgument(
+        'rviz',
+        default_value='true',
+        description='Launch RViz alongside Gazebo'
+    )
+
+    gui_arg = DeclareLaunchArgument(
+        'gui',
+        default_value='true',
+        description='Launch the T3-M4 articulation controls'
+    )
 
     xacro_file = os.path.join(
         description_pkg, 'urdf', 't3_m4.urdf.xacro'
@@ -29,13 +55,21 @@ def generate_launch_description():
         gazebo_pkg, 'config', 'bridge.yaml'
     )
 
+    controllers_file = os.path.join(
+        control_pkg, 'config', 'controllers.yaml'
+    )
+
     resource_path = AppendEnvironmentVariable(
         name='GZ_SIM_RESOURCE_PATH',
         value=os.path.dirname(description_pkg)
     )
 
     robot_description = ParameterValue(
-        Command(['xacro ', xacro_file]),
+        Command([
+            'xacro ', xacro_file,
+            ' enable_ros2_control:=true',
+            ' controllers_file:=', controllers_file
+        ]),
         value_type=str
     )
 
@@ -46,7 +80,7 @@ def generate_launch_description():
             )
         ),
         launch_arguments={
-            'gz_args': world_file,
+            'gz_args': ['-r ', world_file],
             'on_exit_shutdown': 'true'
         }.items()
     )
@@ -82,10 +116,80 @@ def generate_launch_description():
         }]
     )
 
+    controller_spawner = Node(
+        package='controller_manager',
+        executable='spawner',
+        output='screen',
+        arguments=[
+            'joint_state_broadcaster',
+            'joint_trajectory_controller',
+            'wheel_velocity_controller',
+            '--controller-manager', '/controller_manager',
+            '--param-file', controllers_file,
+            '--controller-manager-timeout', '60',
+            '--switch-timeout', '60',
+            '--service-call-timeout', '60',
+            '--activate-as-group'
+        ]
+    )
+
+    rviz = Node(
+        package='rviz2',
+        executable='rviz2',
+        output='screen',
+        arguments=['-d', rviz_config],
+        parameters=[{'use_sim_time': True}],
+        condition=IfCondition(LaunchConfiguration('rviz'))
+    )
+
+    articulation_gui = Node(
+        package='t3_m4_control',
+        executable='articulation_gui',
+        output='screen',
+        parameters=[{
+            'robot_description': robot_description,
+            'simulation_mode': True,
+            'controllers_file': controllers_file,
+            'use_sim_time': True
+        }],
+        condition=IfCondition(LaunchConfiguration('gui'))
+    )
+
+    def on_spawn_exit(event, context):
+        if event.returncode != 0:
+            return [
+                LogInfo(msg='T3-M4 spawn failed; controllers will not start.'),
+                EmitEvent(event=Shutdown(reason='Robot spawn failed'))
+            ]
+        return [controller_spawner]
+
+    start_controllers = RegisterEventHandler(
+        OnProcessExit(
+            target_action=spawn_robot,
+            on_exit=on_spawn_exit
+        )
+    )
+
+    def on_controllers_exit(event, context):
+        if event.returncode != 0:
+            return [LogInfo(msg='Controller activation failed; RViz and articulation GUI will not start.')]
+        return [rviz, articulation_gui]
+
+    start_rviz = RegisterEventHandler(
+        OnProcessExit(
+            target_action=controller_spawner,
+            on_exit=on_controllers_exit
+        )
+    )
+
     return LaunchDescription([
+        rviz_arg,
+        gui_arg,
         resource_path,
         gazebo,
         robot_state_publisher,
-        spawn_robot,
-        bridge
+        bridge,
+        start_controllers,
+        start_rviz,
+        spawn_robot
     ])

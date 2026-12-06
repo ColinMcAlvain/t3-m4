@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+    <xacro:macro name="t3_m4_joint_interface" params="name command">
+        <joint name="${name}">
+            <command_interface name="${command}"/>
+            <state_interface name="position">
+                <param name="initial_value">0.0</param>
+            </state_interface>
+            <state_interface name="velocity"/>
+            <state_interface name="effort"/>
+        </joint>
+    </xacro:macro>
+
+    <xacro:macro name="t3_m4_ros2_control" params="controllers_file">
+        <ros2_control name="GazeboSimSystem" type="system">
+            <hardware>
+                <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+            </hardware>
+
+            <xacro:t3_m4_joint_interface name="probe_deploy_joint" command="position"/>
+            <xacro:t3_m4_joint_interface name="probe_top_joint" command="position"/>
+            <xacro:t3_m4_joint_interface name="probe_front_joint" command="position"/>
+
+            <xacro:t3_m4_joint_interface name="neck_joint" command="position"/>
+            <xacro:t3_m4_joint_interface name="head_joint" command="position"/>
+            <xacro:t3_m4_joint_interface name="large_eye_joint" command="position"/>
+            <xacro:t3_m4_joint_interface name="popup_deploy_joint" command="position"/>
+            <xacro:t3_m4_joint_interface name="popup_electric_joint" command="position"/>
+            <xacro:t3_m4_joint_interface name="popup_plate_joint" command="position"/>
+
+            <xacro:t3_m4_joint_interface name="left_shoulder_joint" command="position"/>
+            <xacro:t3_m4_joint_interface name="left_front_arm_joint" command="position"/>
+            <xacro:t3_m4_joint_interface name="left_front_foot_joint" command="position"/>
+            <xacro:t3_m4_joint_interface name="left_front_wheel_a1_joint" command="velocity"/>
+            <xacro:t3_m4_joint_interface name="left_front_wheel_a2_joint" command="velocity"/>
+            <xacro:t3_m4_joint_interface name="left_front_wheel_b1_joint" command="velocity"/>
+            <xacro:t3_m4_joint_interface name="left_front_wheel_b2_joint" command="velocity"/>
+            <xacro:t3_m4_joint_interface name="right_shoulder_joint" command="position"/>
+            <xacro:t3_m4_joint_interface name="right_front_arm_joint" command="position"/>
+            <xacro:t3_m4_joint_interface name="right_front_foot_joint" command="position"/>
+            <xacro:t3_m4_joint_interface name="right_front_wheel_a1_joint" command="velocity"/>
+            <xacro:t3_m4_joint_interface name="right_front_wheel_a2_joint" command="velocity"/>
+            <xacro:t3_m4_joint_interface name="right_front_wheel_b1_joint" command="velocity"/>
+            <xacro:t3_m4_joint_interface name="right_front_wheel_b2_joint" command="velocity"/>
+
+            <xacro:t3_m4_joint_interface name="left_rear_foot_joint" command="position"/>
+            <xacro:t3_m4_joint_interface name="left_rear_wheel_1_joint" command="velocity"/>
+            <xacro:t3_m4_joint_interface name="left_rear_wheel_2_joint" command="velocity"/>
+            <xacro:t3_m4_joint_interface name="right_rear_foot_joint" command="position"/>
+            <xacro:t3_m4_joint_interface name="right_rear_wheel_1_joint" command="velocity"/>
+            <xacro:t3_m4_joint_interface name="right_rear_wheel_2_joint" command="velocity"/>
+        </ros2_control>
+
+        <gazebo>
+            <plugin filename="libgz_ros2_control-system.so" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+                <parameters>${controllers_file}</parameters>
+                <hold_joints>true</hold_joints>
+            </plugin>
+        </gazebo>
+    </xacro:macro>
+</robot>

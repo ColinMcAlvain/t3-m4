@@ -7,6 +7,9 @@ import xml.etree.ElementTree as ET
 import rclpy
 from rclpy.node import Node
 from sensor_msgs.msg import JointState
+from std_msgs.msg import Float64MultiArray
+from trajectory_msgs.msg import JointTrajectory, JointTrajectoryPoint
+from rclpy.qos import qos_profile_sensor_data
 
 
 MECHANISMS = {
@@ -72,7 +75,10 @@ def interpolate(start, goal, fraction):
 class ArticulationNode(Node):
     def __init__(self):
         super().__init__('articulation_gui')
+        self.simulation_mode = self.declare_parameter('simulation_mode', False).value
+        controllers_file = self.declare_parameter('controllers_file', '').value
         description = self.declare_parameter('robot_description', '').value
+        self.continuous_joints = set()
         self.limits = {}
         self.positions = {}
         for joint in ET.fromstring(description).findall('joint'):
@@ -82,6 +88,8 @@ class ArticulationNode(Node):
             if joint.find('mimic') is not None:
                 raise ValueError('This prototype expects the V6 independent joints.')
             name = joint.attrib['name']
+            if kind == 'continuous':
+                self.continuous_joints.add(name)
             limit = joint.find('limit')
             low = -math.pi if kind == 'continuous' else float(limit.attrib['lower'])
             high = math.pi if kind == 'continuous' else float(limit.attrib['upper'])
@@ -90,7 +98,87 @@ class ArticulationNode(Node):
                 raise ValueError(f'Invalid velocity for {name}')
             self.limits[name] = (low, high, velocity)
             self.positions[name] = min(high, max(low, 0.0))
-        self.publisher = self.create_publisher(JointState, '/joint_states', 10)
+        if self.simulation_mode:
+            import yaml
+
+            with open(controllers_file, encoding='utf-8') as stream:
+                config = yaml.safe_load(stream)
+            self.position_joints = tuple(config['joint_trajectory_controller']['ros__parameters']['joints'])
+            self.wheel_joints = tuple(config['wheel_velocity_controller']['ros__parameters']['joints'])
+            configured = self.position_joints + self.wheel_joints
+            if len(set(configured)) != len(configured) or set(configured) != set(self.limits):
+                raise ValueError('Controller joint lists do not match the robot description')
+            if not set(self.wheel_joints) <= self.continuous_joints:
+                raise ValueError('Wheel controller contains a non-continuous joint')
+            self.positions = {name: self.positions[name] for name in self.position_joints}
+            self.feedback_positions = {}
+            self.feedback_velocities = {}
+            self.feedback_efforts = {}
+            self.last_feedback_wall = None
+            self.trajectory_pub = self.create_publisher(
+                JointTrajectory, '/joint_trajectory_controller/joint_trajectory', 10)
+            self.wheel_pub = self.create_publisher(
+                Float64MultiArray, '/wheel_velocity_controller/commands', 10)
+            self.feedback_sub = self.create_subscription(
+                JointState, '/joint_states', self.receive_feedback, qos_profile_sensor_data)
+        else:
+            self.publisher = self.create_publisher(JointState, '/joint_states', 10)
+
+    def receive_feedback(self, message):
+        self.last_feedback_wall = time.monotonic()
+        for values, destination in ((message.position, self.feedback_positions),
+                                    (message.velocity, self.feedback_velocities),
+                                    (message.effort, self.feedback_efforts)):
+            for name, value in zip(message.name, values):
+                if name in self.limits and math.isfinite(value):
+                    destination[name] = value
+        for name in self.position_joints:
+            if name in self.feedback_positions:
+                value = self.feedback_positions[name]
+                if name in self.continuous_joints:
+                    value = math.remainder(value, 2.0 * math.pi)
+                self.positions[name] = value
+
+    def ready(self):
+        return (all(name in self.feedback_positions for name in self.position_joints + self.wheel_joints)
+                and self.trajectory_pub.get_subscription_count() > 0
+                and self.wheel_pub.get_subscription_count() > 0)
+
+    def position_error(self, name, target):
+        error = target - self.positions[name]
+        if name in self.continuous_joints:
+            error = math.remainder(error, 2.0 * math.pi)
+        return error
+
+    def send_trajectory(self, targets, minimum_duration=0.5):
+        if self.trajectory_pub.get_subscription_count() == 0:
+            return None
+        duration = max(minimum_duration, max(
+            1.5 * abs(self.position_error(name, targets[name])) / self.limits[name][2]
+            for name in self.position_joints))
+        point = JointTrajectoryPoint()
+        point.positions = [float(targets[name]) for name in self.position_joints]
+        point.velocities = [0.0] * len(self.position_joints)
+        nanoseconds = math.ceil(duration * 1e9)
+        point.time_from_start.sec = nanoseconds // 1000000000
+        point.time_from_start.nanosec = nanoseconds % 1000000000
+        message = JointTrajectory()
+        message.joint_names = list(self.position_joints)
+        message.points = [point]
+        self.trajectory_pub.publish(message)
+        return nanoseconds / 1e9
+
+    def send_wheel_velocities(self, velocities):
+        if self.wheel_pub.get_subscription_count() == 0:
+            return False
+        message = Float64MultiArray()
+        message.data = [float(min(self.limits[name][2], max(-self.limits[name][2], velocities[name])))
+                        for name in self.wheel_joints]
+        self.wheel_pub.publish(message)
+        return True
+
+    def stop_wheels(self):
+        return self.send_wheel_velocities({name: 0.0 for name in self.wheel_joints})
 
     def publish_positions(self):
         message = JointState()
@@ -111,8 +199,10 @@ class ArticulationGUI:
         self.pending_pose = None
         self.pose_buttons = []
         self.mechanism_joints = set()
-        root.title('T3-M4 | Kinematic controls (RViz only)')
-        ttk.Label(root, text='Visualization only — collision checking is not implemented.').pack(padx=8, pady=5)
+        root.title('T3-M4 | Gazebo controls' if node.simulation_mode else 'T3-M4 | Kinematic controls (RViz only)')
+        banner = ('Gazebo simulation — sliders command targets; actual feedback is shown separately.'
+                  if node.simulation_mode else 'Visualization only — collision checking is not implemented.')
+        ttk.Label(root, text=banner).pack(padx=8, pady=5)
         controls = ttk.Frame(root, padding=8)
         controls.pack(fill='x')
         self.center_button = ttk.Button(controls, text='Center', command=self.center)
@@ -126,6 +216,7 @@ class ArticulationGUI:
             button.pack(side='left', expand=True, fill='x', padx=2)
             self.pose_buttons.append(button)
         tabs = ttk.Notebook(root)
+        self.tabs = tabs
         tabs.pack(fill='both', expand=True, padx=8, pady=5)
         mechanism_joints = self.mechanism_joints
         for name, angles in MECHANISMS.items():
@@ -320,6 +411,358 @@ class ArticulationGUI:
         self.root.after(33, self.update)
 
 
+
+class SimulationArticulationGUI(ArticulationGUI):
+    def __init__(self, root, node):
+        self.queue = []
+        self.active_motion = None
+        self.last_command = 0.0
+        self.last_feedback_display = 0.0
+        self.targets = {name: self.clamp(name, value, node) for name, value in node.positions.items()}
+        super().__init__(root, node)
+        self.drive_direction = None
+        self.wheel_groups = {
+            side: tuple(name for name in node.wheel_joints if name.startswith(side + "_"))
+            for side in ("left", "right")
+        }
+        if (not all(self.wheel_groups.values()) or
+                set(self.wheel_groups["left"] + self.wheel_groups["right"]) != set(node.wheel_joints)):
+            raise ValueError("Wheel joints must belong to a left or right drive group")
+        self.last_wheel_command = None
+        self.last_wheel_send = 0.0
+        self.last_drive_sim_time = None
+        self.ramped_wheel_command = {name: 0.0 for name in node.wheel_joints}
+        self.feedback_status = tk.StringVar(value='Connected to simulated hardware')
+        ttk.Label(root, textvariable=self.feedback_status).pack(padx=8, pady=4)
+        self.add_wheel_tab()
+        for name, info in self.mechanisms.items():
+            if self.reached({joint: 0.0 for joint in info['goal']}):
+                self.set_mode(info, 'Retracted')
+            elif self.reached(info['goal']):
+                self.set_mode(info, 'Deployed')
+            else:
+                self.set_mode(info, 'Unknown')
+        for name, variable in self.variables.items():
+            if name not in self.mechanism_joints:
+                self.set_target(name, self.targets[name])
+        self.slider_snapshot = self.read_sliders()
+        self.set_pose_controls()
+        root.protocol('WM_DELETE_WINDOW', self.close)
+
+    @staticmethod
+    def clamp(name, value, node):
+        low, high, _ = node.limits[name]
+        return min(high, max(low, value))
+
+    def read_sliders(self):
+        return {name: variable.get() for name, variable in self.variables.items()}
+
+    def reached(self, goals):
+        return all(abs(self.node.position_error(name, target)) <= math.radians(2.0)
+                   and abs(self.node.feedback_velocities.get(name, float('inf'))) <= 0.1
+                   for name, target in goals.items())
+
+    def add_wheel_tab(self):
+        frame = ttk.Frame(self.tabs, padding=12)
+        self.tabs.add(frame, text='Drive')
+        maximum = min(self.node.limits[name][2] for name in self.node.wheel_joints)
+        self.drive_speed = tk.DoubleVar(value=min(5.0, maximum))
+        self.drive_status = tk.StringVar(value='Stopped')
+        self.drive_feedback = tk.StringVar(value='Waiting for wheel feedback')
+        ttk.Label(frame, text='Click a direction to move. Stop or Esc to stop.').grid(
+            row=0, column=0, columnspan=3, pady=(4, 10))
+        tk.Scale(frame, label='Wheel speed (rad/s)', orient='horizontal',
+                 from_=0.0, to=maximum, resolution=0.5, length=300,
+                 variable=self.drive_speed).grid(row=1, column=0, columnspan=3, sticky='ew', pady=6)
+        for label, direction, row, column in (
+                ('Forward', 'forward', 2, 1), ('Left', 'left', 3, 0),
+                ('Right', 'right', 3, 2), ('Reverse', 'reverse', 4, 1)):
+            button = ttk.Button(frame, text=label,
+                                command=lambda d=direction: self.begin_drive(d))
+            button.grid(row=row, column=column, sticky='ew', padx=4, pady=4, ipady=6)
+        ttk.Button(frame, text='Stop', command=self.stop_drive).grid(
+            row=3, column=1, sticky='ew', padx=4, pady=4, ipady=6)
+        ttk.Label(frame, textvariable=self.drive_status).grid(row=5, column=0, columnspan=3, pady=8)
+        ttk.Label(frame, textvariable=self.drive_feedback).grid(row=6, column=0, columnspan=3, pady=4)
+        for column in range(3):
+            frame.columnconfigure(column, weight=1)
+        self.root.bind('<Escape>', lambda event: self.stop_drive(), add='+')
+        self.tabs.bind('<<NotebookTabChanged>>', self.on_drive_tab_changed, add='+')
+        self.drive_tab = frame
+
+    def wheel_targets(self):
+        speed = self.drive_speed.get()
+        left, right = {
+            None: (0.0, 0.0),
+            'forward': (speed, speed),
+            'reverse': (-speed, -speed),
+            'left': (-speed, speed),
+            'right': (speed, -speed),
+        }[self.drive_direction]
+        return {name: value for side, value in (('left', left), ('right', right))
+                for name in self.wheel_groups[side]}
+
+    def drive_ready(self):
+        last = self.node.last_feedback_wall
+        return (self.node.ready() and last is not None and
+                time.monotonic() - last <= 1.0)
+
+    def begin_drive(self, direction):
+        if not self.drive_ready():
+            self.stop_drive()
+            self.drive_status.set('Drive unavailable: waiting for feedback')
+            return
+        if self.drive_direction == direction:
+            return
+        self.drive_direction = direction
+        self.update_wheels(force=True)
+
+    def stop_drive(self):
+        self.drive_direction = None
+        self.update_wheels(force=True)
+
+    def on_drive_tab_changed(self, event):
+        if self.drive_direction is not None and self.tabs.select() != str(self.drive_tab):
+            self.stop_drive()
+
+    def update_wheels(self, force=False):
+        now = time.monotonic()
+        if self.drive_direction is not None and not self.drive_ready():
+            self.drive_direction = None
+            force = True
+        if not force and now - self.last_wheel_send < 0.1:
+            return
+        targets = self.wheel_targets()
+        sim_time = self.node.get_clock().now().nanoseconds / 1e9
+        previous = self.last_drive_sim_time
+        self.last_drive_sim_time = sim_time
+        dt = 0.0 if previous is None else min(0.25, max(0.0, sim_time - previous))
+        if self.drive_direction is None:
+            values = targets
+        else:
+            step = 12.5 * dt
+            values = {
+                name: current + min(step, max(-step, targets[name] - current))
+                for name, current in self.ramped_wheel_command.items()
+            }
+        self.ramped_wheel_command = dict(values)
+        if force or values != self.last_wheel_command or self.drive_direction is not None:
+            if self.node.send_wheel_velocities(values):
+                self.last_wheel_command = values
+                self.last_wheel_send = now
+                self.drive_status.set('Stopped' if self.drive_direction is None else
+                                      f'{self.drive_direction.capitalize()} | Target: {self.drive_speed.get():.1f} rad/s')
+            else:
+                self.drive_direction = None
+                self.last_wheel_command = None
+                self.ramped_wheel_command = {name: 0.0 for name in self.node.wheel_joints}
+                self.drive_status.set('Drive unavailable: controller disconnected')
+
+    def busy(self):
+        return self.active_motion is not None or bool(self.queue) or self.pending_pose is not None
+
+    def set_pose_controls(self):
+        idle = not self.busy()
+        state = 'normal' if idle else 'disabled'
+        self.center_button.configure(state=state)
+        for button in self.pose_buttons:
+            button.configure(state=state)
+        for name, slider in self.sliders.items():
+            adjustable = name not in self.mechanism_joints or any(
+                name in info['adjustable'] and info['mode'] == 'Deployed'
+                for info in self.mechanisms.values())
+            slider.configure(state='normal' if idle and adjustable else 'disabled')
+        for info in self.mechanisms.values():
+            info['deploy'].configure(state='normal' if idle and info['mode'] == 'Retracted' else 'disabled')
+            info['retract'].configure(state='normal' if idle and info['mode'] in ('Deployed', 'Unknown') else 'disabled')
+
+    def manual_joints(self):
+        return {name for name in self.variables if name not in self.mechanism_joints} | {
+            name for info in self.mechanisms.values() if info['mode'] == 'Deployed'
+            for name in info['adjustable']}
+
+    def slider_targets(self, names):
+        goals = {}
+        for name in names:
+            low, high = self.slider_limits(name)
+            goals[name] = min(high, max(low, math.radians(self.variables[name].get())))
+        return goals
+
+    def submit(self, goals, minimum_duration):
+        targets = dict(self.targets)
+        targets.update({name: self.clamp(name, value, self.node) for name, value in goals.items()})
+        duration = self.node.send_trajectory(targets, minimum_duration)
+        if duration is None:
+            self.pose_status.set('Trajectory controller unavailable')
+            return None
+        self.targets = targets
+        self.last_command = time.monotonic()
+        return duration
+
+    def queue_deploy(self, name):
+        self.queue.append((name, 'Deploying', dict(self.mechanisms[name]['goal']), 'Deployed'))
+
+    def queue_retract(self, name):
+        info = self.mechanisms[name]
+        goal = dict(info['goal'])
+        if name != 'Popup' or (info['mode'] == 'Deployed' and not self.reached(goal)):
+            self.queue.append((name, 'Retracting', goal, None))
+        self.queue.append((name, 'Retracting', {joint: 0.0 for joint in goal}, 'Retracted'))
+
+    def deploy(self, name):
+        if self.busy() or self.mechanisms[name]['mode'] != 'Retracted':
+            return
+        self.queue_deploy(name)
+        self.start_next()
+
+    def retract(self, name):
+        if self.busy() or self.mechanisms[name]['mode'] not in ('Deployed', 'Unknown'):
+            return
+        self.queue_retract(name)
+        self.start_next()
+
+    def center(self):
+        if self.busy():
+            return
+        self.center_targets()
+        self.slider_snapshot = self.read_sliders()
+        self.queue.append((None, 'Centering', self.slider_targets(self.manual_joints()), 'Centered'))
+        self.start_next()
+
+    def select_pose(self, name):
+        if self.busy():
+            return
+        self.pending_pose = name
+        desired = POSES[name]['deployed']
+        for mechanism, info in self.mechanisms.items():
+            if info['mode'] == 'Unknown' or (mechanism not in desired and info['mode'] == 'Deployed'):
+                self.queue_retract(mechanism)
+        for mechanism, info in self.mechanisms.items():
+            if mechanism in desired and info['mode'] != 'Deployed':
+                self.queue_deploy(mechanism)
+        self.start_next()
+
+    def start_next(self):
+        if self.active_motion is not None:
+            return
+        if not self.queue and self.pending_pose is not None:
+            name = self.pending_pose
+            self.pending_pose = None
+            self.center_targets()
+            for joint, angle in POSES[name]['joints'].items():
+                self.set_target(joint, math.radians(angle))
+            self.slider_snapshot = self.read_sliders()
+            self.queue.append((None, f'Moving to {name}', self.slider_targets(self.manual_joints()), name))
+        if not self.queue:
+            self.set_pose_controls()
+            return
+        name, mode, goals, final_mode = self.queue[0]
+        duration = self.submit(goals, 0.65)
+        if duration is None:
+            self.queue.clear()
+            self.pending_pose = None
+            if name is not None and self.mechanisms[name]['mode'] in ('Deploying', 'Retracting'):
+                self.set_mode(self.mechanisms[name], 'Unknown')
+            self.set_pose_controls()
+            return
+        self.queue.pop(0)
+        if name is not None:
+            self.set_mode(self.mechanisms[name], mode)
+        self.pose_status.set(f'{mode} {name}' if name is not None else mode)
+        self.active_motion = (name, goals, final_mode, self.node.get_clock().now().nanoseconds, duration)
+        self.set_pose_controls()
+
+    def finish_motion(self, name, final_mode):
+        self.active_motion = None
+        if name is not None and final_mode is not None:
+            info = self.mechanisms[name]
+            self.set_mode(info, final_mode)
+            if final_mode == 'Deployed':
+                for joint in info['adjustable']:
+                    self.set_target(joint, self.targets[joint])
+            self.pose_status.set(f'{name}: {final_mode}')
+        elif name is None:
+            self.pose_status.set(final_mode)
+        self.slider_snapshot = self.read_sliders()
+        self.start_next()
+
+    def fail_motion(self, name, goals):
+        self.active_motion = None
+        self.queue.clear()
+        self.pending_pose = None
+        if name is not None:
+            self.set_mode(self.mechanisms[name], 'Unknown')
+        worst = max(goals, key=lambda joint: abs(self.node.position_error(joint, goals[joint])))
+        error = math.degrees(abs(self.node.position_error(worst, goals[worst])))
+        self.pose_status.set(f'Target not reached: {worst} ({error:.1f}° error)')
+        self.slider_snapshot = self.read_sliders()
+        self.set_pose_controls()
+
+    def update_motion(self):
+        if self.active_motion is None:
+            return
+        name, goals, final_mode, started, duration = self.active_motion
+        elapsed = (self.node.get_clock().now().nanoseconds - started) / 1e9
+        if name is not None:
+            for joint in self.mechanisms[name]['adjustable']:
+                self.variables[joint].set(math.degrees(self.node.positions[joint]))
+        if elapsed >= duration and self.reached(goals):
+            self.finish_motion(name, final_mode)
+        elif elapsed < 0 or elapsed > duration + max(5.0, duration):
+            self.fail_motion(name, goals)
+
+    def update_manual(self):
+        if self.busy() or time.monotonic() - self.last_command < 0.15:
+            return
+        current = self.read_sliders()
+        changed = {name for name in self.manual_joints()
+                   if abs(current[name] - self.slider_snapshot[name]) > 1e-6}
+        if not changed:
+            return
+        if self.submit(self.slider_targets(changed), 0.25) is not None:
+            self.slider_snapshot = current
+            self.pose_status.set('Manual targets commanded')
+
+    def update_feedback_display(self):
+        now = time.monotonic()
+        if now - self.last_feedback_display < 0.15:
+            return
+        self.last_feedback_display = now
+        for name, scale in self.sliders.items():
+            actual = math.degrees(self.node.positions[name])
+            scale.configure(label=f'{name} (deg)\nActual: {actual:.1f}°')
+        measured = []
+        for side, names in self.wheel_groups.items():
+            values = [self.node.feedback_velocities.get(name) for name in names]
+            text = ('waiting' if any(value is None for value in values) else
+                    f'{sum(values) / len(values):.2f} rad/s')
+            measured.append(f'{side.capitalize()}: {text}')
+        self.drive_feedback.set('Measured wheel speeds: ' + ' | '.join(measured))
+        if not self.node.ready():
+            self.feedback_status.set('Waiting for controller connection')
+        elif time.monotonic() - self.node.last_feedback_wall > 1.0:
+            self.feedback_status.set('No recent joint feedback — simulation may be paused')
+        else:
+            stamp = self.node.get_clock().now().nanoseconds / 1e9
+            self.feedback_status.set(f'Simulation time: {stamp:.1f} s | Joint feedback received')
+
+    def update(self):
+        if not rclpy.ok():
+            self.root.quit()
+            return
+        for _ in range(4):
+            rclpy.spin_once(self.node, timeout_sec=0.0)
+        self.update_motion()
+        self.update_manual()
+        self.update_wheels()
+        self.update_feedback_display()
+        self.root.after(33, self.update)
+
+    def close(self):
+        self.stop_drive()
+        self.root.quit()
+
+
 def main(args=None):
     rclpy.init(args=args)
     node = None
@@ -327,15 +770,41 @@ def main(args=None):
     try:
         node = ArticulationNode()
         root = tk.Tk()
-        ArticulationGUI(root, node)
+        if node.simulation_mode:
+            root.title('T3-M4 | Gazebo controls')
+            waiting = ttk.Label(root, text='Waiting for joint feedback and active controllers...', padding=16)
+            waiting.pack()
+
+            def connect():
+                if not rclpy.ok():
+                    root.quit()
+                    return
+                for _ in range(4):
+                    rclpy.spin_once(node, timeout_sec=0.0)
+                if node.ready():
+                    waiting.destroy()
+                    SimulationArticulationGUI(root, node)
+                else:
+                    root.after(100, connect)
+
+            root.protocol('WM_DELETE_WINDOW', root.quit)
+            root.after(0, connect)
+        else:
+            ArticulationGUI(root, node)
         root.mainloop()
     except KeyboardInterrupt:
         pass
     finally:
-        if root is not None:
-            root.destroy()
         if node is not None:
+            if node.simulation_mode and rclpy.ok():
+                node.stop_wheels()
+                rclpy.spin_once(node, timeout_sec=0.05)
             node.destroy_node()
+        if root is not None:
+            try:
+                root.destroy()
+            except tk.TclError:
+                pass
         if rclpy.ok():
             rclpy.shutdown()
 
