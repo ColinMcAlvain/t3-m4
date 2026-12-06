@@ -123,7 +123,7 @@ def generate_launch_description():
         arguments=[
             'joint_state_broadcaster',
             'joint_trajectory_controller',
-            'wheel_velocity_controller',
+            'diff_drive_controller',
             '--controller-manager', '/controller_manager',
             '--param-file', controllers_file,
             '--controller-manager-timeout', '60',

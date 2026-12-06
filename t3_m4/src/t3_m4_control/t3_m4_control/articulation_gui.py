@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 import rclpy
 from rclpy.node import Node
 from sensor_msgs.msg import JointState
-from std_msgs.msg import Float64MultiArray
+from geometry_msgs.msg import TwistStamped
 from trajectory_msgs.msg import JointTrajectory, JointTrajectoryPoint
 from rclpy.qos import qos_profile_sensor_data
 
@@ -104,12 +104,28 @@ class ArticulationNode(Node):
             with open(controllers_file, encoding='utf-8') as stream:
                 config = yaml.safe_load(stream)
             self.position_joints = tuple(config['joint_trajectory_controller']['ros__parameters']['joints'])
-            self.wheel_joints = tuple(config['wheel_velocity_controller']['ros__parameters']['joints'])
+            drive = config['diff_drive_controller']['ros__parameters']
+            self.wheel_groups = {
+                'left': tuple(drive['left_wheel_names']),
+                'right': tuple(drive['right_wheel_names'])
+            }
+            if not all(self.wheel_groups.values()):
+                raise ValueError('Both drive groups must contain wheel joints')
+            self.wheel_joints = self.wheel_groups['left'] + self.wheel_groups['right']
+            self.wheel_radius = float(drive['wheel_radius'])
+            self.wheel_separation = float(drive['wheel_separation']) * float(drive.get('wheel_separation_multiplier', 1.0))
+            self.wheel_radii = {side: self.wheel_radius * float(drive.get(side + '_wheel_radius_multiplier', 1.0))
+                                for side in self.wheel_groups}
+            if not all(math.isfinite(value) and value > 0.0 for value in
+                       (self.wheel_separation, *self.wheel_radii.values())):
+                raise ValueError('Invalid differential drive geometry')
             configured = self.position_joints + self.wheel_joints
             if len(set(configured)) != len(configured) or set(configured) != set(self.limits):
                 raise ValueError('Controller joint lists do not match the robot description')
             if not set(self.wheel_joints) <= self.continuous_joints:
                 raise ValueError('Wheel controller contains a non-continuous joint')
+            self.max_drive_speed = min(self.limits[name][2] * self.wheel_radii[side]
+                                       for side, names in self.wheel_groups.items() for name in names)
             self.positions = {name: self.positions[name] for name in self.position_joints}
             self.feedback_positions = {}
             self.feedback_velocities = {}
@@ -117,8 +133,8 @@ class ArticulationNode(Node):
             self.last_feedback_wall = None
             self.trajectory_pub = self.create_publisher(
                 JointTrajectory, '/joint_trajectory_controller/joint_trajectory', 10)
-            self.wheel_pub = self.create_publisher(
-                Float64MultiArray, '/wheel_velocity_controller/commands', 10)
+            self.drive_pub = self.create_publisher(
+                TwistStamped, '/diff_drive_controller/cmd_vel', 10)
             self.feedback_sub = self.create_subscription(
                 JointState, '/joint_states', self.receive_feedback, qos_profile_sensor_data)
         else:
@@ -142,7 +158,7 @@ class ArticulationNode(Node):
     def ready(self):
         return (all(name in self.feedback_positions for name in self.position_joints + self.wheel_joints)
                 and self.trajectory_pub.get_subscription_count() > 0
-                and self.wheel_pub.get_subscription_count() > 0)
+                and self.drive_pub.get_subscription_count() > 0)
 
     def position_error(self, name, target):
         error = target - self.positions[name]
@@ -168,17 +184,21 @@ class ArticulationNode(Node):
         self.trajectory_pub.publish(message)
         return nanoseconds / 1e9
 
-    def send_wheel_velocities(self, velocities):
-        if self.wheel_pub.get_subscription_count() == 0:
+    def send_drive_velocity(self, linear, angular):
+        if self.drive_pub.get_subscription_count() == 0:
             return False
-        message = Float64MultiArray()
-        message.data = [float(min(self.limits[name][2], max(-self.limits[name][2], velocities[name])))
-                        for name in self.wheel_joints]
-        self.wheel_pub.publish(message)
+        if not math.isfinite(linear) or not math.isfinite(angular):
+            return False
+        message = TwistStamped()
+        message.header.stamp = self.get_clock().now().to_msg()
+        message.header.frame_id = 'base_link'
+        message.twist.linear.x = float(linear)
+        message.twist.angular.z = float(angular)
+        self.drive_pub.publish(message)
         return True
 
-    def stop_wheels(self):
-        return self.send_wheel_velocities({name: 0.0 for name in self.wheel_joints})
+    def stop_base(self):
+        return self.send_drive_velocity(0.0, 0.0)
 
     def publish_positions(self):
         message = JointState()
@@ -421,20 +441,13 @@ class SimulationArticulationGUI(ArticulationGUI):
         self.targets = {name: self.clamp(name, value, node) for name, value in node.positions.items()}
         super().__init__(root, node)
         self.drive_direction = None
-        self.wheel_groups = {
-            side: tuple(name for name in node.wheel_joints if name.startswith(side + "_"))
-            for side in ("left", "right")
-        }
-        if (not all(self.wheel_groups.values()) or
-                set(self.wheel_groups["left"] + self.wheel_groups["right"]) != set(node.wheel_joints)):
-            raise ValueError("Wheel joints must belong to a left or right drive group")
-        self.last_wheel_command = None
-        self.last_wheel_send = 0.0
+        self.wheel_groups = node.wheel_groups
+        self.last_drive_send = 0.0
         self.last_drive_sim_time = None
-        self.ramped_wheel_command = {name: 0.0 for name in node.wheel_joints}
+        self.ramped_drive_command = (0.0, 0.0)
         self.feedback_status = tk.StringVar(value='Connected to simulated hardware')
         ttk.Label(root, textvariable=self.feedback_status).pack(padx=8, pady=4)
-        self.add_wheel_tab()
+        self.add_drive_tab()
         for name, info in self.mechanisms.items():
             if self.reached({joint: 0.0 for joint in info['goal']}):
                 self.set_mode(info, 'Retracted')
@@ -462,17 +475,17 @@ class SimulationArticulationGUI(ArticulationGUI):
                    and abs(self.node.feedback_velocities.get(name, float('inf'))) <= 0.1
                    for name, target in goals.items())
 
-    def add_wheel_tab(self):
+    def add_drive_tab(self):
         frame = ttk.Frame(self.tabs, padding=12)
         self.tabs.add(frame, text='Drive')
-        maximum = min(self.node.limits[name][2] for name in self.node.wheel_joints)
-        self.drive_speed = tk.DoubleVar(value=min(5.0, maximum))
+        maximum = self.node.max_drive_speed
+        self.drive_speed = tk.DoubleVar(value=min(0.2, maximum))
         self.drive_status = tk.StringVar(value='Stopped')
         self.drive_feedback = tk.StringVar(value='Waiting for wheel feedback')
         ttk.Label(frame, text='Click a direction to move. Stop or Esc to stop.').grid(
             row=0, column=0, columnspan=3, pady=(4, 10))
-        tk.Scale(frame, label='Wheel speed (rad/s)', orient='horizontal',
-                 from_=0.0, to=maximum, resolution=0.5, length=300,
+        tk.Scale(frame, label='Drive speed (m/s; turn uses equivalent rim speed)', orient='horizontal',
+                 from_=0.0, to=maximum, resolution=0.02, length=300,
                  variable=self.drive_speed).grid(row=1, column=0, columnspan=3, sticky='ew', pady=6)
         for label, direction, row, column in (
                 ('Forward', 'forward', 2, 1), ('Left', 'left', 3, 0),
@@ -490,17 +503,16 @@ class SimulationArticulationGUI(ArticulationGUI):
         self.tabs.bind('<<NotebookTabChanged>>', self.on_drive_tab_changed, add='+')
         self.drive_tab = frame
 
-    def wheel_targets(self):
-        speed = self.drive_speed.get()
-        left, right = {
+    def drive_target(self):
+        speed = min(self.node.max_drive_speed, max(0.0, self.drive_speed.get()))
+        angular = 2.0 * speed / self.node.wheel_separation
+        return {
             None: (0.0, 0.0),
-            'forward': (speed, speed),
-            'reverse': (-speed, -speed),
-            'left': (-speed, speed),
-            'right': (speed, -speed),
+            'forward': (speed, 0.0),
+            'reverse': (-speed, 0.0),
+            'left': (0.0, angular),
+            'right': (0.0, -angular),
         }[self.drive_direction]
-        return {name: value for side, value in (('left', left), ('right', right))
-                for name in self.wheel_groups[side]}
 
     def drive_ready(self):
         last = self.node.last_feedback_wall
@@ -514,49 +526,60 @@ class SimulationArticulationGUI(ArticulationGUI):
             return
         if self.drive_direction == direction:
             return
+        if self.drive_direction is None:
+            self.last_drive_sim_time = self.node.get_clock().now().nanoseconds / 1e9
         self.drive_direction = direction
-        self.update_wheels(force=True)
+        self.update_drive(force=True)
 
     def stop_drive(self):
         self.drive_direction = None
-        self.update_wheels(force=True)
+        self.ramped_drive_command = (0.0, 0.0)
+        self.last_drive_sim_time = None
+        if self.node.stop_base():
+            self.drive_status.set('Stopped')
+        else:
+            self.drive_status.set('Drive unavailable: controller disconnected')
 
     def on_drive_tab_changed(self, event):
         if self.drive_direction is not None and self.tabs.select() != str(self.drive_tab):
             self.stop_drive()
 
-    def update_wheels(self, force=False):
-        now = time.monotonic()
-        if self.drive_direction is not None and not self.drive_ready():
-            self.drive_direction = None
-            force = True
-        if not force and now - self.last_wheel_send < 0.1:
+    def update_drive(self, force=False):
+        if self.drive_direction is None:
             return
-        targets = self.wheel_targets()
+        if not self.drive_ready():
+            self.stop_drive()
+            self.drive_status.set('Drive stopped: feedback unavailable')
+            return
+        now = time.monotonic()
+        if not force and now - self.last_drive_send < 0.1:
+            return
         sim_time = self.node.get_clock().now().nanoseconds / 1e9
         previous = self.last_drive_sim_time
+        if previous is not None and sim_time < previous:
+            self.stop_drive()
+            self.drive_status.set('Drive stopped: simulation clock reset')
+            return
         self.last_drive_sim_time = sim_time
         dt = 0.0 if previous is None else min(0.25, max(0.0, sim_time - previous))
-        if self.drive_direction is None:
-            values = targets
+        target = self.drive_target()
+        linear, angular = self.ramped_drive_command
+        linear_step = 12.5 * min(self.node.wheel_radii.values()) * dt
+        angular_step = 2.0 * linear_step / self.node.wheel_separation
+        next_linear = linear + min(linear_step, max(-linear_step, target[0] - linear))
+        next_angular = angular + min(angular_step, max(-angular_step, target[1] - angular))
+        demand = abs(next_linear) + abs(next_angular) * self.node.wheel_separation / 2.0
+        if demand > self.node.max_drive_speed:
+            scale = self.node.max_drive_speed / demand
+            next_linear *= scale
+            next_angular *= scale
+        if self.node.send_drive_velocity(next_linear, next_angular):
+            self.ramped_drive_command = (next_linear, next_angular)
+            self.last_drive_send = now
+            self.drive_status.set(f'{self.drive_direction.capitalize()} | Target: '
+                                  f'{target[0]:.2f} m/s, {target[1]:.2f} rad/s')
         else:
-            step = 12.5 * dt
-            values = {
-                name: current + min(step, max(-step, targets[name] - current))
-                for name, current in self.ramped_wheel_command.items()
-            }
-        self.ramped_wheel_command = dict(values)
-        if force or values != self.last_wheel_command or self.drive_direction is not None:
-            if self.node.send_wheel_velocities(values):
-                self.last_wheel_command = values
-                self.last_wheel_send = now
-                self.drive_status.set('Stopped' if self.drive_direction is None else
-                                      f'{self.drive_direction.capitalize()} | Target: {self.drive_speed.get():.1f} rad/s')
-            else:
-                self.drive_direction = None
-                self.last_wheel_command = None
-                self.ramped_wheel_command = {name: 0.0 for name in self.node.wheel_joints}
-                self.drive_status.set('Drive unavailable: controller disconnected')
+            self.stop_drive()
 
     def busy(self):
         return self.active_motion is not None or bool(self.queue) or self.pending_pose is not None
@@ -754,7 +777,7 @@ class SimulationArticulationGUI(ArticulationGUI):
             rclpy.spin_once(self.node, timeout_sec=0.0)
         self.update_motion()
         self.update_manual()
-        self.update_wheels()
+        self.update_drive()
         self.update_feedback_display()
         self.root.after(33, self.update)
 
@@ -797,7 +820,7 @@ def main(args=None):
     finally:
         if node is not None:
             if node.simulation_mode and rclpy.ok():
-                node.stop_wheels()
+                node.stop_base()
                 rclpy.spin_once(node, timeout_sec=0.05)
             node.destroy_node()
         if root is not None:

@@ -6,8 +6,8 @@ controller_manager:
       type: joint_state_broadcaster/JointStateBroadcaster
     joint_trajectory_controller:
       type: joint_trajectory_controller/JointTrajectoryController
-    wheel_velocity_controller:
-      type: velocity_controllers/JointGroupVelocityController
+    diff_drive_controller:
+      type: diff_drive_controller/DiffDriveController
 
 joint_trajectory_controller:
   ros__parameters:
@@ -36,18 +36,29 @@ joint_trajectory_controller:
       - velocity
     allow_partial_joints_goal: true
 
-wheel_velocity_controller:
+diff_drive_controller:
   ros__parameters:
-    joints:
+    left_wheel_names:
       - left_front_wheel_a1_joint
       - left_front_wheel_a2_joint
       - left_front_wheel_b1_joint
       - left_front_wheel_b2_joint
+      - left_rear_wheel_1_joint
+      - left_rear_wheel_2_joint
+    right_wheel_names:
       - right_front_wheel_a1_joint
       - right_front_wheel_a2_joint
       - right_front_wheel_b1_joint
       - right_front_wheel_b2_joint
-      - left_rear_wheel_1_joint
-      - left_rear_wheel_2_joint
       - right_rear_wheel_1_joint
       - right_rear_wheel_2_joint
+    wheel_separation: 0.4995
+    wheel_separation_multiplier: 1.12
+    wheel_radius: 0.04
+    odom_frame_id: odom
+    base_frame_id: base_link
+    enable_odom_tf: true
+    open_loop: false
+    position_feedback: true
+    cmd_vel_timeout: 0.5
+
