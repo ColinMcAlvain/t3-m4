@@ -420,11 +420,18 @@ class SimulationArticulationGUI(ArticulationGUI):
         self.last_feedback_display = 0.0
         self.targets = {name: self.clamp(name, value, node) for name, value in node.positions.items()}
         super().__init__(root, node)
-        self.wheel_variables = {}
-        self.wheel_sliders = {}
-        self.wheel_feedback = {}
+        self.drive_direction = None
+        self.wheel_groups = {
+            side: tuple(name for name in node.wheel_joints if name.startswith(side + "_"))
+            for side in ("left", "right")
+        }
+        if (not all(self.wheel_groups.values()) or
+                set(self.wheel_groups["left"] + self.wheel_groups["right"]) != set(node.wheel_joints)):
+            raise ValueError("Wheel joints must belong to a left or right drive group")
         self.last_wheel_command = None
         self.last_wheel_send = 0.0
+        self.last_drive_sim_time = None
+        self.ramped_wheel_command = {name: 0.0 for name in node.wheel_joints}
         self.feedback_status = tk.StringVar(value='Connected to simulated hardware')
         ttk.Label(root, textvariable=self.feedback_status).pack(padx=8, pady=4)
         self.add_wheel_tab()
@@ -456,42 +463,100 @@ class SimulationArticulationGUI(ArticulationGUI):
                    for name, target in goals.items())
 
     def add_wheel_tab(self):
-        frame = ttk.Frame(self.tabs, padding=8)
-        self.tabs.add(frame, text='Wheels')
-        bar = ttk.Frame(frame)
-        bar.grid(row=0, column=0, columnspan=2, sticky='ew', pady=4)
-        for label, speed in (('Forward', 0.5), ('Reverse', -0.5), ('Stop', 0.0)):
-            ttk.Button(bar, text=label, command=lambda v=speed: self.set_all_wheels(v)).pack(
-                side='left', expand=True, fill='x', padx=2)
-        ttk.Label(frame, text='Wheel targets in rad/s. Commands persist until changed or stopped.').grid(
-            row=1, column=0, columnspan=2, pady=3)
-        rows = (len(self.node.wheel_joints) + 1) // 2
-        for index, name in enumerate(self.node.wheel_joints):
-            limit = self.node.limits[name][2]
-            variable = tk.DoubleVar(value=0.0)
-            scale = tk.Scale(frame, label=name, orient='horizontal', from_=-limit, to=limit,
-                             resolution=0.05, length=270, variable=variable)
-            scale.grid(row=2 + index % rows, column=index // rows, sticky='ew', padx=4)
-            self.wheel_variables[name] = variable
-            self.wheel_sliders[name] = scale
-        frame.columnconfigure(0, weight=1)
-        frame.columnconfigure(1, weight=1)
+        frame = ttk.Frame(self.tabs, padding=12)
+        self.tabs.add(frame, text='Drive')
+        maximum = min(self.node.limits[name][2] for name in self.node.wheel_joints)
+        self.drive_speed = tk.DoubleVar(value=min(5.0, maximum))
+        self.drive_status = tk.StringVar(value='Stopped')
+        self.drive_feedback = tk.StringVar(value='Waiting for wheel feedback')
+        ttk.Label(frame, text='Click a direction to move. Stop or Esc to stop.').grid(
+            row=0, column=0, columnspan=3, pady=(4, 10))
+        tk.Scale(frame, label='Wheel speed (rad/s)', orient='horizontal',
+                 from_=0.0, to=maximum, resolution=0.5, length=300,
+                 variable=self.drive_speed).grid(row=1, column=0, columnspan=3, sticky='ew', pady=6)
+        for label, direction, row, column in (
+                ('Forward', 'forward', 2, 1), ('Left', 'left', 3, 0),
+                ('Right', 'right', 3, 2), ('Reverse', 'reverse', 4, 1)):
+            button = ttk.Button(frame, text=label,
+                                command=lambda d=direction: self.begin_drive(d))
+            button.grid(row=row, column=column, sticky='ew', padx=4, pady=4, ipady=6)
+        ttk.Button(frame, text='Stop', command=self.stop_drive).grid(
+            row=3, column=1, sticky='ew', padx=4, pady=4, ipady=6)
+        ttk.Label(frame, textvariable=self.drive_status).grid(row=5, column=0, columnspan=3, pady=8)
+        ttk.Label(frame, textvariable=self.drive_feedback).grid(row=6, column=0, columnspan=3, pady=4)
+        for column in range(3):
+            frame.columnconfigure(column, weight=1)
+        self.root.bind('<Escape>', lambda event: self.stop_drive(), add='+')
+        self.tabs.bind('<<NotebookTabChanged>>', self.on_drive_tab_changed, add='+')
+        self.drive_tab = frame
 
-    def set_all_wheels(self, speed):
-        for name, variable in self.wheel_variables.items():
-            limit = self.node.limits[name][2]
-            variable.set(min(limit, max(-limit, speed)))
+    def wheel_targets(self):
+        speed = self.drive_speed.get()
+        left, right = {
+            None: (0.0, 0.0),
+            'forward': (speed, speed),
+            'reverse': (-speed, -speed),
+            'left': (-speed, speed),
+            'right': (speed, -speed),
+        }[self.drive_direction]
+        return {name: value for side, value in (('left', left), ('right', right))
+                for name in self.wheel_groups[side]}
+
+    def drive_ready(self):
+        last = self.node.last_feedback_wall
+        return (self.node.ready() and last is not None and
+                time.monotonic() - last <= 1.0)
+
+    def begin_drive(self, direction):
+        if not self.drive_ready():
+            self.stop_drive()
+            self.drive_status.set('Drive unavailable: waiting for feedback')
+            return
+        if self.drive_direction == direction:
+            return
+        self.drive_direction = direction
         self.update_wheels(force=True)
+
+    def stop_drive(self):
+        self.drive_direction = None
+        self.update_wheels(force=True)
+
+    def on_drive_tab_changed(self, event):
+        if self.drive_direction is not None and self.tabs.select() != str(self.drive_tab):
+            self.stop_drive()
 
     def update_wheels(self, force=False):
         now = time.monotonic()
+        if self.drive_direction is not None and not self.drive_ready():
+            self.drive_direction = None
+            force = True
         if not force and now - self.last_wheel_send < 0.1:
             return
-        values = {name: variable.get() for name, variable in self.wheel_variables.items()}
-        if force or values != self.last_wheel_command:
+        targets = self.wheel_targets()
+        sim_time = self.node.get_clock().now().nanoseconds / 1e9
+        previous = self.last_drive_sim_time
+        self.last_drive_sim_time = sim_time
+        dt = 0.0 if previous is None else min(0.25, max(0.0, sim_time - previous))
+        if self.drive_direction is None:
+            values = targets
+        else:
+            step = 12.5 * dt
+            values = {
+                name: current + min(step, max(-step, targets[name] - current))
+                for name, current in self.ramped_wheel_command.items()
+            }
+        self.ramped_wheel_command = dict(values)
+        if force or values != self.last_wheel_command or self.drive_direction is not None:
             if self.node.send_wheel_velocities(values):
                 self.last_wheel_command = values
                 self.last_wheel_send = now
+                self.drive_status.set('Stopped' if self.drive_direction is None else
+                                      f'{self.drive_direction.capitalize()} | Target: {self.drive_speed.get():.1f} rad/s')
+            else:
+                self.drive_direction = None
+                self.last_wheel_command = None
+                self.ramped_wheel_command = {name: 0.0 for name in self.node.wheel_joints}
+                self.drive_status.set('Drive unavailable: controller disconnected')
 
     def busy(self):
         return self.active_motion is not None or bool(self.queue) or self.pending_pose is not None
@@ -592,7 +657,7 @@ class SimulationArticulationGUI(ArticulationGUI):
             self.set_pose_controls()
             return
         name, mode, goals, final_mode = self.queue[0]
-        duration = self.submit(goals, 2.0)
+        duration = self.submit(goals, 0.65)
         if duration is None:
             self.queue.clear()
             self.pending_pose = None
@@ -654,7 +719,7 @@ class SimulationArticulationGUI(ArticulationGUI):
                    if abs(current[name] - self.slider_snapshot[name]) > 1e-6}
         if not changed:
             return
-        if self.submit(self.slider_targets(changed), 0.5) is not None:
+        if self.submit(self.slider_targets(changed), 0.25) is not None:
             self.slider_snapshot = current
             self.pose_status.set('Manual targets commanded')
 
@@ -666,10 +731,13 @@ class SimulationArticulationGUI(ArticulationGUI):
         for name, scale in self.sliders.items():
             actual = math.degrees(self.node.positions[name])
             scale.configure(label=f'{name} (deg)\nActual: {actual:.1f}°')
-        for name, scale in self.wheel_sliders.items():
-            actual = self.node.feedback_velocities.get(name)
-            text = 'waiting' if actual is None else f'{actual:.2f} rad/s'
-            scale.configure(label=f'{name}\nActual: {text}')
+        measured = []
+        for side, names in self.wheel_groups.items():
+            values = [self.node.feedback_velocities.get(name) for name in names]
+            text = ('waiting' if any(value is None for value in values) else
+                    f'{sum(values) / len(values):.2f} rad/s')
+            measured.append(f'{side.capitalize()}: {text}')
+        self.drive_feedback.set('Measured wheel speeds: ' + ' | '.join(measured))
         if not self.node.ready():
             self.feedback_status.set('Waiting for controller connection')
         elif time.monotonic() - self.node.last_feedback_wall > 1.0:
@@ -691,7 +759,7 @@ class SimulationArticulationGUI(ArticulationGUI):
         self.root.after(33, self.update)
 
     def close(self):
-        self.node.stop_wheels()
+        self.stop_drive()
         self.root.quit()
 
 
