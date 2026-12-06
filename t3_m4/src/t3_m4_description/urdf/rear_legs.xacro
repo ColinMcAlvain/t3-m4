@@ -11,7 +11,7 @@
             <xacro:collision_cylinder radius="0.062" length="0.2088750004" xyz="4.15381407e-09 -0.02643749873 0" rpy="1.570796327 0 0"/>
             <xacro:inertial_properties mass="4.60157571" xyz="0.01205051337 -0.008868465932 -0.02071125307" rpy="0 0 0" ixx="0.02764927803" ixy="-0.0004415680148" ixz="0.005129205316" iyy="0.06154981569" iyz="0.0004667419704" izz="0.05382250208"/>
         </link>
-        <xacro:revolute_joint name="left_rear_foot_joint" parent="base_link" child="left_rear_foot_link" xyz="-0.3655 0.22925 -0.135" axis="0 1 0" lower="-0.34906585" upper="0.34906585" effort="1.0" velocity="1.0"/>
+        <xacro:revolute_joint name="left_rear_foot_joint" parent="base_link" child="left_rear_foot_link" xyz="-0.3655 0.22925 -0.135" axis="0 1 0" lower="-0.34906585" upper="0.34906585" effort="100.0" velocity="1.0"/>
         <link name="left_rear_wheel_1_link">
             <xacro:mesh_visual filename="wheel_x12.stl" xyz="-0.3479 -1.3125 -0.0602" rpy="0 0 -1.57079633" material="rubber"/>
             <xacro:collision_cylinder radius="0.04" length="0.04" xyz="0 0 0" rpy="1.570796327 0 0"/>
@@ -34,7 +34,7 @@
             <xacro:collision_cylinder radius="0.062" length="0.2088750004" xyz="3.561498207e-09 0.02643749873 1.435917212e-09" rpy="1.570796327 0 0"/>
             <xacro:inertial_properties mass="4.601507228" xyz="0.0120521539 0.00886845578 -0.02071138485" rpy="0 0 0" ixx="0.02764902841" ixy="0.0004416441488" ixz="0.005128879391" iyy="0.06154824848" iyz="-0.0004668030449" izz="0.05382110957"/>
         </link>
-        <xacro:revolute_joint name="right_rear_foot_joint" parent="base_link" child="right_rear_foot_link" xyz="-0.3655 -0.22925 -0.135" axis="0 1 0" lower="-0.34906585" upper="0.34906585" effort="1.0" velocity="1.0"/>
+        <xacro:revolute_joint name="right_rear_foot_joint" parent="base_link" child="right_rear_foot_link" xyz="-0.3655 -0.22925 -0.135" axis="0 1 0" lower="-0.34906585" upper="0.34906585" effort="100.0" velocity="1.0"/>
         <link name="right_rear_wheel_1_link">
             <xacro:mesh_visual filename="wheel_x12.stl" xyz="-0.3479 -1.3125 -0.0602" rpy="0 0 -1.57079633" material="rubber"/>
             <xacro:collision_cylinder radius="0.04" length="0.04" xyz="0 0 0" rpy="1.570796327 0 0"/>

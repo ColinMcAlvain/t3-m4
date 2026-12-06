@@ -9,7 +9,7 @@
             <xacro:collision_cylinder radius="0.115" length="0.0385" xyz="0 0 0.04175" rpy="0 0 0"/>
             <xacro:inertial_properties mass="1.125846771" xyz="3.449787905e-09 5.346081049e-09 0.03001707361" rpy="0 0 0" ixx="0.004440074948" ixy="2.843645524e-10" ixz="0" iyy="0.004754219761" iyz="0" izz="0.007880576281"/>
         </link>
-        <xacro:revolute_joint name="neck_joint" parent="base_link" child="neck_link" xyz="0 0 0.325" axis="0 1 0" lower="-0.26179939" upper="0.26179939" effort="1.0" velocity="1.0"/>
+        <xacro:revolute_joint name="neck_joint" parent="base_link" child="neck_link" xyz="0 0 0.325" axis="0 1 0" lower="-0.26179939" upper="0.26179939" effort="80.0" velocity="1.0"/>
         <link name="head_link">
             <xacro:mesh_visual filename="neck_swivel.stl" xyz="0.0345 -0.61275 -0.686" rpy="0 0 -1.57079633" material="dark"/>
             <xacro:mesh_visual filename="neck_baseplate.stl" xyz="0.0345 -0.61275 -0.686" rpy="0 0 -1.57079633" material="shell"/>
@@ -38,7 +38,7 @@
             <xacro:collision_cylinder radius="0.01392729188" length="0.07027832031" xyz="-0.2224307379 0.1452780099 0.3435771484" rpy="0 0 0"/>
             <xacro:inertial_properties mass="23.08947231" xyz="-0.001953173623 0.0008952669416 0.1240736069" rpy="0 0 0" ixx="0.5177828186" ixy="0.0003343022196" ixz="0.002935929952" iyy="0.4889626642" iyz="-0.0009674818811" izz="0.8920983689"/>
         </link>
-        <xacro:continuous_joint name="head_joint" parent="neck_link" child="head_link" xyz="0 0 0.061" axis="0 0 1" effort="1.0" velocity="1.0"/>
+        <xacro:continuous_joint name="head_joint" parent="neck_link" child="head_link" xyz="0 0 0.061" axis="0 0 1" effort="12.0" velocity="1.0"/>
         <link name="large_eye_link">
             <xacro:mesh_visual filename="eye_large_back.stl" xyz="-0.105 -0.6125 -0.841" rpy="0 0 -1.57079633" material="dark"/>
             <xacro:mesh_visual filename="eye_large_front.stl" xyz="-0.14 -0.6125 -0.841" rpy="0 0 -1.57079633" material="blue"/>
@@ -46,7 +46,7 @@
             <xacro:collision_cylinder radius="0.081" length="0.08" xyz="0.1585 0.0002 0.001" rpy="0 1.570796327 0"/>
             <xacro:inertial_properties mass="1.597539671" xyz="0.0390978213 0.000249999682 0.001052262841" rpy="0 0 0" ixx="0.006275274987" ixy="0" ixz="3.263528144e-06" iyy="0.01103890825" iyz="0" izz="0.01072893871"/>
         </link>
-        <xacro:revolute_joint name="large_eye_joint" parent="head_link" child="large_eye_link" xyz="0.1395 -0.00025 0.155" axis="0 1 0" lower="-0.34906585" upper="0.34906585" effort="1.0" velocity="1.0"/>
+        <xacro:revolute_joint name="large_eye_joint" parent="head_link" child="large_eye_link" xyz="0.1395 -0.00025 0.155" axis="0 1 0" lower="-0.34906585" upper="0.34906585" effort="3.0" velocity="1.0"/>
         <link name="popup_arm_link">
             <xacro:mesh_visual filename="popup_min_hinge.stl" xyz="0.083805 -0.61381 -0.87134" rpy="0 0 -1.57079633" material="dark"/>
             <xacro:mesh_visual filename="popup_back_pin.stl" xyz="0.083805 -0.61381 -0.87134" rpy="0 0 -1.57079633" material="dark"/>
@@ -56,7 +56,7 @@
             <xacro:collision_sphere radius="0.01" xyz="-0.1543 0.0069 0.0204" rpy="0 0 0"/>
             <xacro:inertial_properties mass="0.09539595518" xyz="-0.09079675868 -0.02119749742 0.001767177183" rpy="0 0 0" ixx="4.14963633e-05" ixy="3.811002784e-05" ixz="1.134027886e-05" iyy="0.0002903606831" iyz="-3.872032054e-06" izz="0.0003069615753"/>
         </link>
-        <xacro:revolute_joint name="popup_deploy_joint" parent="head_link" child="popup_arm_link" xyz="-0.049305 0.00106 0.18534" axis="0 1 0" lower="0.00000000" upper="0.78539816" effort="1.0" velocity="1.0"/>
+        <xacro:revolute_joint name="popup_deploy_joint" parent="head_link" child="popup_arm_link" xyz="-0.049305 0.00106 0.18534" axis="0 1 0" lower="-0.01745329" upper="0.80285146" effort="3.0" velocity="1.0"/>
         <link name="popup_electric_link">
             <xacro:mesh_visual filename="popup_rear_electric.stl" xyz="0.22880636 -0.61631250 -0.87533630" rpy="0 0 -1.57079633" material="dark"/>
             <xacro:mesh_visual filename="popup_front_electric.stl" xyz="0.22880636 -0.61631250 -0.87533630" rpy="0 0 -1.57079633" material="dark"/>
@@ -69,7 +69,7 @@
             <child link="popup_electric_link"/>
             <origin xyz="-0.14500136 0.00250250 0.00399630" rpy="0 0 0"/>
             <axis xyz="0 1 0"/>
-            <limit lower="-0.78539816" upper="0.0" effort="1.0" velocity="1.0"/>
+            <limit lower="-0.80285146" upper="0.01745329" effort="3.0" velocity="1.0"/>
         </joint>
         <link name="popup_plate_link">
             <xacro:mesh_visual filename="popup_top_plate.stl" xyz="0.238065 -0.62075 -0.91673" rpy="0 0 -1.57079633" material="shell"/>
@@ -81,7 +81,7 @@
             <child link="popup_plate_link"/>
             <origin xyz="-0.15426 0.00694 0.02039" rpy="0 0 0"/>
             <axis xyz="0 1 0"/>
-            <limit lower="-0.78539816" upper="0.0" effort="1.0" velocity="1.0"/>
+            <limit lower="-0.80285146" upper="0.01745329" effort="3.0" velocity="1.0"/>
         </joint>
     </xacro:macro>
 </robot>

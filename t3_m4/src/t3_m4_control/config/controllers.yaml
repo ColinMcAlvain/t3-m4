@@ -1,0 +1,53 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100
+    use_sim_time: true
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+    joint_trajectory_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+    wheel_velocity_controller:
+      type: velocity_controllers/JointGroupVelocityController
+
+joint_trajectory_controller:
+  ros__parameters:
+    joints:
+      - probe_deploy_joint
+      - probe_top_joint
+      - probe_front_joint
+      - neck_joint
+      - head_joint
+      - large_eye_joint
+      - popup_deploy_joint
+      - popup_electric_joint
+      - popup_plate_joint
+      - left_shoulder_joint
+      - left_front_arm_joint
+      - left_front_foot_joint
+      - right_shoulder_joint
+      - right_front_arm_joint
+      - right_front_foot_joint
+      - left_rear_foot_joint
+      - right_rear_foot_joint
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+    allow_partial_joints_goal: true
+
+wheel_velocity_controller:
+  ros__parameters:
+    joints:
+      - left_front_wheel_a1_joint
+      - left_front_wheel_a2_joint
+      - left_front_wheel_b1_joint
+      - left_front_wheel_b2_joint
+      - right_front_wheel_a1_joint
+      - right_front_wheel_a2_joint
+      - right_front_wheel_b1_joint
+      - right_front_wheel_b2_joint
+      - left_rear_wheel_1_joint
+      - left_rear_wheel_2_joint
+      - right_rear_wheel_1_joint
+      - right_rear_wheel_2_joint
