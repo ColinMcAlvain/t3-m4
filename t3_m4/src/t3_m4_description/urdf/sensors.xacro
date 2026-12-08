@@ -1,0 +1,96 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+    <xacro:macro name="t3_m4_sensors">
+        <xacro:property name="imu_xyz" value="-0.17 0 0.10"/>
+        <link name="imu_link"/>
+        <joint name="imu_joint" type="fixed">
+            <parent link="base_link"/>
+            <child link="imu_link"/>
+            <origin xyz="${imu_xyz}" rpy="0 0 0"/>
+        </joint>
+        <gazebo reference="base_link">
+            <sensor name="imu_sensor" type="imu">
+                <pose>${imu_xyz} 0 0 0</pose>
+                <always_on>true</always_on>
+                <update_rate>100</update_rate>
+                <topic>/imu</topic>
+                <gz_frame_id>imu_link</gz_frame_id>
+            </sensor>
+        </gazebo>
+        <xacro:property name="lidar_xyz" value="0 0 0.85"/>
+        <link name="lidar_link"/>
+        <joint name="lidar_joint" type="fixed">
+            <parent link="base_link"/>
+            <child link="lidar_link"/>
+            <origin xyz="${lidar_xyz}" rpy="0 0 0"/>
+        </joint>
+        <gazebo reference="base_link">
+            <sensor name="lidar_sensor" type="gpu_lidar">
+                <pose>${lidar_xyz} 0 0 0</pose>
+                <always_on>true</always_on>
+                <update_rate>10</update_rate>
+                <topic>/lidar</topic>
+                <gz_frame_id>lidar_link</gz_frame_id>
+                <visualize>true</visualize>
+                <lidar>
+                    <scan>
+                        <horizontal>
+                            <samples>720</samples>
+                            <resolution>1</resolution>
+                            <min_angle>-3.141592653589793</min_angle>
+                            <max_angle>3.141592653589793</max_angle>
+                        </horizontal>
+                        <vertical>
+                            <samples>1</samples>
+                            <resolution>1</resolution>
+                            <min_angle>0</min_angle>
+                            <max_angle>0</max_angle>
+                        </vertical>
+                    </scan>
+                    <range>
+                        <min>0.10</min>
+                        <max>12.0</max>
+                        <resolution>0.01</resolution>
+                    </range>
+                </lidar>
+            </sensor>
+        </gazebo>
+        <xacro:property name="camera_xyz" value="0.205 0.0002 0.001"/>
+        <link name="camera_link"/>
+        <joint name="camera_joint" type="fixed">
+            <parent link="large_eye_link"/>
+            <child link="camera_link"/>
+            <origin xyz="${camera_xyz}" rpy="0 0 0"/>
+        </joint>
+        <link name="camera_link_optical"/>
+        <joint name="camera_optical_joint" type="fixed">
+            <parent link="camera_link"/>
+            <child link="camera_link_optical"/>
+            <origin xyz="0 0 0" rpy="-1.5707963267948966 0 -1.5707963267948966"/>
+        </joint>
+        <gazebo reference="large_eye_link">
+          <sensor name="camera" type="rgbd_camera">
+            <pose>${camera_xyz} 0 0 0</pose>
+            <visualize>true</visualize>
+            <update_rate>20</update_rate>
+            <always_on>true</always_on>
+            <topic>/camera</topic>
+            <gz_frame_id>camera_link_optical</gz_frame_id>
+            <camera>
+              <camera_info_topic>/camera/camera_info</camera_info_topic>
+              <optical_frame_id>camera_link_optical</optical_frame_id>
+              <horizontal_fov>1.089</horizontal_fov>
+              <image>
+                <width>640</width>
+                <height>480</height>
+                <format>R8G8B8</format>
+              </image>
+              <clip>
+                <near>0.05</near>
+                <far>8.0</far>
+              </clip>
+            </camera>
+          </sensor>
+        </gazebo>
+    </xacro:macro>
+</robot>
