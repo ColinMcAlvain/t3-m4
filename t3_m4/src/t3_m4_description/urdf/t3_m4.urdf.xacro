@@ -9,10 +9,12 @@
     <xacro:include filename="front_legs.xacro"/>
     <xacro:include filename="rear_legs.xacro"/>
     <xacro:include filename="ros2_control.xacro"/>
+    <xacro:include filename="sensors.xacro"/>
     <xacro:t3_m4_body/>
     <xacro:t3_m4_head/>
     <xacro:t3_m4_front_legs/>
     <xacro:t3_m4_rear_legs/>
+    <xacro:t3_m4_sensors/>
     <xacro:if value="$(arg enable_ros2_control)">
         <xacro:t3_m4_ros2_control controllers_file="$(arg controllers_file)"/>
     </xacro:if>
