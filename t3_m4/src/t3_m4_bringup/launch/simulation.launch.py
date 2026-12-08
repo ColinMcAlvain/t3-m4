@@ -28,6 +28,7 @@ def generate_launch_description():
     ros_gz_sim_pkg = get_package_share_directory('ros_gz_sim')
     control_pkg = get_package_share_directory('t3_m4_control')
     bringup_pkg = get_package_share_directory('t3_m4_bringup')
+    localization_pkg = get_package_share_directory('t3_m4_localization')
 
     rviz_config = os.path.join(bringup_pkg, 'config', 'display.rviz')
 
@@ -133,6 +134,15 @@ def generate_launch_description():
         ]
     )
 
+    localization = IncludeLaunchDescription(
+        PythonLaunchDescriptionSource(
+            os.path.join(
+                localization_pkg, 'launch', 'localization.launch.py'
+            )
+        ),
+        launch_arguments={'use_sim_time': 'true'}.items()
+    )
+
     rviz = Node(
         package='rviz2',
         executable='rviz2',
@@ -172,10 +182,10 @@ def generate_launch_description():
 
     def on_controllers_exit(event, context):
         if event.returncode != 0:
-            return [LogInfo(msg='Controller activation failed; RViz and articulation GUI will not start.')]
-        return [rviz, articulation_gui]
+            return [LogInfo(msg='Controller activation failed; localization, RViz and articulation GUI will not start.')]
+        return [localization, rviz, articulation_gui]
 
-    start_rviz = RegisterEventHandler(
+    start_subsystems = RegisterEventHandler(
         OnProcessExit(
             target_action=controller_spawner,
             on_exit=on_controllers_exit
@@ -190,6 +200,6 @@ def generate_launch_description():
         robot_state_publisher,
         bridge,
         start_controllers,
-        start_rviz,
+        start_subsystems,
         spawn_robot
     ])
