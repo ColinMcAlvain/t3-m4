@@ -1,0 +1,11 @@
+collada_meshes: 117
+collision: 559
+local_references: 320
+sdf_documents: 12
+stl_meshes: 55
+textures: 114
+visual: 666
+visual_triangles: 111623
+
+PASS: XML, resource references, local mesh arrays, texture headers, world names and plugin declarations.
+Not a substitute for gz sdf -k or live Gazebo physics / rendering tests.

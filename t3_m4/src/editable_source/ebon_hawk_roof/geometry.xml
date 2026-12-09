@@ -1,0 +1,3867 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="ebon_hawk_roof">
+    <static>true</static>
+    <link name="upper_hull">
+      <collision name="roof_shell_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/roof_shell.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="roof_shell_visual" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/roof_shell.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.72 0.7 0.63 1</ambient>
+          <diffuse>0.72 0.7 0.63 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <collision name="upper_armor_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/upper_armor.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="upper_armor_visual" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/upper_armor.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.72 0.7 0.63 1</ambient>
+          <diffuse>0.72 0.7 0.63 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="paint_panel_0_visual" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/paint_panel_0.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.47 0.13 0.085 1</ambient>
+          <diffuse>0.47 0.13 0.085 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="paint_panel_1_visual" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/paint_panel_1.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.47 0.13 0.085 1</ambient>
+          <diffuse>0.47 0.13 0.085 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="paint_panel_2_visual" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/paint_panel_2.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.47 0.13 0.085 1</ambient>
+          <diffuse>0.47 0.13 0.085 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="paint_panel_3_visual" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/paint_panel_3.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.47 0.13 0.085 1</ambient>
+          <diffuse>0.47 0.13 0.085 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="paint_panel_4_visual" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/paint_panel_4.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.47 0.13 0.085 1</ambient>
+          <diffuse>0.47 0.13 0.085 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="paint_panel_5_visual" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/paint_panel_5.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.47 0.13 0.085 1</ambient>
+          <diffuse>0.47 0.13 0.085 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_0_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_0.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_1_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_1.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_2_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_2.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_3_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_3.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_4_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_4.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_5_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_5.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_6_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_6.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_7_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_7.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_8_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_8.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_9_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_9.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_10_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_10.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_11_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_11.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_12_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_12.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_13_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_13.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_14_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_14.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_15_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_15.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_16_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_16.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_17_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_17.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_18_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_18.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_19_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_19.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_20_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_20.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_21_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_21.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_22_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_22.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_23_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_23.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_24_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_24.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_25_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_25.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="panel_seam_26_visual" _family="metal">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/panel_seam_26.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <collision name="dorsal_turret_base_collision">
+        <pose>1.9000000 -2.5000000 4.9100000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.25</radius>
+            <length>0.45</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="dorsal_turret_base_visual">
+        <pose>1.9000000 -2.5000000 4.9100000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.25</radius>
+            <length>0.45</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <collision name="dorsal_turret_housing_collision">
+        <pose>1.9000000 -2.5000000 5.2500000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.82</radius>
+            <length>0.44</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="dorsal_turret_housing_visual">
+        <pose>1.9000000 -2.5000000 5.2500000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.82</radius>
+            <length>0.44</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <collision name="turret_barrel_0_collision">
+        <pose>3.1000000 -2.8800000 5.3100000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>2.0500000 0.1700000 0.1800000</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="turret_barrel_0_visual">
+        <pose>3.1000000 -2.8800000 5.3100000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>2.0500000 0.1700000 0.1800000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <collision name="turret_barrel_1_collision">
+        <pose>3.1000000 -2.1200000 5.3100000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>2.0500000 0.1700000 0.1800000</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="turret_barrel_1_visual">
+        <pose>3.1000000 -2.1200000 5.3100000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>2.0500000 0.1700000 0.1800000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <collision name="sensor_mast_collision">
+        <pose>-2.1000000 1.1000000 5.0900000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.15</radius>
+            <length>0.65</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="sensor_mast_visual">
+        <pose>-2.1000000 1.1000000 5.0900000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.15</radius>
+            <length>0.65</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <collision name="sensor_array_collision">
+        <pose>-2.1000000 1.1000000 5.4700000 0.0000000 0.4000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.65</radius>
+            <length>0.14</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="sensor_array_visual">
+        <pose>-2.1000000 1.1000000 5.4700000 0.0000000 0.4000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.65</radius>
+            <length>0.14</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.5300000 0.5600000 0.5800000 1.0000000</ambient>
+          <diffuse>0.5300000 0.5600000 0.5800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <collision name="roof_access_0_collision">
+        <pose>-12.0000000 9.5000000 4.8000000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>1.4000000 1.5000000 0.2000000</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="roof_access_0_visual">
+        <pose>-12.0000000 9.5000000 4.8000000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>1.4000000 1.5000000 0.2000000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_0_0_visual">
+        <pose>-12.4600000 9.5000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_0_1_visual">
+        <pose>-12.2300000 9.5000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_0_2_visual">
+        <pose>-12.0000000 9.5000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_0_3_visual">
+        <pose>-11.7700000 9.5000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_0_4_visual">
+        <pose>-11.5400000 9.5000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <collision name="roof_access_1_collision">
+        <pose>-12.0000000 -13.0000000 4.8000000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>1.4000000 1.5000000 0.2000000</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="roof_access_1_visual">
+        <pose>-12.0000000 -13.0000000 4.8000000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>1.4000000 1.5000000 0.2000000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_1_0_visual">
+        <pose>-12.4600000 -13.0000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_1_1_visual">
+        <pose>-12.2300000 -13.0000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_1_2_visual">
+        <pose>-12.0000000 -13.0000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_1_3_visual">
+        <pose>-11.7700000 -13.0000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_1_4_visual">
+        <pose>-11.5400000 -13.0000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <collision name="roof_access_2_collision">
+        <pose>-14.0000000 -2.4000000 4.8000000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>1.4000000 1.5000000 0.2000000</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="roof_access_2_visual">
+        <pose>-14.0000000 -2.4000000 4.8000000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>1.4000000 1.5000000 0.2000000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_2_0_visual">
+        <pose>-14.4600000 -2.4000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_2_1_visual">
+        <pose>-14.2300000 -2.4000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_2_2_visual">
+        <pose>-14.0000000 -2.4000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_2_3_visual">
+        <pose>-13.7700000 -2.4000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_2_4_visual">
+        <pose>-13.5400000 -2.4000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <collision name="roof_access_3_collision">
+        <pose>12.6000000 12.1000000 4.8000000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>1.4000000 1.5000000 0.2000000</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="roof_access_3_visual">
+        <pose>12.6000000 12.1000000 4.8000000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>1.4000000 1.5000000 0.2000000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_3_0_visual">
+        <pose>12.1400000 12.1000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_3_1_visual">
+        <pose>12.3700000 12.1000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_3_2_visual">
+        <pose>12.6000000 12.1000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_3_3_visual">
+        <pose>12.8300000 12.1000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_3_4_visual">
+        <pose>13.0600000 12.1000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <collision name="roof_access_4_collision">
+        <pose>12.6000000 -18.3000000 4.8000000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>1.4000000 1.5000000 0.2000000</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="roof_access_4_visual">
+        <pose>12.6000000 -18.3000000 4.8000000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>1.4000000 1.5000000 0.2000000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_4_0_visual">
+        <pose>12.1400000 -18.3000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_4_1_visual">
+        <pose>12.3700000 -18.3000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_4_2_visual">
+        <pose>12.6000000 -18.3000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_4_3_visual">
+        <pose>12.8300000 -18.3000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="roof_vent_4_4_visual">
+        <pose>13.0600000 -18.3000000 4.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0900000 1.1500000 0.0700000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="layered_armor_ivory" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/layered_armor_ivory.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.72 0.7 0.63 1</ambient>
+          <diffuse>0.72 0.7 0.63 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="layered_armor_alloy" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/layered_armor_alloy.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.51 0.54 0.55 1</ambient>
+          <diffuse>0.51 0.54 0.55 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="layered_armor_steel" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/layered_armor_steel.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.35 0.39 0.41 1</ambient>
+          <diffuse>0.35 0.39 0.41 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05356_visual" _family="metal">
+        <pose>1.9 -2.5 4.82 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.13</radius>
+            <length>0.14</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05357_visual" _family="metal">
+        <pose>1.9 -2.5 4.91 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.0</radius>
+            <length>0.14</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.51 0.54 0.55 1</ambient>
+          <diffuse>0.51 0.54 0.55 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05358_visual" _family="metal">
+        <pose>1.9 -2.5 5.02 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.94</radius>
+            <length>0.14</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.47 0.13 0.085 1</ambient>
+          <diffuse>0.47 0.13 0.085 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05359_visual" _family="metal">
+        <pose>1.9 -2.5 5.24 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.8</radius>
+            <length>0.14</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.35 0.39 0.41 1</ambient>
+          <diffuse>0.35 0.39 0.41 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05360_visual" _family="metal">
+        <pose>2.89 -2.5 4.96 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.15 0.1 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05361_visual" _family="metal">
+        <pose>2.81464 -2.12114 4.96 0 0 0.392699</pose>
+        <geometry>
+          <box>
+            <size>0.15 0.1 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05362_visual" _family="metal">
+        <pose>2.60004 -1.79996 4.96 0 0 0.785398</pose>
+        <geometry>
+          <box>
+            <size>0.15 0.1 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05363_visual" _family="metal">
+        <pose>2.27886 -1.58536 4.96 0 0 1.1781</pose>
+        <geometry>
+          <box>
+            <size>0.15 0.1 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05364_visual" _family="metal">
+        <pose>1.9 -1.51 4.96 0 0 1.5708</pose>
+        <geometry>
+          <box>
+            <size>0.15 0.1 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05365_visual" _family="metal">
+        <pose>1.52114 -1.58536 4.96 0 0 1.9635</pose>
+        <geometry>
+          <box>
+            <size>0.15 0.1 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05366_visual" _family="metal">
+        <pose>1.19996 -1.79996 4.96 0 0 2.35619</pose>
+        <geometry>
+          <box>
+            <size>0.15 0.1 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05367_visual" _family="metal">
+        <pose>0.985359 -2.12114 4.96 0 0 2.74889</pose>
+        <geometry>
+          <box>
+            <size>0.15 0.1 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05368_visual" _family="metal">
+        <pose>0.91 -2.5 4.96 0 0 3.14159</pose>
+        <geometry>
+          <box>
+            <size>0.15 0.1 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05369_visual" _family="metal">
+        <pose>0.985359 -2.87886 4.96 0 0 3.53429</pose>
+        <geometry>
+          <box>
+            <size>0.15 0.1 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05370_visual" _family="metal">
+        <pose>1.19996 -3.20004 4.96 0 0 3.92699</pose>
+        <geometry>
+          <box>
+            <size>0.15 0.1 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05371_visual" _family="metal">
+        <pose>1.52114 -3.41464 4.96 0 0 4.31969</pose>
+        <geometry>
+          <box>
+            <size>0.15 0.1 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05372_visual" _family="metal">
+        <pose>1.9 -3.49 4.96 0 0 4.71239</pose>
+        <geometry>
+          <box>
+            <size>0.15 0.1 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05373_visual" _family="metal">
+        <pose>2.27886 -3.41464 4.96 0 0 5.10509</pose>
+        <geometry>
+          <box>
+            <size>0.15 0.1 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05374_visual" _family="metal">
+        <pose>2.60004 -3.20004 4.96 0 0 5.49779</pose>
+        <geometry>
+          <box>
+            <size>0.15 0.1 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05375_visual" _family="metal">
+        <pose>2.81464 -2.87886 4.96 0 0 5.89049</pose>
+        <geometry>
+          <box>
+            <size>0.15 0.1 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05376_visual" _family="metal">
+        <pose>2.65 -2.88 5.31 0 1.5708 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.15</radius>
+            <length>0.18</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05377_visual" _family="metal">
+        <pose>3.35 -2.88 5.31 0 1.5708 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.15</radius>
+            <length>0.18</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05378_visual" _family="metal">
+        <pose>3.95 -2.88 5.31 0 1.5708 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.15</radius>
+            <length>0.18</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05379_visual" _family="metal">
+        <pose>2.65 -2.12 5.31 0 1.5708 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.15</radius>
+            <length>0.18</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05380_visual" _family="metal">
+        <pose>3.35 -2.12 5.31 0 1.5708 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.15</radius>
+            <length>0.18</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05381_visual" _family="metal">
+        <pose>3.95 -2.12 5.31 0 1.5708 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.15</radius>
+            <length>0.18</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05382_visual" _family="metal">
+        <pose>-12 8.81 4.94 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.48 0.11 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.51 0.54 0.55 1</ambient>
+          <diffuse>0.51 0.54 0.55 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05383_visual" _family="metal">
+        <pose>-12.64 9.5 4.94 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.11 1.38 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05384_visual" _family="metal">
+        <pose>-12 10.19 4.94 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.48 0.11 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.51 0.54 0.55 1</ambient>
+          <diffuse>0.51 0.54 0.55 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05385_visual" _family="metal">
+        <pose>-11.36 9.5 4.94 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.11 1.38 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05386_visual" _family="metal">
+        <pose>-12.52 9.5 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05387_visual" _family="metal">
+        <pose>-12.39 9.5 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05388_visual" _family="metal">
+        <pose>-12.26 9.5 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05389_visual" _family="metal">
+        <pose>-12.13 9.5 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05390_visual" _family="metal">
+        <pose>-12 9.5 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05391_visual" _family="metal">
+        <pose>-11.87 9.5 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05392_visual" _family="metal">
+        <pose>-11.74 9.5 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05393_visual" _family="metal">
+        <pose>-11.61 9.5 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05394_visual" _family="metal">
+        <pose>-11.48 9.5 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05395_visual" _family="metal">
+        <pose>-12 -13.69 4.94 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.48 0.11 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.51 0.54 0.55 1</ambient>
+          <diffuse>0.51 0.54 0.55 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05396_visual" _family="metal">
+        <pose>-12.64 -13 4.94 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.11 1.38 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05397_visual" _family="metal">
+        <pose>-12 -12.31 4.94 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.48 0.11 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.51 0.54 0.55 1</ambient>
+          <diffuse>0.51 0.54 0.55 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05398_visual" _family="metal">
+        <pose>-11.36 -13 4.94 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.11 1.38 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05399_visual" _family="metal">
+        <pose>-12.52 -13 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05400_visual" _family="metal">
+        <pose>-12.39 -13 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05401_visual" _family="metal">
+        <pose>-12.26 -13 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05402_visual" _family="metal">
+        <pose>-12.13 -13 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05403_visual" _family="metal">
+        <pose>-12 -13 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05404_visual" _family="metal">
+        <pose>-11.87 -13 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05405_visual" _family="metal">
+        <pose>-11.74 -13 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05406_visual" _family="metal">
+        <pose>-11.61 -13 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05407_visual" _family="metal">
+        <pose>-11.48 -13 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05408_visual" _family="metal">
+        <pose>-14 -3.09 4.94 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.48 0.11 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.51 0.54 0.55 1</ambient>
+          <diffuse>0.51 0.54 0.55 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05409_visual" _family="metal">
+        <pose>-14.64 -2.4 4.94 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.11 1.38 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05410_visual" _family="metal">
+        <pose>-14 -1.71 4.94 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.48 0.11 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.51 0.54 0.55 1</ambient>
+          <diffuse>0.51 0.54 0.55 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05411_visual" _family="metal">
+        <pose>-13.36 -2.4 4.94 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.11 1.38 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05412_visual" _family="metal">
+        <pose>-14.52 -2.4 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05413_visual" _family="metal">
+        <pose>-14.39 -2.4 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05414_visual" _family="metal">
+        <pose>-14.26 -2.4 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05415_visual" _family="metal">
+        <pose>-14.13 -2.4 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05416_visual" _family="metal">
+        <pose>-14 -2.4 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05417_visual" _family="metal">
+        <pose>-13.87 -2.4 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05418_visual" _family="metal">
+        <pose>-13.74 -2.4 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05419_visual" _family="metal">
+        <pose>-13.61 -2.4 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05420_visual" _family="metal">
+        <pose>-13.48 -2.4 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05421_visual" _family="metal">
+        <pose>12.6 11.41 4.94 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.48 0.11 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.51 0.54 0.55 1</ambient>
+          <diffuse>0.51 0.54 0.55 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05422_visual" _family="metal">
+        <pose>11.96 12.1 4.94 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.11 1.38 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05423_visual" _family="metal">
+        <pose>12.6 12.79 4.94 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.48 0.11 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.51 0.54 0.55 1</ambient>
+          <diffuse>0.51 0.54 0.55 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05424_visual" _family="metal">
+        <pose>13.24 12.1 4.94 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.11 1.38 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05425_visual" _family="metal">
+        <pose>12.08 12.1 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05426_visual" _family="metal">
+        <pose>12.21 12.1 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05427_visual" _family="metal">
+        <pose>12.34 12.1 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05428_visual" _family="metal">
+        <pose>12.47 12.1 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05429_visual" _family="metal">
+        <pose>12.6 12.1 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05430_visual" _family="metal">
+        <pose>12.73 12.1 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05431_visual" _family="metal">
+        <pose>12.86 12.1 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05432_visual" _family="metal">
+        <pose>12.99 12.1 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05433_visual" _family="metal">
+        <pose>13.12 12.1 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05434_visual" _family="metal">
+        <pose>12.6 -18.99 4.94 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.48 0.11 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.51 0.54 0.55 1</ambient>
+          <diffuse>0.51 0.54 0.55 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05435_visual" _family="metal">
+        <pose>11.96 -18.3 4.94 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.11 1.38 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05436_visual" _family="metal">
+        <pose>12.6 -17.61 4.94 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.48 0.11 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.51 0.54 0.55 1</ambient>
+          <diffuse>0.51 0.54 0.55 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05437_visual" _family="metal">
+        <pose>13.24 -18.3 4.94 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.11 1.38 0.13</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05438_visual" _family="metal">
+        <pose>12.08 -18.3 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05439_visual" _family="metal">
+        <pose>12.21 -18.3 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05440_visual" _family="metal">
+        <pose>12.34 -18.3 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05441_visual" _family="metal">
+        <pose>12.47 -18.3 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05442_visual" _family="metal">
+        <pose>12.6 -18.3 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05443_visual" _family="metal">
+        <pose>12.73 -18.3 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05444_visual" _family="metal">
+        <pose>12.86 -18.3 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05445_visual" _family="metal">
+        <pose>12.99 -18.3 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05446_visual" _family="metal">
+        <pose>13.12 -18.3 4.99 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.055 1.15 0.055</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05447_visual" _family="metal">
+        <pose>12 12.1 4.91 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.48 0.24 0.18</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05448_visual" _family="metal">
+        <pose>12 12.1 5.015 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.34 0.14 0.04</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.95 0.13 0.075 1</ambient>
+          <diffuse>0.95 0.13 0.075 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+          <emissive>0.95 0.13 0.075 1</emissive>
+        </material>
+      </visual>
+      <visual name="upgrade_05449_visual" _family="metal">
+        <pose>12 -18.3 4.91 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.48 0.24 0.18</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05450_visual" _family="metal">
+        <pose>12 -18.3 5.015 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.34 0.14 0.04</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.15 0.78 0.42 1</ambient>
+          <diffuse>0.15 0.78 0.42 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+          <emissive>0.15 0.78 0.42 1</emissive>
+        </material>
+      </visual>
+      <visual name="upgrade_05451_visual" _family="metal">
+        <pose>-15 6 4.91 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.48 0.24 0.18</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05452_visual" _family="metal">
+        <pose>-15 6 5.015 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.34 0.14 0.04</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.95 0.13 0.075 1</ambient>
+          <diffuse>0.95 0.13 0.075 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+          <emissive>0.95 0.13 0.075 1</emissive>
+        </material>
+      </visual>
+      <visual name="upgrade_05453_visual" _family="metal">
+        <pose>-15 -11 4.91 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.48 0.24 0.18</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+        </material>
+      </visual>
+      <visual name="upgrade_05454_visual" _family="metal">
+        <pose>-15 -11 5.015 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.34 0.14 0.04</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.15 0.78 0.42 1</ambient>
+          <diffuse>0.15 0.78 0.42 1</diffuse>
+          <specular>0.25 0.25 0.25 1</specular>
+          <emissive>0.15 0.78 0.42 1</emissive>
+        </material>
+      </visual>
+      <visual name="port_drive_cowl_visual" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/port_drive_cowl.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.720000 0.700000 0.630000 1.000000</ambient>
+          <diffuse>0.720000 0.700000 0.630000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <collision name="port_drive_cowl_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/port_drive_cowl.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="port_drive_recess_visual" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/port_drive_recess.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <collision name="port_drive_recess_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/port_drive_recess.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="superstructure_detail_0001" _family="brushed">
+        <pose>-12.850000 7.400000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0002" _family="brushed">
+        <pose>-12.478571 7.400000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0003" _family="brushed">
+        <pose>-12.107143 7.400000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0004" _family="brushed">
+        <pose>-11.735714 7.400000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0005" _family="brushed">
+        <pose>-11.364286 7.400000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0006" _family="brushed">
+        <pose>-10.992857 7.400000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0007" _family="brushed">
+        <pose>-10.621429 7.400000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0008" _family="brushed">
+        <pose>-10.250000 7.400000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0009" _family="brushed">
+        <pose>-9.878571 7.400000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0010" _family="brushed">
+        <pose>-9.507143 7.400000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0011" _family="brushed">
+        <pose>-9.135714 7.400000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0012" _family="brushed">
+        <pose>-8.764286 7.400000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0013" _family="brushed">
+        <pose>-8.392857 7.400000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0014" _family="brushed">
+        <pose>-8.021429 7.400000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0015" _family="brushed">
+        <pose>-7.650000 7.400000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0016" _family="paint">
+        <pose>-10.250000 6.220000 5.600000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>5.600000 0.140000 0.120000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.470000 0.130000 0.085000 1.000000</ambient>
+          <diffuse>0.470000 0.130000 0.085000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0017" _family="metal">
+        <pose>-10.250000 6.040000 5.600000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>5.200000 0.085000 0.080000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0018" _family="paint">
+        <pose>-10.250000 8.580000 5.600000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>5.600000 0.140000 0.120000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.470000 0.130000 0.085000 1.000000</ambient>
+          <diffuse>0.470000 0.130000 0.085000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0019" _family="metal">
+        <pose>-10.250000 8.760000 5.600000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>5.200000 0.085000 0.080000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0020" _family="metal">
+        <pose>-13.800000 7.400000 5.200000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.240000 0.750000 0.140000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0021" _family="metal">
+        <pose>-13.800000 7.400000 5.280000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.120000 0.460000 0.045000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.510000 0.110000 1.000000</ambient>
+          <diffuse>1.000000 0.510000 0.110000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+          <emissive>1.000000 0.510000 0.110000 1.000000</emissive>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0022" _family="metal">
+        <pose>-6.150000 7.400000 5.200000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.240000 0.750000 0.140000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0023" _family="metal">
+        <pose>-6.150000 7.400000 5.280000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.120000 0.460000 0.045000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.510000 0.110000 1.000000</ambient>
+          <diffuse>1.000000 0.510000 0.110000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+          <emissive>1.000000 0.510000 0.110000 1.000000</emissive>
+        </material>
+      </visual>
+      <visual name="starboard_drive_cowl_visual" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/starboard_drive_cowl.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.720000 0.700000 0.630000 1.000000</ambient>
+          <diffuse>0.720000 0.700000 0.630000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <collision name="starboard_drive_cowl_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/starboard_drive_cowl.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="starboard_drive_recess_visual" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/starboard_drive_recess.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <collision name="starboard_drive_recess_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/starboard_drive_recess.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="superstructure_detail_0024" _family="brushed">
+        <pose>-12.850000 -12.000000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0025" _family="brushed">
+        <pose>-12.478571 -12.000000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0026" _family="brushed">
+        <pose>-12.107143 -12.000000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0027" _family="brushed">
+        <pose>-11.735714 -12.000000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0028" _family="brushed">
+        <pose>-11.364286 -12.000000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0029" _family="brushed">
+        <pose>-10.992857 -12.000000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0030" _family="brushed">
+        <pose>-10.621429 -12.000000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0031" _family="brushed">
+        <pose>-10.250000 -12.000000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0032" _family="brushed">
+        <pose>-9.878571 -12.000000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0033" _family="brushed">
+        <pose>-9.507143 -12.000000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0034" _family="brushed">
+        <pose>-9.135714 -12.000000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0035" _family="brushed">
+        <pose>-8.764286 -12.000000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0036" _family="brushed">
+        <pose>-8.392857 -12.000000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0037" _family="brushed">
+        <pose>-8.021429 -12.000000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0038" _family="brushed">
+        <pose>-7.650000 -12.000000 5.710000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.130000 1.700000 0.130000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0039" _family="paint">
+        <pose>-10.250000 -13.180000 5.600000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>5.600000 0.140000 0.120000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.470000 0.130000 0.085000 1.000000</ambient>
+          <diffuse>0.470000 0.130000 0.085000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0040" _family="metal">
+        <pose>-10.250000 -13.360000 5.600000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>5.200000 0.085000 0.080000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0041" _family="paint">
+        <pose>-10.250000 -10.820000 5.600000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>5.600000 0.140000 0.120000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.470000 0.130000 0.085000 1.000000</ambient>
+          <diffuse>0.470000 0.130000 0.085000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0042" _family="metal">
+        <pose>-10.250000 -10.640000 5.600000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>5.200000 0.085000 0.080000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0043" _family="metal">
+        <pose>-13.800000 -12.000000 5.200000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.240000 0.750000 0.140000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0044" _family="metal">
+        <pose>-13.800000 -12.000000 5.280000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.120000 0.460000 0.045000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.510000 0.110000 1.000000</ambient>
+          <diffuse>1.000000 0.510000 0.110000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+          <emissive>1.000000 0.510000 0.110000 1.000000</emissive>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0045" _family="metal">
+        <pose>-6.150000 -12.000000 5.200000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.240000 0.750000 0.140000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0046" _family="metal">
+        <pose>-6.150000 -12.000000 5.280000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.120000 0.460000 0.045000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.510000 0.110000 1.000000</ambient>
+          <diffuse>1.000000 0.510000 0.110000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+          <emissive>1.000000 0.510000 0.110000 1.000000</emissive>
+        </material>
+      </visual>
+      <visual name="cockpit_dorsal_crown_visual" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/cockpit_dorsal_crown.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.720000 0.700000 0.630000 1.000000</ambient>
+          <diffuse>0.720000 0.700000 0.630000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <collision name="cockpit_dorsal_crown_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/cockpit_dorsal_crown.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="cockpit_dorsal_trim_visual" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/cockpit_dorsal_trim.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.470000 0.130000 0.085000 1.000000</ambient>
+          <diffuse>0.470000 0.130000 0.085000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <collision name="cockpit_dorsal_trim_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/cockpit_dorsal_trim.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="superstructure_detail_0047" _family="metal">
+        <pose>17.200000 -3.100000 5.400000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.045000 0.960000 0.025000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0048" _family="metal">
+        <pose>18.200000 -3.100000 5.400000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.045000 0.960000 0.025000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0049" _family="metal">
+        <pose>19.200000 -3.100000 5.400000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.045000 0.960000 0.025000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0050" _family="metal">
+        <pose>20.200000 -3.100000 5.400000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.045000 0.960000 0.025000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="central_dorsal_engineering_cover_visual" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/central_dorsal_engineering_cover.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.720000 0.700000 0.630000 1.000000</ambient>
+          <diffuse>0.720000 0.700000 0.630000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <collision name="central_dorsal_engineering_cover_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/central_dorsal_engineering_cover.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="central_access_recess_visual" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/central_access_recess.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <collision name="central_access_recess_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/central_access_recess.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="superstructure_detail_0051" _family="brushed">
+        <pose>-8.900000 -2.300000 5.540000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.260000 2.550000 0.120000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.350000 0.390000 0.410000 1.000000</ambient>
+          <diffuse>0.350000 0.390000 0.410000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0052" _family="brushed">
+        <pose>-8.440000 -2.300000 5.540000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.260000 2.550000 0.120000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.350000 0.390000 0.410000 1.000000</ambient>
+          <diffuse>0.350000 0.390000 0.410000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0053" _family="brushed">
+        <pose>-7.980000 -2.300000 5.540000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.260000 2.550000 0.120000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.350000 0.390000 0.410000 1.000000</ambient>
+          <diffuse>0.350000 0.390000 0.410000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0054" _family="brushed">
+        <pose>-7.520000 -2.300000 5.540000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.260000 2.550000 0.120000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.350000 0.390000 0.410000 1.000000</ambient>
+          <diffuse>0.350000 0.390000 0.410000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0055" _family="brushed">
+        <pose>-7.060000 -2.300000 5.540000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.260000 2.550000 0.120000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.350000 0.390000 0.410000 1.000000</ambient>
+          <diffuse>0.350000 0.390000 0.410000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0056" _family="brushed">
+        <pose>-6.600000 -2.300000 5.540000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.260000 2.550000 0.120000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.350000 0.390000 0.410000 1.000000</ambient>
+          <diffuse>0.350000 0.390000 0.410000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0057" _family="brushed">
+        <pose>-6.140000 -2.300000 5.540000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.260000 2.550000 0.120000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.350000 0.390000 0.410000 1.000000</ambient>
+          <diffuse>0.350000 0.390000 0.410000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0058" _family="brushed">
+        <pose>-5.680000 -2.300000 5.540000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.260000 2.550000 0.120000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.350000 0.390000 0.410000 1.000000</ambient>
+          <diffuse>0.350000 0.390000 0.410000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0059" _family="brushed">
+        <pose>-5.220000 -2.300000 5.540000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.260000 2.550000 0.120000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.350000 0.390000 0.410000 1.000000</ambient>
+          <diffuse>0.350000 0.390000 0.410000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0060" _family="paint">
+        <pose>-7.200000 -4.200000 5.250000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>4.650000 0.170000 0.180000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.470000 0.130000 0.085000 1.000000</ambient>
+          <diffuse>0.470000 0.130000 0.085000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0061" _family="metal">
+        <pose>-9.100000 -4.200000 5.350000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.160000 0.110000 0.060000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0062" _family="metal">
+        <pose>-8.340000 -4.200000 5.350000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.160000 0.110000 0.060000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0063" _family="metal">
+        <pose>-7.580000 -4.200000 5.350000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.160000 0.110000 0.060000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0064" _family="metal">
+        <pose>-6.820000 -4.200000 5.350000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.160000 0.110000 0.060000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0065" _family="metal">
+        <pose>-6.060000 -4.200000 5.350000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.160000 0.110000 0.060000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0066" _family="metal">
+        <pose>-5.300000 -4.200000 5.350000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.160000 0.110000 0.060000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0067" _family="paint">
+        <pose>-7.200000 -0.400000 5.250000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>4.650000 0.170000 0.180000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.470000 0.130000 0.085000 1.000000</ambient>
+          <diffuse>0.470000 0.130000 0.085000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0068" _family="metal">
+        <pose>-9.100000 -0.400000 5.350000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.160000 0.110000 0.060000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0069" _family="metal">
+        <pose>-8.340000 -0.400000 5.350000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.160000 0.110000 0.060000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0070" _family="metal">
+        <pose>-7.580000 -0.400000 5.350000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.160000 0.110000 0.060000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0071" _family="metal">
+        <pose>-6.820000 -0.400000 5.350000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.160000 0.110000 0.060000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0072" _family="metal">
+        <pose>-6.060000 -0.400000 5.350000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.160000 0.110000 0.060000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0073" _family="metal">
+        <pose>-5.300000 -0.400000 5.350000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.160000 0.110000 0.060000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="access_hatch_1p0_10p7_visual" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/access_hatch_1p0_10p7.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.350000 0.390000 0.410000 1.000000</ambient>
+          <diffuse>0.350000 0.390000 0.410000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <collision name="access_hatch_1p0_10p7_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/access_hatch_1p0_10p7.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="superstructure_detail_0074" _family="metal">
+        <pose>1.000000 10.700000 5.025000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>1.220000 1.050000 0.035000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0075" _family="metal">
+        <pose>0.550000 10.700000 5.060000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.110000 0.780000 0.050000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0076" _family="metal">
+        <pose>1.450000 10.700000 5.060000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.110000 0.780000 0.050000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0077" _family="metal">
+        <pose>1.000000 10.150000 5.060000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.460000 0.085000 0.045000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0078" _family="metal">
+        <pose>1.000000 11.250000 5.060000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.460000 0.085000 0.045000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="access_hatch_0p5_m15p2_visual" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/access_hatch_0p5_m15p2.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.350000 0.390000 0.410000 1.000000</ambient>
+          <diffuse>0.350000 0.390000 0.410000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <collision name="access_hatch_0p5_m15p2_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/access_hatch_0p5_m15p2.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="superstructure_detail_0079" _family="metal">
+        <pose>0.500000 -15.200000 5.025000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>1.220000 1.050000 0.035000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0080" _family="metal">
+        <pose>0.050000 -15.200000 5.060000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.110000 0.780000 0.050000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0081" _family="metal">
+        <pose>0.950000 -15.200000 5.060000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.110000 0.780000 0.050000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0082" _family="metal">
+        <pose>0.500000 -15.750000 5.060000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.460000 0.085000 0.045000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0083" _family="metal">
+        <pose>0.500000 -14.650000 5.060000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.460000 0.085000 0.045000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="access_hatch_m14p7_m6p5_visual" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/access_hatch_m14p7_m6p5.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.350000 0.390000 0.410000 1.000000</ambient>
+          <diffuse>0.350000 0.390000 0.410000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <collision name="access_hatch_m14p7_m6p5_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/access_hatch_m14p7_m6p5.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="superstructure_detail_0084" _family="metal">
+        <pose>-14.700000 -6.500000 5.025000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>1.220000 1.050000 0.035000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0085" _family="metal">
+        <pose>-15.150000 -6.500000 5.060000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.110000 0.780000 0.050000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0086" _family="metal">
+        <pose>-14.250000 -6.500000 5.060000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.110000 0.780000 0.050000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0087" _family="metal">
+        <pose>-14.700000 -7.050000 5.060000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.460000 0.085000 0.045000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0088" _family="metal">
+        <pose>-14.700000 -5.950000 5.060000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.460000 0.085000 0.045000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="access_hatch_m14p7_2p0_visual" _family="hull">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/access_hatch_m14p7_2p0.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.350000 0.390000 0.410000 1.000000</ambient>
+          <diffuse>0.350000 0.390000 0.410000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <collision name="access_hatch_m14p7_2p0_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/access_hatch_m14p7_2p0.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="superstructure_detail_0089" _family="metal">
+        <pose>-14.700000 2.000000 5.025000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>1.220000 1.050000 0.035000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0090" _family="metal">
+        <pose>-15.150000 2.000000 5.060000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.110000 0.780000 0.050000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0091" _family="metal">
+        <pose>-14.250000 2.000000 5.060000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.110000 0.780000 0.050000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0092" _family="metal">
+        <pose>-14.700000 1.450000 5.060000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.460000 0.085000 0.045000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0093" _family="metal">
+        <pose>-14.700000 2.550000 5.060000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.460000 0.085000 0.045000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0094" _family="metal">
+        <pose>-2.650000 1.100000 5.450000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.13</radius>
+            <length>0.72</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0095" _family="metal">
+        <pose>-2.650000 1.100000 5.820000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.2</radius>
+            <length>0.12</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0096" _family="metal">
+        <pose>-1.550000 1.100000 5.450000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.13</radius>
+            <length>0.72</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.510000 0.540000 0.550000 1.000000</ambient>
+          <diffuse>0.510000 0.540000 0.550000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0097" _family="metal">
+        <pose>-1.550000 1.100000 5.820000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.2</radius>
+            <length>0.12</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.130000 0.160000 1.000000</ambient>
+          <diffuse>0.100000 0.130000 0.160000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0098" _family="metal">
+        <pose>-2.100000 1.100000 5.730000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>1.350000 0.230000 0.170000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.350000 0.390000 0.410000 1.000000</ambient>
+          <diffuse>0.350000 0.390000 0.410000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+        </material>
+      </visual>
+      <visual name="superstructure_detail_0099" _family="metal">
+        <pose>-2.100000 1.100000 5.840000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.870000 0.120000 0.045000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100000 0.780000 1.000000 1.000000</ambient>
+          <diffuse>0.100000 0.780000 1.000000 1.000000</diffuse>
+          <specular>0.2 0.2 0.2 1</specular>
+          <emissive>0.100000 0.780000 1.000000 1.000000</emissive>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

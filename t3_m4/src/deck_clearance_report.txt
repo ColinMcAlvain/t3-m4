@@ -1,0 +1,6 @@
+Radius 0.20 m, spawn component 1: cockpit=yes, comms=yes, storage=yes, main=yes, port_dorm=yes, starboard_dorm=yes, medbay=yes, cargo=yes, garage=yes, engine=yes, turret=yes, ramp_top=yes
+Radius 0.30 m, spawn component 1: cockpit=yes, comms=yes, storage=yes, main=yes, port_dorm=yes, starboard_dorm=yes, medbay=yes, cargo=yes, garage=yes, engine=yes, turret=yes, ramp_top=yes
+Radius 0.35 m, spawn component 1: cockpit=yes, comms=yes, storage=yes, main=yes, port_dorm=yes, starboard_dorm=yes, medbay=yes, cargo=yes, garage=yes, engine=yes, turret=yes, ramp_top=yes
+Radius 0.40 m, spawn component 1: cockpit=yes, comms=yes, storage=yes, main=yes, port_dorm=yes, starboard_dorm=yes, medbay=yes, cargo=yes, garage=yes, engine=yes, turret=yes, ramp_top=yes
+Radius 0.45 m, spawn component 1: cockpit=yes, comms=no, storage=yes, main=yes, port_dorm=yes, starboard_dorm=yes, medbay=no, cargo=yes, garage=yes, engine=yes, turret=yes, ramp_top=yes
+Radius 0.50 m, spawn component 1: cockpit=yes, comms=no, storage=yes, main=yes, port_dorm=yes, starboard_dorm=yes, medbay=no, cargo=yes, garage=yes, engine=yes, turret=yes, ramp_top=no
