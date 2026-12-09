@@ -1,0 +1,276 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.9">
+  <model name="ebon_hawk_hangar_ceiling">
+    <static>true</static>
+    <link name="ceiling">
+      <collision name="ceiling_slab_collision">
+        <pose>0.0000000 0.0000000 15.2800000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>101.0000000 89.0000000 0.5500000</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="ceiling_slab_visual">
+        <pose>0.0000000 0.0000000 15.2800000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>101.0000000 89.0000000 0.5500000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3100000 0.3400000 0.3800000 1.0000000</ambient>
+          <diffuse>0.3100000 0.3400000 0.3800000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="ceiling_panel_seam_0_visual">
+        <pose>-45.0000000 0.0000000 14.9990000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0550000 88.0000000 0.0150000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="ceiling_panel_seam_1_visual">
+        <pose>-40.0000000 0.0000000 14.9990000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0550000 88.0000000 0.0150000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="ceiling_panel_seam_2_visual">
+        <pose>-35.0000000 0.0000000 14.9990000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0550000 88.0000000 0.0150000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="ceiling_panel_seam_3_visual">
+        <pose>-30.0000000 0.0000000 14.9990000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0550000 88.0000000 0.0150000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="ceiling_panel_seam_4_visual">
+        <pose>-25.0000000 0.0000000 14.9990000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0550000 88.0000000 0.0150000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="ceiling_panel_seam_5_visual">
+        <pose>-20.0000000 0.0000000 14.9990000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0550000 88.0000000 0.0150000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="ceiling_panel_seam_6_visual">
+        <pose>-15.0000000 0.0000000 14.9990000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0550000 88.0000000 0.0150000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="ceiling_panel_seam_7_visual">
+        <pose>-10.0000000 0.0000000 14.9990000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0550000 88.0000000 0.0150000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="ceiling_panel_seam_8_visual">
+        <pose>-5.0000000 0.0000000 14.9990000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0550000 88.0000000 0.0150000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="ceiling_panel_seam_9_visual">
+        <pose>0.0000000 0.0000000 14.9990000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0550000 88.0000000 0.0150000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="ceiling_panel_seam_10_visual">
+        <pose>5.0000000 0.0000000 14.9990000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0550000 88.0000000 0.0150000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="ceiling_panel_seam_11_visual">
+        <pose>10.0000000 0.0000000 14.9990000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0550000 88.0000000 0.0150000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="ceiling_panel_seam_12_visual">
+        <pose>15.0000000 0.0000000 14.9990000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0550000 88.0000000 0.0150000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="ceiling_panel_seam_13_visual">
+        <pose>20.0000000 0.0000000 14.9990000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0550000 88.0000000 0.0150000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="ceiling_panel_seam_14_visual">
+        <pose>25.0000000 0.0000000 14.9990000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0550000 88.0000000 0.0150000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="ceiling_panel_seam_15_visual">
+        <pose>30.0000000 0.0000000 14.9990000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0550000 88.0000000 0.0150000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="ceiling_panel_seam_16_visual">
+        <pose>35.0000000 0.0000000 14.9990000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0550000 88.0000000 0.0150000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="ceiling_panel_seam_17_visual">
+        <pose>40.0000000 0.0000000 14.9990000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0550000 88.0000000 0.0150000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+      <visual name="ceiling_panel_seam_18_visual">
+        <pose>45.0000000 0.0000000 14.9990000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.0550000 88.0000000 0.0150000</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1200000 0.1500000 0.1900000 1.0000000</ambient>
+          <diffuse>0.1200000 0.1500000 0.1900000 1.0000000</diffuse>
+          <specular>0.18 0.18 0.18 1</specular>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

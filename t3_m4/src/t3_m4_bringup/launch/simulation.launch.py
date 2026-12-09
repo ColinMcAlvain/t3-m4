@@ -15,7 +15,7 @@ from launch.conditions import IfCondition
 from launch.event_handlers import OnProcessExit
 from launch.events import Shutdown
 from launch.launch_description_sources import PythonLaunchDescriptionSource
-from launch.substitutions import Command, LaunchConfiguration
+from launch.substitutions import Command, LaunchConfiguration, PathJoinSubstitution, PythonExpression
 
 from launch_ros.actions import Node
 from launch_ros.parameter_descriptions import ParameterValue
@@ -48,9 +48,24 @@ def generate_launch_description():
         description_pkg, 'urdf', 't3_m4.urdf.xacro'
     )
 
-    world_file = os.path.join(
-        gazebo_pkg, 'worlds', 'empty.sdf'
+    world_arg = DeclareLaunchArgument(
+        'world',
+        default_value='empty',
+        description='Gazebo world name without the .sdf extension'
     )
+
+    spawn_x_arg = DeclareLaunchArgument('spawn_x', default_value='0.0')
+    spawn_y_arg = DeclareLaunchArgument('spawn_y', default_value='0.0')
+    spawn_z_arg = DeclareLaunchArgument('spawn_z', default_value=PythonExpression([
+        "'1.80' if '", LaunchConfiguration('world'),
+        "' in ('hangar', 'hangar_cutaway', 'hangar_enclosed') else '0.30'"
+    ]))
+    spawn_yaw_arg = DeclareLaunchArgument('spawn_yaw', default_value='0.0')
+
+    world_name = LaunchConfiguration('world')
+    world_file = PathJoinSubstitution([
+        gazebo_pkg, 'worlds', [world_name, '.sdf']
+    ])
 
     bridge_file = os.path.join(
         gazebo_pkg, 'config', 'bridge.yaml'
@@ -63,6 +78,11 @@ def generate_launch_description():
     resource_path = AppendEnvironmentVariable(
         name='GZ_SIM_RESOURCE_PATH',
         value=os.path.dirname(description_pkg)
+    )
+
+    models_path = AppendEnvironmentVariable(
+        name='GZ_SIM_RESOURCE_PATH',
+        value=os.path.join(gazebo_pkg, 'models')
     )
 
     robot_description = ParameterValue(
@@ -101,10 +121,13 @@ def generate_launch_description():
         executable='create',
         output='screen',
         arguments=[
-            '-world', 'empty',
+            '-world', world_name,
             '-topic', '/robot_description',
             '-name', 't3_m4',
-            '-z', '0.30'
+            '-x', LaunchConfiguration('spawn_x'),
+            '-y', LaunchConfiguration('spawn_y'),
+            '-z', LaunchConfiguration('spawn_z'),
+            '-Y', LaunchConfiguration('spawn_yaw')
         ]
     )
 
@@ -195,7 +218,13 @@ def generate_launch_description():
     return LaunchDescription([
         rviz_arg,
         gui_arg,
+        world_arg,
+        spawn_x_arg,
+        spawn_y_arg,
+        spawn_z_arg,
+        spawn_yaw_arg,
         resource_path,
+        models_path,
         gazebo,
         robot_state_publisher,
         bridge,
