@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>t3_m4_slam</name>
+  <version>0.0.0</version>
+  <description>LiDAR-based mapping and localization configuration for T3-M4.</description>
+  <maintainer email="todo@todo.todo">TODO</maintainer>
+  <license>TODO</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>slam_toolbox</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

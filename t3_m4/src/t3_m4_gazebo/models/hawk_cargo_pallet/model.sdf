@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="hawk_cargo_pallet">
+    <static>true</static>
+    <link name="body">
+      <collision name="upgrade_06373_collision">
+        <pose>0 0 0.12 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>2.35 1.7 0.24</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="upgrade_06374_collision">
+        <pose>-0.56 -0.4 0.72 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.06 0.76 0.96</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="upgrade_06384_collision">
+        <pose>-0.56 0.4 0.72 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.06 0.76 0.96</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="upgrade_06394_collision">
+        <pose>0.56 -0.4 0.72 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.06 0.76 0.96</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="upgrade_06404_collision">
+        <pose>0.56 0.4 0.72 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.06 0.76 0.96</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="batch_body_000">
+        <geometry>
+          <mesh>
+            <uri>model://hawk_cargo_pallet/meshes/batch_body_000.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://hawk_cargo_pallet/materials/textures/metal_25_33_40.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_body_001">
+        <geometry>
+          <mesh>
+            <uri>model://hawk_cargo_pallet/meshes/batch_body_001.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.39 0.3 0.2 1</ambient>
+          <diffuse>0.39 0.3 0.2 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://hawk_cargo_pallet/materials/textures/paint_99_76_51.png</albedo_map>
+              <metalness>0.16</metalness>
+              <roughness>0.64</roughness>
+              <normal_map>model://hawk_cargo_pallet/materials/textures/paint_normal.png</normal_map>
+              <roughness_map>model://hawk_cargo_pallet/materials/textures/paint_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_body_002">
+        <geometry>
+          <mesh>
+            <uri>model://hawk_cargo_pallet/meshes/batch_body_002.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.51 0.54 0.55 1</ambient>
+          <diffuse>0.51 0.54 0.55 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://hawk_cargo_pallet/materials/textures/metal_130_137_140.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

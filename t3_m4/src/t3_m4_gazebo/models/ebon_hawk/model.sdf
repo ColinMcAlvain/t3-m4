@@ -1,0 +1,2949 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="ebon_hawk">
+    <static>true</static>
+    <link name="ebon_hawk_bulkheads_structure">
+      <collision name="hull_00_collision">
+        <pose>22.200000 -3.100000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>4.117000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_01_collision">
+        <pose>21.975000 -5.325000 1.325000 0.000000 0.000000 -2.356194</pose>
+        <geometry>
+          <box>
+            <size>0.753396 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_02_collision">
+        <pose>20.175000 -5.550000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>3.267000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_03_collision">
+        <pose>17.850000 -5.025000 1.325000 0.000000 0.000000 2.530867</pose>
+        <geometry>
+          <box>
+            <size>1.947983 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_04_collision">
+        <pose>16.575000 -4.500000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>1.167000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_05_collision">
+        <pose>15.600000 -4.275000 1.325000 0.000000 0.000000 2.677945</pose>
+        <geometry>
+          <box>
+            <size>1.123231 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_06_collision">
+        <pose>14.650000 -3.425000 1.325000 0.000000 0.000000 2.245537</pose>
+        <geometry>
+          <box>
+            <size>1.717781 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_07_collision">
+        <pose>14.150000 -4.500000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>3.517000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_08_collision">
+        <pose>11.350000 -6.200000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>5.717000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_09_collision">
+        <pose>8.550000 -3.975000 1.325000 0.000000 0.000000 1.570796</pose>
+        <geometry>
+          <box>
+            <size>4.567000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_10_collision">
+        <pose>7.375000 -1.750000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>2.467000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_11_collision">
+        <pose>6.200000 -2.700000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>2.017000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_12_collision">
+        <pose>6.625000 -3.650000 1.325000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.967000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_13_collision">
+        <pose>7.050000 -5.350000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>3.517000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_14_collision">
+        <pose>5.600000 -7.050000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>3.017000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_15_collision">
+        <pose>4.150000 -6.475000 1.325000 0.000000 0.000000 1.570796</pose>
+        <geometry>
+          <box>
+            <size>1.267000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_16_collision">
+        <pose>3.700000 -6.250000 1.325000 0.000000 0.000000 -2.480549</pose>
+        <geometry>
+          <box>
+            <size>1.257175 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_17_collision">
+        <pose>2.650000 -7.000000 1.325000 0.000000 0.000000 -2.553590</pose>
+        <geometry>
+          <box>
+            <size>1.559221 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_18_collision">
+        <pose>1.525000 -7.600000 1.325000 0.000000 0.000000 -2.777614</pose>
+        <geometry>
+          <box>
+            <size>1.240610 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_19_collision">
+        <pose>1.000000 -8.575000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>1.667000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_20_collision">
+        <pose>4.400000 -9.350000 1.325000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>6.917000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_21_collision">
+        <pose>8.025000 -9.600000 1.325000 0.000000 0.000000 -0.837981</pose>
+        <geometry>
+          <box>
+            <size>0.789681 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_23_collision">
+        <pose>7.975000 -12.275000 1.325000 0.000000 0.000000 -2.356194</pose>
+        <geometry>
+          <box>
+            <size>0.894817 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_24_collision">
+        <pose>4.350000 -12.550000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>6.817000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_25_collision">
+        <pose>1.000000 -14.400000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>3.817000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_26_collision">
+        <pose>1.275000 -16.250000 1.325000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.667000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_27_collision">
+        <pose>1.550000 -15.925000 1.325000 0.000000 0.000000 1.570796</pose>
+        <geometry>
+          <box>
+            <size>0.767000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_28_collision">
+        <pose>4.725000 -15.600000 1.325000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>6.467000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_29_collision">
+        <pose>8.600000 -17.475000 1.325000 0.000000 0.000000 -1.213488</pose>
+        <geometry>
+          <box>
+            <size>4.119812 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_30_collision">
+        <pose>9.175000 -19.525000 1.325000 0.000000 0.000000 -2.191046</pose>
+        <geometry>
+          <box>
+            <size>0.547116 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_31_collision">
+        <pose>5.300000 -19.700000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>7.617000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_32_collision">
+        <pose>1.550000 -19.125000 1.325000 0.000000 0.000000 1.570796</pose>
+        <geometry>
+          <box>
+            <size>1.267000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_33_collision">
+        <pose>0.800000 -18.550000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>1.617000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_34_collision">
+        <pose>-0.275000 -18.375000 1.325000 0.000000 0.000000 2.647651</pose>
+        <geometry>
+          <box>
+            <size>0.855241 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_35_collision">
+        <pose>-0.875000 -17.825000 1.325000 0.000000 0.000000 2.203545</pose>
+        <geometry>
+          <box>
+            <size>1.047054 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_36_collision">
+        <pose>-1.225000 -16.750000 1.325000 0.000000 0.000000 1.677532</pose>
+        <geometry>
+          <box>
+            <size>1.525013 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_37_collision">
+        <pose>-2.600000 -16.050000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>2.717000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_38_collision">
+        <pose>-5.100000 -15.700000 1.325000 0.000000 0.000000 2.857799</pose>
+        <geometry>
+          <box>
+            <size>2.617000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_39_collision">
+        <pose>-7.300000 -14.825000 1.325000 0.000000 0.000000 2.658146</pose>
+        <geometry>
+          <box>
+            <size>2.375871 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_40_collision">
+        <pose>-9.250000 -13.625000 1.325000 0.000000 0.000000 2.523837</pose>
+        <geometry>
+          <box>
+            <size>2.447772 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_41_collision">
+        <pose>-10.825000 -12.225000 1.325000 0.000000 0.000000 2.282255</pose>
+        <geometry>
+          <box>
+            <size>2.031419 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_42_collision">
+        <pose>-11.850000 -10.800000 1.325000 0.000000 0.000000 2.089942</pose>
+        <geometry>
+          <box>
+            <size>1.729452 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_43_collision">
+        <pose>-11.900000 -9.850000 1.325000 0.000000 0.000000 0.620249</pose>
+        <geometry>
+          <box>
+            <size>0.977233 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_44_collision">
+        <pose>-11.275000 -9.750000 1.325000 0.000000 0.000000 -0.499347</pose>
+        <geometry>
+          <box>
+            <size>0.743498 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_45_collision">
+        <pose>-10.575000 -9.600000 1.325000 0.000000 0.000000 0.614663</pose>
+        <geometry>
+          <box>
+            <size>1.157433 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_46_collision">
+        <pose>-10.125000 -9.125000 1.325000 0.000000 0.000000 1.428899</pose>
+        <geometry>
+          <box>
+            <size>0.470553 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_47_collision">
+        <pose>-9.350000 -8.350000 1.325000 0.000000 0.000000 0.674741</pose>
+        <geometry>
+          <box>
+            <size>2.037937 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_48_collision">
+        <pose>-7.800000 -7.325000 1.325000 0.000000 0.000000 0.488334</pose>
+        <geometry>
+          <box>
+            <size>1.928767 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_49_collision">
+        <pose>-7.350000 -6.300000 1.325000 0.000000 0.000000 2.098871</pose>
+        <geometry>
+          <box>
+            <size>1.506244 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_50_collision">
+        <pose>-7.950000 -4.950000 1.325000 0.000000 0.000000 1.892547</pose>
+        <geometry>
+          <box>
+            <size>1.698139 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_51_collision">
+        <pose>-8.425000 -3.850000 1.325000 0.000000 0.000000 2.142134</pose>
+        <geometry>
+          <box>
+            <size>0.949166 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_52_collision">
+        <pose>-9.625000 -3.500000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>2.067000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_53_collision">
+        <pose>-12.000000 -4.100000 1.325000 0.000000 0.000000 -2.736701</pose>
+        <geometry>
+          <box>
+            <size>3.163309 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_54_collision">
+        <pose>-15.525000 -4.550000 1.325000 0.000000 0.000000 3.071121</pose>
+        <geometry>
+          <box>
+            <size>4.377575 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_55_collision">
+        <pose>-17.650000 -2.425000 1.325000 0.000000 0.000000 1.570796</pose>
+        <geometry>
+          <box>
+            <size>4.067000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_56_collision">
+        <pose>-15.525000 -0.250000 1.325000 0.000000 0.000000 0.093841</pose>
+        <geometry>
+          <box>
+            <size>4.385782 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_57_collision">
+        <pose>-12.000000 -0.650000 1.325000 0.000000 0.000000 -0.404892</pose>
+        <geometry>
+          <box>
+            <size>3.163309 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_58_collision">
+        <pose>-9.525000 -1.250000 1.325000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>2.267000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_59_collision">
+        <pose>-8.300000 -0.500000 1.325000 0.000000 0.000000 1.373401</pose>
+        <geometry>
+          <box>
+            <size>1.646706 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_60_collision">
+        <pose>-7.900000 0.950000 1.325000 0.000000 0.000000 1.227772</pose>
+        <geometry>
+          <box>
+            <size>1.603607 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_61_collision">
+        <pose>-7.400000 2.225000 1.325000 0.000000 0.000000 1.160669</pose>
+        <geometry>
+          <box>
+            <size>1.370994 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_62_collision">
+        <pose>-7.800000 3.025000 1.325000 0.000000 0.000000 2.808348</pose>
+        <geometry>
+          <box>
+            <size>1.492682 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_63_collision">
+        <pose>-10.325000 4.175000 1.325000 0.000000 0.000000 2.683293</pose>
+        <geometry>
+          <box>
+            <size>4.298507 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_64_collision">
+        <pose>-11.425000 5.900000 1.325000 0.000000 0.000000 0.801270</pose>
+        <geometry>
+          <box>
+            <size>2.344667 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_65_collision">
+        <pose>-9.900000 7.400000 1.325000 0.000000 0.000000 0.750929</pose>
+        <geometry>
+          <box>
+            <size>2.168828 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_66_collision">
+        <pose>-8.200000 8.725000 1.325000 0.000000 0.000000 0.581905</pose>
+        <geometry>
+          <box>
+            <size>2.391313 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_67_collision">
+        <pose>-6.150000 9.775000 1.325000 0.000000 0.000000 0.368696</pose>
+        <geometry>
+          <box>
+            <size>2.475495 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_68_collision">
+        <pose>-3.850000 10.400000 1.325000 0.000000 0.000000 0.165149</pose>
+        <geometry>
+          <box>
+            <size>2.550105 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_69_collision">
+        <pose>-1.925000 10.600000 1.325000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>1.567000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_70_collision">
+        <pose>-1.200000 11.225000 1.325000 0.000000 0.000000 1.570796</pose>
+        <geometry>
+          <box>
+            <size>1.367000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_71_collision">
+        <pose>-1.075000 12.350000 1.325000 0.000000 0.000000 1.325818</pose>
+        <geometry>
+          <box>
+            <size>1.147776 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_72_collision">
+        <pose>-0.600000 13.175000 1.325000 0.000000 0.000000 0.748378</pose>
+        <geometry>
+          <box>
+            <size>1.072249 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_73_collision">
+        <pose>0.125000 13.600000 1.325000 0.000000 0.000000 0.260602</pose>
+        <geometry>
+          <box>
+            <size>0.893209 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_74_collision">
+        <pose>1.050000 13.700000 1.325000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>1.217000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_75_collision">
+        <pose>1.600000 14.100000 1.325000 0.000000 0.000000 1.570796</pose>
+        <geometry>
+          <box>
+            <size>0.917000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_76_collision">
+        <pose>5.350000 14.500000 1.325000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>7.617000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_77_collision">
+        <pose>9.175000 14.275000 1.325000 0.000000 0.000000 -1.249046</pose>
+        <geometry>
+          <box>
+            <size>0.591342 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_78_collision">
+        <pose>8.575000 12.350000 1.325000 0.000000 0.000000 -1.948765</pose>
+        <geometry>
+          <box>
+            <size>3.775210 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_79_collision">
+        <pose>4.750000 10.650000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>6.417000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_80_collision">
+        <pose>1.600000 10.950000 1.325000 0.000000 0.000000 1.570796</pose>
+        <geometry>
+          <box>
+            <size>0.717000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_81_collision">
+        <pose>1.375000 11.250000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>0.567000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_82_collision">
+        <pose>1.150000 7.000000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>8.617000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_83_collision">
+        <pose>1.775000 2.600000 1.325000 0.000000 0.000000 -0.235545</pose>
+        <geometry>
+          <box>
+            <size>1.402496 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_84_collision">
+        <pose>2.975000 2.100000 1.325000 0.000000 0.000000 -0.546789</pose>
+        <geometry>
+          <box>
+            <size>1.463291 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_85_collision">
+        <pose>3.900000 1.400000 1.325000 0.000000 0.000000 -0.785398</pose>
+        <geometry>
+          <box>
+            <size>1.106949 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_86_collision">
+        <pose>4.525000 0.625000 1.325000 0.000000 0.000000 -0.996491</pose>
+        <geometry>
+          <box>
+            <size>1.129423 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_87_collision">
+        <pose>9.775000 0.200000 1.325000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>10.067000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_88_collision">
+        <pose>15.050000 -0.025000 1.325000 0.000000 0.000000 -0.643501</pose>
+        <geometry>
+          <box>
+            <size>0.867000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_89_collision">
+        <pose>15.875000 -1.025000 1.325000 0.000000 0.000000 -0.975386</pose>
+        <geometry>
+          <box>
+            <size>1.989165 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_90_collision">
+        <pose>16.675000 -1.800000 1.325000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.667000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_91_collision">
+        <pose>17.750000 -1.225000 1.325000 0.000000 0.000000 0.623199</pose>
+        <geometry>
+          <box>
+            <size>2.087406 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_92_collision">
+        <pose>20.150000 -0.650000 1.325000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>3.317000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="hull_93_collision">
+        <pose>21.975000 -0.875000 1.325000 0.000000 0.000000 -0.785398</pose>
+        <geometry>
+          <box>
+            <size>0.753396 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="comms_upper_00_collision">
+        <pose>13.675000 -2.275000 1.325000 0.000000 0.000000 2.306236</pose>
+        <geometry>
+          <box>
+            <size>1.532980 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="comms_upper_01_collision">
+        <pose>12.350000 -1.750000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>1.817000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="comms_lower_00_collision">
+        <pose>9.175000 -1.750000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>1.367000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="cockpit_door_port_00_collision">
+        <pose>6.200000 0.125000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>0.267000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="cockpit_door_starboard_00_collision">
+        <pose>6.200000 -1.675000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>0.267000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="storage_port_00_collision">
+        <pose>5.725000 -3.650000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>1.067000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="storage_port_01_collision">
+        <pose>5.075000 -3.925000 1.325000 0.000000 0.000000 -2.137526</pose>
+        <geometry>
+          <box>
+            <size>0.768920 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="storage_starboard_00_collision">
+        <pose>4.125000 -5.800000 1.325000 0.000000 0.000000 -1.325818</pose>
+        <geometry>
+          <box>
+            <size>0.323155 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="port_dorm_left_00_collision">
+        <pose>1.600000 13.550000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>0.417000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="port_dorm_right_00_collision">
+        <pose>1.600000 11.525000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>0.667000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="starboard_dorm_left_00_collision">
+        <pose>1.550000 -16.475000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>0.567000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="starboard_dorm_right_00_collision">
+        <pose>1.550000 -18.425000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>0.367000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="cargo_upper_00_collision">
+        <pose>-1.200000 7.950000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>5.417000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="cargo_upper_01_collision">
+        <pose>-1.975000 5.250000 1.325000 0.000000 0.000000 -3.077166</pose>
+        <geometry>
+          <box>
+            <size>1.670222 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="cargo_upper_02_collision">
+        <pose>-3.450000 4.975000 1.325000 0.000000 0.000000 -2.830594</pose>
+        <geometry>
+          <box>
+            <size>1.587544 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="cargo_upper_03_collision">
+        <pose>-4.800000 4.425000 1.325000 0.000000 0.000000 -2.677945</pose>
+        <geometry>
+          <box>
+            <size>1.570444 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="cargo_lower_00_collision">
+        <pose>-7.025000 2.900000 1.325000 0.000000 0.000000 -2.466852</pose>
+        <geometry>
+          <box>
+            <size>0.437156 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="medical_upper_00_collision">
+        <pose>-1.200000 1.075000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>4.967000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="medical_upper_01_collision">
+        <pose>-2.000000 -1.350000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>1.717000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="medical_curve_00_collision">
+        <pose>-4.950000 -1.350000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>1.017000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="medical_curve_01_collision">
+        <pose>-5.375000 -0.925000 1.325000 0.000000 0.000000 1.512041</pose>
+        <geometry>
+          <box>
+            <size>0.968469 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="medical_curve_02_collision">
+        <pose>-5.150000 0.150000 1.325000 0.000000 0.000000 1.272297</pose>
+        <geometry>
+          <box>
+            <size>1.477147 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="medical_curve_03_collision">
+        <pose>-4.500000 1.400000 1.325000 0.000000 0.000000 0.927295</pose>
+        <geometry>
+          <box>
+            <size>1.617000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="medical_curve_04_collision">
+        <pose>-3.525000 2.400000 1.325000 0.000000 0.000000 0.651077</pose>
+        <geometry>
+          <box>
+            <size>1.437038 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="medical_curve_05_collision">
+        <pose>-2.450000 3.075000 1.325000 0.000000 0.000000 0.463648</pose>
+        <geometry>
+          <box>
+            <size>1.346837 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="medical_curve_06_collision">
+        <pose>-1.550000 3.425000 1.325000 0.000000 0.000000 0.211093</pose>
+        <geometry>
+          <box>
+            <size>0.832891 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="main_turret_port_00_collision">
+        <pose>-1.200000 -1.550000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>0.517000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="main_turret_starboard_00_collision">
+        <pose>-1.200000 -6.300000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>6.217000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="ramp_port_upper_00_collision">
+        <pose>0.800000 -9.350000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>0.517000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="ramp_port_lower_00_collision">
+        <pose>-1.500000 -9.350000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>1.317000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="ramp_starboard_upper_00_collision">
+        <pose>0.800000 -12.550000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>0.517000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="ramp_starboard_lower_00_collision">
+        <pose>-1.500000 -12.550000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>1.317000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="ramp_starboard_lower_01_collision">
+        <pose>-2.100000 -14.300000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>3.617000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="ramp_aft_port_00_collision">
+        <pose>-1.550000 -9.725000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>0.867000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="ramp_aft_starboard_00_collision">
+        <pose>-1.550000 -12.175000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>0.867000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="garage_upper_00_collision">
+        <pose>-2.100000 -8.050000 1.325000 0.000000 0.000000 1.570796</pose>
+        <geometry>
+          <box>
+            <size>2.717000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="garage_upper_01_collision">
+        <pose>-2.675000 -6.150000 1.325000 0.000000 0.000000 2.334921</pose>
+        <geometry>
+          <box>
+            <size>1.779077 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="garage_upper_02_collision">
+        <pose>-3.800000 -5.550000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>1.217000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="garage_upper_03_collision">
+        <pose>-5.075000 -5.800000 1.325000 0.000000 0.000000 -2.809533</pose>
+        <geometry>
+          <box>
+            <size>1.650786 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="garage_turret_partition_00_collision">
+        <pose>-2.375000 -3.500000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>2.467000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="garage_turret_partition_01_collision">
+        <pose>-3.800000 -3.800000 1.325000 0.000000 0.000000 -2.265535</pose>
+        <geometry>
+          <box>
+            <size>0.898025 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="garage_turret_partition_02_collision">
+        <pose>-4.325000 -4.250000 1.325000 0.000000 0.000000 -2.642246</pose>
+        <geometry>
+          <box>
+            <size>0.743498 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="garage_turret_partition_03_collision">
+        <pose>-4.950000 -4.400000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>0.817000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="garage_turret_partition_04_collision">
+        <pose>-5.575000 -4.225000 1.325000 0.000000 0.000000 2.574863</pose>
+        <geometry>
+          <box>
+            <size>0.768920 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="garage_turret_partition_05_collision">
+        <pose>-6.025000 -3.775000 1.325000 0.000000 0.000000 2.137526</pose>
+        <geometry>
+          <box>
+            <size>0.768920 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="garage_turret_partition_06_collision">
+        <pose>-6.400000 -3.500000 1.325000 0.000000 0.000000 3.141593</pose>
+        <geometry>
+          <box>
+            <size>0.517000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="garage_turret_partition_07_collision">
+        <pose>-6.675000 -4.000000 1.325000 0.000000 0.000000 -1.719686</pose>
+        <geometry>
+          <box>
+            <size>1.128187 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="garage_turret_partition_08_collision">
+        <pose>-6.275000 -5.275000 1.325000 0.000000 0.000000 -1.020943</pose>
+        <geometry>
+          <box>
+            <size>1.934966 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="engine_door_port_00_collision">
+        <pose>-10.600000 -1.400000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>0.417000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="engine_door_starboard_00_collision">
+        <pose>-10.600000 -3.350000 1.325000 0.000000 0.000000 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>0.417000 0.180000 2.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <pose>0.0000000 0.0000000 1.5000000 0.0000000 0.0000000 0.0000000</pose>
+      <visual name="batch_ebon_hawk_bulkheads_structure_000">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_bulkheads_structure_000.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.3 0.32 0.33 1</ambient>
+          <diffuse>0.3 0.32 0.33 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/bulkhead_76_81_84.png</albedo_map>
+              <metalness>0.24</metalness>
+              <roughness>0.65</roughness>
+              <normal_map>model://ebon_hawk/materials/textures/bulkhead_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk/materials/textures/bulkhead_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_bulkheads_structure_001">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_bulkheads_structure_001.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.35 0.39 0.41 1</ambient>
+          <diffuse>0.35 0.39 0.41 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/brushed_89_99_104.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+              <normal_map>model://ebon_hawk/materials/textures/brushed_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk/materials/textures/brushed_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_bulkheads_structure_002">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_bulkheads_structure_002.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.3 0.32 0.33 1</ambient>
+          <diffuse>0.3 0.32 0.33 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_76_81_84.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_bulkheads_structure_003">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_bulkheads_structure_003.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_25_33_40.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_bulkheads_structure_004">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_bulkheads_structure_004.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.51 0.54 0.55 1</ambient>
+          <diffuse>0.51 0.54 0.55 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_130_137_140.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_bulkheads_structure_005">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_bulkheads_structure_005.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.47 0.13 0.085 1</ambient>
+          <diffuse>0.47 0.13 0.085 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_119_33_21.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+    <link name="ebon_hawk_deck_structure">
+      <pose>0.0000000 0.0000000 1.5000000 0.0000000 0.0000000 0.0000000</pose>
+      <visual name="batch_ebon_hawk_deck_structure_000">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_deck_structure_000.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.35 0.39 0.41 1</ambient>
+          <diffuse>0.35 0.39 0.41 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/deck_89_99_104.png</albedo_map>
+              <metalness>0.32</metalness>
+              <roughness>0.74</roughness>
+              <normal_map>model://ebon_hawk/materials/textures/deck_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk/materials/textures/deck_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+    <link name="ebon_hawk_furnishings_structure">
+      <collision name="cockpit_forward_console_collision">
+        <pose>21.250000 -3.050000 0.610000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.500000 3.650000 1.220000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="pilot_seat_collision">
+        <pose>19.750000 -1.900000 0.455000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>1.000000 0.850000 0.910000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="copilot_seat_collision">
+        <pose>19.750000 -4.300000 0.455000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>1.000000 0.850000 0.910000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="cockpit_port_station_collision">
+        <pose>18.300000 -1.100000 0.590000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.750000 0.500000 1.180000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="cockpit_starboard_station_collision">
+        <pose>18.300000 -4.950000 0.590000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.750000 0.500000 1.180000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="comms_forward_console_collision">
+        <pose>13.400000 -5.100000 0.630000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.650000 1.400000 1.260000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="comms_starboard_console_collision">
+        <pose>11.050000 -5.600000 0.620000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>2.200000 0.650000 1.240000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="comms_seat_collision">
+        <pose>11.200000 -4.300000 0.425000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.800000 0.750000 0.850000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="storage_rack_collision">
+        <pose>6.450000 -6.000000 0.810000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.550000 1.450000 1.620000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="main_holotable_base_collision">
+        <pose>2.050000 -2.500000 0.470000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.78</radius>
+            <length>0.94</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="main_holotable_top_collision">
+        <pose>2.050000 -2.500000 1.030000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.04</radius>
+            <length>0.18</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="main_holotable_projector_collision">
+        <pose>2.050000 -2.500000 1.230000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.3</radius>
+            <length>0.22</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="main_hold_terminal_collision">
+        <pose>1.550000 -4.600000 0.620000 0.000000 0.000000 -0.436332</pose>
+        <geometry>
+          <box>
+            <size>1.150000 0.650000 1.240000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="port_bunk_0_collision">
+        <pose>7.050000 14.000000 0.400000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>1.500000 0.700000 0.800000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="port_bunk_1_collision">
+        <pose>5.050000 14.000000 0.400000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>1.500000 0.700000 0.800000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="port_bunk_2_collision">
+        <pose>3.000000 14.000000 0.400000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>1.500000 0.700000 0.800000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="port_locker_collision">
+        <pose>8.350000 14.000000 0.825000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.700000 0.650000 1.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="starboard_bunk_0_collision">
+        <pose>7.050000 -19.150000 0.400000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>1.500000 0.700000 0.800000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="starboard_bunk_1_collision">
+        <pose>5.050000 -19.150000 0.400000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>1.500000 0.700000 0.800000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="starboard_bunk_2_collision">
+        <pose>3.000000 -19.150000 0.400000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>1.500000 0.700000 0.800000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="starboard_locker_collision">
+        <pose>8.350000 -19.150000 0.825000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.700000 0.650000 1.650000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="medical_bed_collision">
+        <pose>-2.400000 0.750000 0.410000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>1.600000 1.050000 0.820000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="medical_monitor_collision">
+        <pose>-1.900000 2.350000 0.675000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.750000 0.600000 1.350000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="medical_cabinet_collision">
+        <pose>-4.900000 -0.650000 0.635000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.600000 0.600000 1.270000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="turret_access_console_collision">
+        <pose>-4.750000 -3.600000 0.605000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.950000 0.600000 1.210000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="cargo_crate_1_collision">
+        <pose>-2.650000 9.600000 0.740000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>1.150000 1.050000 1.480000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="cargo_crate_2_collision">
+        <pose>-4.900000 9.250000 0.690000 0.000000 0.000000 0.261799</pose>
+        <geometry>
+          <box>
+            <size>1.050000 0.900000 1.380000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="cargo_crate_3_collision">
+        <pose>-9.900000 6.600000 0.730000 0.000000 0.000000 -0.558505</pose>
+        <geometry>
+          <box>
+            <size>1.000000 1.150000 1.460000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="cargo_crate_4_collision">
+        <pose>-9.600000 5.400000 0.425000 0.000000 0.000000 0.349066</pose>
+        <geometry>
+          <box>
+            <size>0.950000 0.800000 0.850000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="cargo_drum_collision">
+        <pose>-3.150000 8.000000 0.680000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.39</radius>
+            <length>1.36</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="garage_toolbench_collision">
+        <pose>-3.650000 -14.400000 0.615000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>0.750000 1.900000 1.230000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="garage_spares_collision">
+        <pose>-8.350000 -13.250000 0.690000 0.000000 0.000000 0.523599</pose>
+        <geometry>
+          <box>
+            <size>0.900000 1.100000 1.380000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="garage_workstation_collision">
+        <pose>-10.850000 -10.850000 0.650000 0.000000 0.000000 -0.610865</pose>
+        <geometry>
+          <box>
+            <size>1.000000 0.950000 1.300000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="engine_port_bank_collision">
+        <pose>-15.050000 -0.600000 0.840000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>3.200000 0.500000 1.680000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="engine_starboard_bank_collision">
+        <pose>-15.050000 -4.200000 0.840000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>3.200000 0.500000 1.680000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="engine_reactor_collision">
+        <pose>-15.450000 -2.450000 0.875000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.43</radius>
+            <length>1.75</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="engine_forward_controls_collision">
+        <pose>-12.600000 -3.700000 0.590000 0.000000 0.000000 0.000000</pose>
+        <geometry>
+          <box>
+            <size>1.000000 0.600000 1.180000</size>
+          </box>
+        </geometry>
+      </collision>
+      <pose>0.0000000 0.0000000 1.5000000 0.0000000 0.0000000 0.0000000</pose>
+      <visual name="batch_ebon_hawk_furnishings_structure_000">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_furnishings_structure_000.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.35 0.39 0.41 1</ambient>
+          <diffuse>0.35 0.39 0.41 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/brushed_89_99_104.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+              <normal_map>model://ebon_hawk/materials/textures/brushed_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk/materials/textures/brushed_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_furnishings_structure_001">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_furnishings_structure_001.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_25_33_40.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_furnishings_structure_002">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_furnishings_structure_002.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.35 0.39 0.41 1</ambient>
+          <diffuse>0.35 0.39 0.41 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/paint_89_99_104.png</albedo_map>
+              <metalness>0.16</metalness>
+              <roughness>0.64</roughness>
+              <normal_map>model://ebon_hawk/materials/textures/paint_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk/materials/textures/paint_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_furnishings_structure_003">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_furnishings_structure_003.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.21 0.26 0.32 1</ambient>
+          <diffuse>0.21 0.26 0.32 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_53_66_81.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_furnishings_structure_004">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_furnishings_structure_004.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.55 0.61 0.65 1</ambient>
+          <diffuse>0.55 0.61 0.65 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_140_155_165.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_furnishings_structure_005">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_furnishings_structure_005.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.12 0.21 0.29 1</ambient>
+          <diffuse>0.12 0.21 0.29 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_30_53_73.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_furnishings_structure_006">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_furnishings_structure_006.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.39 0.3 0.2 1</ambient>
+          <diffuse>0.39 0.3 0.2 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/paint_99_76_51.png</albedo_map>
+              <metalness>0.16</metalness>
+              <roughness>0.64</roughness>
+              <normal_map>model://ebon_hawk/materials/textures/paint_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk/materials/textures/paint_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_furnishings_structure_007">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_furnishings_structure_007.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.3 0.34 0.39 1</ambient>
+          <diffuse>0.3 0.34 0.39 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_76_86_99.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_furnishings_structure_008">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_furnishings_structure_008.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.51 0.54 0.55 1</ambient>
+          <diffuse>0.51 0.54 0.55 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_130_137_140.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_furnishings_structure_009">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_furnishings_structure_009.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.78 1 1</ambient>
+          <diffuse>0.1 0.78 1 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.1 0.78 1 1</emissive>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_furnishings_structure_010">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_furnishings_structure_010.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 0.51 0.11 1</ambient>
+          <diffuse>1 0.51 0.11 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>1 0.51 0.11 1</emissive>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_furnishings_structure_011">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_furnishings_structure_011.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.15 0.78 0.42 1</ambient>
+          <diffuse>0.15 0.78 0.42 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.15 0.78 0.42 1</emissive>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_furnishings_structure_012">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_furnishings_structure_012.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.29 0.34 0.35 1</ambient>
+          <diffuse>0.29 0.34 0.35 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/fabric_73_86_89.png</albedo_map>
+              <metalness>0.0</metalness>
+              <roughness>0.91</roughness>
+              <normal_map>model://ebon_hawk/materials/textures/fabric_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk/materials/textures/fabric_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_furnishings_structure_013">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_furnishings_structure_013.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.045 0.055 0.065 1</ambient>
+          <diffuse>0.045 0.055 0.065 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_11_14_16.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_furnishings_structure_014">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_furnishings_structure_014.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.08 0.33 0.45 1</ambient>
+          <diffuse>0.08 0.33 0.45 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/galaxy_20_84_114.png</albedo_map>
+              <metalness>0.0</metalness>
+              <roughness>0.4</roughness>
+            </metal>
+          </pbr>
+          <emissive>0.04 0.11 0.16 1</emissive>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_furnishings_structure_015">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_furnishings_structure_015.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.08 0.33 0.45 1</ambient>
+          <diffuse>0.08 0.33 0.45 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/console_20_84_114.png</albedo_map>
+              <metalness>0.0</metalness>
+              <roughness>0.4</roughness>
+            </metal>
+          </pbr>
+          <emissive>0.04 0.11 0.16 1</emissive>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_furnishings_structure_016">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_furnishings_structure_016.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.39 0.3 0.2 1</ambient>
+          <diffuse>0.39 0.3 0.2 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_99_76_51.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+    <link name="ebon_hawk_trim_structure">
+      <pose>0.0000000 0.0000000 1.5000000 0.0000000 0.0000000 0.0000000</pose>
+      <visual name="batch_ebon_hawk_trim_structure_000">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_trim_structure_000.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.49 0.55 0.63 1</ambient>
+          <diffuse>0.49 0.55 0.63 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_124_140_160.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_trim_structure_001">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_trim_structure_001.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.78 0.55 0.17 1</ambient>
+          <diffuse>0.78 0.55 0.17 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/paint_198_140_43.png</albedo_map>
+              <metalness>0.16</metalness>
+              <roughness>0.64</roughness>
+              <normal_map>model://ebon_hawk/materials/textures/paint_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk/materials/textures/paint_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_trim_structure_002">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_trim_structure_002.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.65 0.52 0.23 1</ambient>
+          <diffuse>0.65 0.52 0.23 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_165_132_58.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_trim_structure_003">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_trim_structure_003.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_25_33_40.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_trim_structure_004">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_trim_structure_004.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.72 0.86 1 1</ambient>
+          <diffuse>0.72 0.86 1 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.72 0.86 1 1</emissive>
+        </material>
+      </visual>
+      <visual name="batch_ebon_hawk_trim_structure_005">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_ebon_hawk_trim_structure_005.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.47 0.13 0.085 1</ambient>
+          <diffuse>0.47 0.13 0.085 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_119_33_21.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+    <link name="hull_and_landing_deck">
+      <collision name="lower_keel_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/lower_keel.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="main_deck_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/main_deck.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="engine_fairings_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/engine_fairings.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="landing_foot_0_collision">
+        <pose>12.4000000 -2.8000000 0.1200000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>2.0500000 1.5500000 0.2400000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="landing_piston_0_collision">
+        <pose>12.4000000 -2.8000000 0.5500000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.25</radius>
+            <length>0.82</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="landing_collar_0_collision">
+        <pose>12.4000000 -2.8000000 0.6900000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.43</radius>
+            <length>0.42</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="gear_housing_0_collision">
+        <pose>12.4000000 -2.8000000 1.0200000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>1.1500000 1.0000000 0.5200000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="landing_foot_1_collision">
+        <pose>-11.0000000 9.4000000 0.1200000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>2.0500000 1.5500000 0.2400000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="landing_piston_1_collision">
+        <pose>-11.0000000 9.4000000 0.5500000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.25</radius>
+            <length>0.82</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="landing_collar_1_collision">
+        <pose>-11.0000000 9.4000000 0.6900000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.43</radius>
+            <length>0.42</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="gear_housing_1_collision">
+        <pose>-11.0000000 9.4000000 1.0200000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>1.1500000 1.0000000 0.5200000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="landing_foot_2_collision">
+        <pose>-11.0000000 -13.4000000 0.1200000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>2.0500000 1.5500000 0.2400000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="landing_piston_2_collision">
+        <pose>-11.0000000 -13.4000000 0.5500000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.25</radius>
+            <length>0.82</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="landing_collar_2_collision">
+        <pose>-11.0000000 -13.4000000 0.6900000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.43</radius>
+            <length>0.42</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="gear_housing_2_collision">
+        <pose>-11.0000000 -13.4000000 1.0200000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>1.1500000 1.0000000 0.5200000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="landing_foot_3_collision">
+        <pose>3.8000000 12.2000000 0.1200000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>2.0500000 1.5500000 0.2400000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="landing_piston_3_collision">
+        <pose>3.8000000 12.2000000 0.5500000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.25</radius>
+            <length>0.82</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="landing_collar_3_collision">
+        <pose>3.8000000 12.2000000 0.6900000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.43</radius>
+            <length>0.42</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="gear_housing_3_collision">
+        <pose>3.8000000 12.2000000 1.0200000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>1.1500000 1.0000000 0.5200000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="landing_foot_4_collision">
+        <pose>3.8000000 -17.8000000 0.1200000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>2.0500000 1.5500000 0.2400000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="landing_piston_4_collision">
+        <pose>3.8000000 -17.8000000 0.5500000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.25</radius>
+            <length>0.82</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="landing_collar_4_collision">
+        <pose>3.8000000 -17.8000000 0.6900000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.43</radius>
+            <length>0.42</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="gear_housing_4_collision">
+        <pose>3.8000000 -17.8000000 1.0200000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>1.1500000 1.0000000 0.5200000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="boarding_ramp_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/boarding_ramp.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="ramp_curb_0_collision">
+        <pose>12.7500000 -11.9900000 0.8500000 0.0000000 0.1651487 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>9.1241438 0.1300000 0.1900000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="ramp_curb_1_collision">
+        <pose>12.7500000 -9.8600000 0.8500000 0.0000000 0.1651487 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>9.1241438 0.1300000 0.1900000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="boarding_header_collision">
+        <pose>8.2100000 -10.9250000 3.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.2400000 2.4000000 0.4300000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="boarding_jamb_0_collision">
+        <pose>8.1900000 -12.0550000 2.6000000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.2200000 0.1600000 2.2000000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="boarding_jamb_1_collision">
+        <pose>8.1900000 -9.7950000 2.6000000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>0.2200000 0.1600000 2.2000000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="port_engine_cowling_collision">
+        <pose>-17.0500000 8.0000000 2.4500000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>2.4500000 2.8000000 2.0500000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="port_engine_nozzle_0_collision">
+        <pose>-18.4400000 7.2000000 2.4200000 0.0000000 1.5707963 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.36</radius>
+            <length>0.72</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="port_engine_nozzle_1_collision">
+        <pose>-18.4400000 8.0000000 2.4200000 0.0000000 1.5707963 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.36</radius>
+            <length>0.72</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="port_engine_nozzle_2_collision">
+        <pose>-18.4400000 8.8000000 2.4200000 0.0000000 1.5707963 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.36</radius>
+            <length>0.72</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="starboard_engine_cowling_collision">
+        <pose>-16.5500000 -13.0000000 2.4500000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>2.4500000 2.8000000 2.0500000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="starboard_engine_nozzle_0_collision">
+        <pose>-17.9400000 -13.8000000 2.4200000 0.0000000 1.5707963 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.36</radius>
+            <length>0.72</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="starboard_engine_nozzle_1_collision">
+        <pose>-17.9400000 -13.0000000 2.4200000 0.0000000 1.5707963 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.36</radius>
+            <length>0.72</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="starboard_engine_nozzle_2_collision">
+        <pose>-17.9400000 -12.2000000 2.4200000 0.0000000 1.5707963 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.36</radius>
+            <length>0.72</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="batch_hull_and_landing_deck_000">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_hull_and_landing_deck_000.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.35 0.39 0.41 1</ambient>
+          <diffuse>0.35 0.39 0.41 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/hull_89_99_104.png</albedo_map>
+              <metalness>0.28</metalness>
+              <roughness>0.53</roughness>
+              <normal_map>model://ebon_hawk/materials/textures/hull_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk/materials/textures/hull_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_hull_and_landing_deck_001">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_hull_and_landing_deck_001.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.72 0.7 0.63 1</ambient>
+          <diffuse>0.72 0.7 0.63 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/hull_183_178_160.png</albedo_map>
+              <metalness>0.28</metalness>
+              <roughness>0.53</roughness>
+              <normal_map>model://ebon_hawk/materials/textures/hull_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk/materials/textures/hull_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_hull_and_landing_deck_002">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_hull_and_landing_deck_002.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.47 0.13 0.085 1</ambient>
+          <diffuse>0.47 0.13 0.085 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/hull_119_33_21.png</albedo_map>
+              <metalness>0.28</metalness>
+              <roughness>0.53</roughness>
+              <normal_map>model://ebon_hawk/materials/textures/hull_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk/materials/textures/hull_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_hull_and_landing_deck_003">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_hull_and_landing_deck_003.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.42 0.12 0.09 1</ambient>
+          <diffuse>0.42 0.12 0.09 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_107_30_22.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_hull_and_landing_deck_004">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_hull_and_landing_deck_004.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.7 0.71 0.7 1</ambient>
+          <diffuse>0.7 0.71 0.7 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_178_181_178.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_hull_and_landing_deck_005">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_hull_and_landing_deck_005.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.12 0.15 0.19 1</ambient>
+          <diffuse>0.12 0.15 0.19 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_30_38_48.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_hull_and_landing_deck_006">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_hull_and_landing_deck_006.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.53 0.56 0.58 1</ambient>
+          <diffuse>0.53 0.56 0.58 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_135_142_147.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_hull_and_landing_deck_007">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_hull_and_landing_deck_007.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.31 0.34 0.38 1</ambient>
+          <diffuse>0.31 0.34 0.38 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_79_86_96.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_hull_and_landing_deck_008">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_hull_and_landing_deck_008.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.12 0.56 0.75 1</ambient>
+          <diffuse>0.12 0.56 0.75 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.15 0.75 1 1</emissive>
+        </material>
+      </visual>
+      <visual name="batch_hull_and_landing_deck_009">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_hull_and_landing_deck_009.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/deck_25_33_40.png</albedo_map>
+              <metalness>0.32</metalness>
+              <roughness>0.74</roughness>
+              <normal_map>model://ebon_hawk/materials/textures/deck_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk/materials/textures/deck_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_hull_and_landing_deck_010">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_hull_and_landing_deck_010.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 0.51 0.11 1</ambient>
+          <diffuse>1 0.51 0.11 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>1 0.51 0.11 1</emissive>
+        </material>
+      </visual>
+      <visual name="batch_hull_and_landing_deck_011">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_hull_and_landing_deck_011.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.08 0.33 0.45 1</ambient>
+          <diffuse>0.08 0.33 0.45 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/glass_20_84_114.png</albedo_map>
+              <metalness>0.2</metalness>
+              <roughness>0.24</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_hull_and_landing_deck_012">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_hull_and_landing_deck_012.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.51 0.54 0.55 1</ambient>
+          <diffuse>0.51 0.54 0.55 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_130_137_140.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_hull_and_landing_deck_013">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_hull_and_landing_deck_013.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_25_33_40.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+    <link name="interior_detail">
+      <light name="interior_main" type="point">
+        <pose>1.7000000 -2.5000000 3.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.70 0.79 0.90 1</diffuse>
+        <specular>0.1 0.1 0.1 1</specular>
+        <attenuation>
+          <range>7</range>
+          <constant>0.8</constant>
+          <linear>0.14</linear>
+          <quadratic>0.045</quadratic>
+        </attenuation>
+      </light>
+      <light name="interior_cockpit" type="point">
+        <pose>20.0000000 -3.1000000 3.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.70 0.79 0.90 1</diffuse>
+        <specular>0.1 0.1 0.1 1</specular>
+        <attenuation>
+          <range>7</range>
+          <constant>0.8</constant>
+          <linear>0.14</linear>
+          <quadratic>0.045</quadratic>
+        </attenuation>
+      </light>
+      <light name="interior_comms" type="point">
+        <pose>11.7000000 -4.4000000 3.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.70 0.79 0.90 1</diffuse>
+        <specular>0.1 0.1 0.1 1</specular>
+        <attenuation>
+          <range>7</range>
+          <constant>0.8</constant>
+          <linear>0.14</linear>
+          <quadratic>0.045</quadratic>
+        </attenuation>
+      </light>
+      <light name="interior_medbay" type="point">
+        <pose>-2.9000000 0.0000000 3.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.70 0.79 0.90 1</diffuse>
+        <specular>0.1 0.1 0.1 1</specular>
+        <attenuation>
+          <range>7</range>
+          <constant>0.8</constant>
+          <linear>0.14</linear>
+          <quadratic>0.045</quadratic>
+        </attenuation>
+      </light>
+      <light name="interior_cargo" type="point">
+        <pose>-6.5000000 8.1000000 3.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.70 0.79 0.90 1</diffuse>
+        <specular>0.1 0.1 0.1 1</specular>
+        <attenuation>
+          <range>7</range>
+          <constant>0.8</constant>
+          <linear>0.14</linear>
+          <quadratic>0.045</quadratic>
+        </attenuation>
+      </light>
+      <light name="interior_garage" type="point">
+        <pose>-6.5000000 -11.8000000 3.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.70 0.79 0.90 1</diffuse>
+        <specular>0.1 0.1 0.1 1</specular>
+        <attenuation>
+          <range>7</range>
+          <constant>0.8</constant>
+          <linear>0.14</linear>
+          <quadratic>0.045</quadratic>
+        </attenuation>
+      </light>
+      <light name="interior_engine" type="point">
+        <pose>-14.5000000 -2.4000000 3.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.70 0.79 0.90 1</diffuse>
+        <specular>0.1 0.1 0.1 1</specular>
+        <attenuation>
+          <range>7</range>
+          <constant>0.8</constant>
+          <linear>0.14</linear>
+          <quadratic>0.045</quadratic>
+        </attenuation>
+      </light>
+      <light name="interior_port_dorm" type="point">
+        <pose>5.0000000 12.8000000 3.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.70 0.79 0.90 1</diffuse>
+        <specular>0.1 0.1 0.1 1</specular>
+        <attenuation>
+          <range>7</range>
+          <constant>0.8</constant>
+          <linear>0.14</linear>
+          <quadratic>0.045</quadratic>
+        </attenuation>
+      </light>
+      <light name="interior_starboard_dorm" type="point">
+        <pose>5.0000000 -18.0000000 3.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.70 0.79 0.90 1</diffuse>
+        <specular>0.1 0.1 0.1 1</specular>
+        <attenuation>
+          <range>7</range>
+          <constant>0.8</constant>
+          <linear>0.14</linear>
+          <quadratic>0.045</quadratic>
+        </attenuation>
+      </light>
+      <light name="interior_turret" type="point">
+        <pose>-4.7000000 -2.5000000 3.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.70 0.79 0.90 1</diffuse>
+        <specular>0.1 0.1 0.1 1</specular>
+        <attenuation>
+          <range>7</range>
+          <constant>0.8</constant>
+          <linear>0.14</linear>
+          <quadratic>0.045</quadratic>
+        </attenuation>
+      </light>
+      <light name="interior_storage" type="point">
+        <pose>5.4000000 -5.5000000 3.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.70 0.79 0.90 1</diffuse>
+        <specular>0.1 0.1 0.1 1</specular>
+        <attenuation>
+          <range>7</range>
+          <constant>0.8</constant>
+          <linear>0.14</linear>
+          <quadratic>0.045</quadratic>
+        </attenuation>
+      </light>
+      <light name="interior_ramp" type="point">
+        <pose>5.0000000 -10.9500000 3.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.70 0.79 0.90 1</diffuse>
+        <specular>0.1 0.1 0.1 1</specular>
+        <attenuation>
+          <range>7</range>
+          <constant>0.8</constant>
+          <linear>0.14</linear>
+          <quadratic>0.045</quadratic>
+        </attenuation>
+      </light>
+      <light name="interior_corridor" type="point">
+        <pose>10.2000000 -0.7000000 3.9300000 0.0000000 0.0000000 0.0000000</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.70 0.79 0.90 1</diffuse>
+        <specular>0.1 0.1 0.1 1</specular>
+        <attenuation>
+          <range>7</range>
+          <constant>0.8</constant>
+          <linear>0.14</linear>
+          <quadratic>0.045</quadratic>
+        </attenuation>
+      </light>
+      <visual name="batch_interior_detail_000">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_interior_detail_000.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.12 0.56 0.75 1</ambient>
+          <diffuse>0.12 0.56 0.75 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.03 0.28 0.45 1</emissive>
+        </material>
+      </visual>
+      <visual name="batch_interior_detail_001">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_interior_detail_001.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.84 0.88 0.91 1</ambient>
+          <diffuse>0.84 0.88 0.91 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.08 0.12 0.15 1</emissive>
+        </material>
+      </visual>
+      <visual name="batch_interior_detail_002">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_interior_detail_002.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.32 0.4 0.44 1</ambient>
+          <diffuse>0.32 0.4 0.44 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_81_102_112.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_interior_detail_003">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_interior_detail_003.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.7 0.71 0.7 1</ambient>
+          <diffuse>0.7 0.71 0.7 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_178_181_178.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_interior_detail_004">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_interior_detail_004.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.12 0.15 0.19 1</ambient>
+          <diffuse>0.12 0.15 0.19 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_30_38_48.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_interior_detail_005">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_interior_detail_005.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.12 0.56 0.75 1</ambient>
+          <diffuse>0.12 0.56 0.75 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.04 0.33 0.55 1</emissive>
+        </material>
+      </visual>
+      <visual name="batch_interior_detail_006">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_interior_detail_006.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.84 0.88 0.91 1</ambient>
+          <diffuse>0.84 0.88 0.91 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.36 0.44 0.55 1</emissive>
+        </material>
+      </visual>
+      <visual name="batch_interior_detail_007">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_interior_detail_007.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_25_33_40.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_interior_detail_008">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_interior_detail_008.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.51 0.54 0.55 1</ambient>
+          <diffuse>0.51 0.54 0.55 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_130_137_140.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_interior_detail_009">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_interior_detail_009.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.08 0.33 0.45 1</ambient>
+          <diffuse>0.08 0.33 0.45 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk/materials/textures/metal_20_84_114.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_interior_detail_010">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_interior_detail_010.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.78 1 1</ambient>
+          <diffuse>0.1 0.78 1 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.1 0.78 1 1</emissive>
+        </material>
+      </visual>
+      <visual name="batch_interior_detail_011">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk/meshes/batch_interior_detail_011.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 0.51 0.11 1</ambient>
+          <diffuse>1 0.51 0.11 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>1 0.51 0.11 1</emissive>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

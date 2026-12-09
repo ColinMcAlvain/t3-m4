@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="hawk_power_terminal">
+    <static>true</static>
+    <link name="body">
+      <collision name="upgrade_06349_collision">
+        <pose>0 0 0.15 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.55 1.35 0.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="upgrade_06350_collision">
+        <pose>0 0 0.92 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.28 1.04 1.52</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="upgrade_06351_collision">
+        <pose>0 0 1.79 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.45 1.12 0.26</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="batch_body_000">
+        <geometry>
+          <mesh>
+            <uri>model://hawk_power_terminal/meshes/batch_body_000.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://hawk_power_terminal/materials/textures/metal_25_33_40.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_body_001">
+        <geometry>
+          <mesh>
+            <uri>model://hawk_power_terminal/meshes/batch_body_001.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.35 0.39 0.41 1</ambient>
+          <diffuse>0.35 0.39 0.41 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://hawk_power_terminal/materials/textures/metal_89_99_104.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_body_002">
+        <geometry>
+          <mesh>
+            <uri>model://hawk_power_terminal/meshes/batch_body_002.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.08 0.33 0.45 1</ambient>
+          <diffuse>0.08 0.33 0.45 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://hawk_power_terminal/materials/textures/console_20_84_114.png</albedo_map>
+              <metalness>0.0</metalness>
+              <roughness>0.4</roughness>
+            </metal>
+          </pbr>
+          <emissive>0.04 0.11 0.16 1</emissive>
+        </material>
+      </visual>
+      <visual name="batch_body_003">
+        <geometry>
+          <mesh>
+            <uri>model://hawk_power_terminal/meshes/batch_body_003.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.78 0.55 0.17 1</ambient>
+          <diffuse>0.78 0.55 0.17 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://hawk_power_terminal/materials/textures/metal_198_140_43.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_body_004">
+        <geometry>
+          <mesh>
+            <uri>model://hawk_power_terminal/meshes/batch_body_004.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 0.51 0.11 1</ambient>
+          <diffuse>1 0.51 0.11 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>1 0.51 0.11 1</emissive>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

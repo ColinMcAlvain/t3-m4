@@ -1,0 +1,551 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="ebon_hawk_roof">
+    <static>true</static>
+    <link name="upper_hull">
+      <collision name="roof_shell_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/roof_shell.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="upper_armor_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/upper_armor.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="dorsal_turret_base_collision">
+        <pose>1.9000000 -2.5000000 4.9100000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.25</radius>
+            <length>0.45</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="dorsal_turret_housing_collision">
+        <pose>1.9000000 -2.5000000 5.2500000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.82</radius>
+            <length>0.44</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="turret_barrel_0_collision">
+        <pose>3.1000000 -2.8800000 5.3100000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>2.0500000 0.1700000 0.1800000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="turret_barrel_1_collision">
+        <pose>3.1000000 -2.1200000 5.3100000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>2.0500000 0.1700000 0.1800000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="sensor_mast_collision">
+        <pose>-2.1000000 1.1000000 5.0900000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.15</radius>
+            <length>0.65</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="sensor_array_collision">
+        <pose>-2.1000000 1.1000000 5.4700000 0.0000000 0.4000000 0.0000000</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.65</radius>
+            <length>0.14</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="roof_access_0_collision">
+        <pose>-12.0000000 9.5000000 4.8000000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>1.4000000 1.5000000 0.2000000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="roof_access_1_collision">
+        <pose>-12.0000000 -13.0000000 4.8000000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>1.4000000 1.5000000 0.2000000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="roof_access_2_collision">
+        <pose>-14.0000000 -2.4000000 4.8000000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>1.4000000 1.5000000 0.2000000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="roof_access_3_collision">
+        <pose>12.6000000 12.1000000 4.8000000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>1.4000000 1.5000000 0.2000000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="roof_access_4_collision">
+        <pose>12.6000000 -18.3000000 4.8000000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>1.4000000 1.5000000 0.2000000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="port_drive_cowl_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/port_drive_cowl.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="port_drive_recess_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/port_drive_recess.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="starboard_drive_cowl_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/starboard_drive_cowl.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="starboard_drive_recess_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/starboard_drive_recess.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="cockpit_dorsal_crown_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/cockpit_dorsal_crown.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="cockpit_dorsal_trim_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/cockpit_dorsal_trim.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="central_dorsal_engineering_cover_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/central_dorsal_engineering_cover.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="central_access_recess_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/central_access_recess.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="access_hatch_1p0_10p7_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/access_hatch_1p0_10p7.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="access_hatch_0p5_m15p2_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/access_hatch_0p5_m15p2.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="access_hatch_m14p7_m6p5_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/access_hatch_m14p7_m6p5.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="access_hatch_m14p7_2p0_collision">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/access_hatch_m14p7_2p0.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="batch_upper_hull_000">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/batch_upper_hull_000.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.72 0.7 0.63 1</ambient>
+          <diffuse>0.72 0.7 0.63 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk_roof/materials/textures/hull_183_178_160.png</albedo_map>
+              <metalness>0.28</metalness>
+              <roughness>0.53</roughness>
+              <normal_map>model://ebon_hawk_roof/materials/textures/hull_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk_roof/materials/textures/hull_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_upper_hull_001">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/batch_upper_hull_001.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.47 0.13 0.085 1</ambient>
+          <diffuse>0.47 0.13 0.085 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk_roof/materials/textures/hull_119_33_21.png</albedo_map>
+              <metalness>0.28</metalness>
+              <roughness>0.53</roughness>
+              <normal_map>model://ebon_hawk_roof/materials/textures/hull_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk_roof/materials/textures/hull_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_upper_hull_002">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/batch_upper_hull_002.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk_roof/materials/textures/metal_25_33_40.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_upper_hull_003">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/batch_upper_hull_003.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.31 0.34 0.38 1</ambient>
+          <diffuse>0.31 0.34 0.38 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk_roof/materials/textures/metal_79_86_96.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_upper_hull_004">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/batch_upper_hull_004.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.12 0.15 0.19 1</ambient>
+          <diffuse>0.12 0.15 0.19 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk_roof/materials/textures/metal_30_38_48.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_upper_hull_005">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/batch_upper_hull_005.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.53 0.56 0.58 1</ambient>
+          <diffuse>0.53 0.56 0.58 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk_roof/materials/textures/metal_135_142_147.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_upper_hull_006">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/batch_upper_hull_006.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.51 0.54 0.55 1</ambient>
+          <diffuse>0.51 0.54 0.55 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk_roof/materials/textures/hull_130_137_140.png</albedo_map>
+              <metalness>0.28</metalness>
+              <roughness>0.53</roughness>
+              <normal_map>model://ebon_hawk_roof/materials/textures/hull_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk_roof/materials/textures/hull_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_upper_hull_007">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/batch_upper_hull_007.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.35 0.39 0.41 1</ambient>
+          <diffuse>0.35 0.39 0.41 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk_roof/materials/textures/hull_89_99_104.png</albedo_map>
+              <metalness>0.28</metalness>
+              <roughness>0.53</roughness>
+              <normal_map>model://ebon_hawk_roof/materials/textures/hull_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk_roof/materials/textures/hull_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_upper_hull_008">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/batch_upper_hull_008.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.51 0.54 0.55 1</ambient>
+          <diffuse>0.51 0.54 0.55 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk_roof/materials/textures/metal_130_137_140.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_upper_hull_009">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/batch_upper_hull_009.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.47 0.13 0.085 1</ambient>
+          <diffuse>0.47 0.13 0.085 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk_roof/materials/textures/metal_119_33_21.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_upper_hull_010">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/batch_upper_hull_010.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.35 0.39 0.41 1</ambient>
+          <diffuse>0.35 0.39 0.41 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk_roof/materials/textures/metal_89_99_104.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_upper_hull_011">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/batch_upper_hull_011.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.95 0.13 0.075 1</ambient>
+          <diffuse>0.95 0.13 0.075 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.95 0.13 0.075 1</emissive>
+        </material>
+      </visual>
+      <visual name="batch_upper_hull_012">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/batch_upper_hull_012.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.15 0.78 0.42 1</ambient>
+          <diffuse>0.15 0.78 0.42 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.15 0.78 0.42 1</emissive>
+        </material>
+      </visual>
+      <visual name="batch_upper_hull_013">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/batch_upper_hull_013.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk_roof/materials/textures/hull_25_33_40.png</albedo_map>
+              <metalness>0.28</metalness>
+              <roughness>0.53</roughness>
+              <normal_map>model://ebon_hawk_roof/materials/textures/hull_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk_roof/materials/textures/hull_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_upper_hull_014">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/batch_upper_hull_014.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.51 0.54 0.55 1</ambient>
+          <diffuse>0.51 0.54 0.55 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk_roof/materials/textures/brushed_130_137_140.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+              <normal_map>model://ebon_hawk_roof/materials/textures/brushed_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk_roof/materials/textures/brushed_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_upper_hull_015">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/batch_upper_hull_015.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.47 0.13 0.085 1</ambient>
+          <diffuse>0.47 0.13 0.085 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk_roof/materials/textures/paint_119_33_21.png</albedo_map>
+              <metalness>0.16</metalness>
+              <roughness>0.64</roughness>
+              <normal_map>model://ebon_hawk_roof/materials/textures/paint_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk_roof/materials/textures/paint_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_upper_hull_016">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/batch_upper_hull_016.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 0.51 0.11 1</ambient>
+          <diffuse>1 0.51 0.11 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>1 0.51 0.11 1</emissive>
+        </material>
+      </visual>
+      <visual name="batch_upper_hull_017">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/batch_upper_hull_017.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.35 0.39 0.41 1</ambient>
+          <diffuse>0.35 0.39 0.41 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk_roof/materials/textures/brushed_89_99_104.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+              <normal_map>model://ebon_hawk_roof/materials/textures/brushed_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk_roof/materials/textures/brushed_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_upper_hull_018">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_roof/meshes/batch_upper_hull_018.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.78 1 1</ambient>
+          <diffuse>0.1 0.78 1 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.1 0.78 1 1</emissive>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

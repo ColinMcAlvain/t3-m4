@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="ebon_hawk_hangar_ceiling">
+    <static>true</static>
+    <link name="ceiling">
+      <collision name="ceiling_slab_collision">
+        <pose>0.0000000 0.0000000 15.2800000 0.0000000 0.0000000 0.0000000</pose>
+        <geometry>
+          <box>
+            <size>101.0000000 89.0000000 0.5500000</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="batch_ceiling_000">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_hangar_ceiling/meshes/batch_ceiling_000.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.35 0.39 0.41 1</ambient>
+          <diffuse>0.35 0.39 0.41 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk_hangar_ceiling/materials/textures/bulkhead_89_99_104.png</albedo_map>
+              <metalness>0.24</metalness>
+              <roughness>0.65</roughness>
+              <normal_map>model://ebon_hawk_hangar_ceiling/materials/textures/bulkhead_normal.png</normal_map>
+              <roughness_map>model://ebon_hawk_hangar_ceiling/materials/textures/bulkhead_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ceiling_001">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_hangar_ceiling/meshes/batch_ceiling_001.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.12 0.15 0.19 1</ambient>
+          <diffuse>0.12 0.15 0.19 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk_hangar_ceiling/materials/textures/metal_30_38_48.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ceiling_002">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_hangar_ceiling/meshes/batch_ceiling_002.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.13 0.16 1</ambient>
+          <diffuse>0.1 0.13 0.16 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://ebon_hawk_hangar_ceiling/materials/textures/metal_25_33_40.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.5</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="batch_ceiling_003">
+        <geometry>
+          <mesh>
+            <uri>model://ebon_hawk_hangar_ceiling/meshes/batch_ceiling_003.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.72 0.86 1 1</ambient>
+          <diffuse>0.72 0.86 1 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.72 0.86 1 1</emissive>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

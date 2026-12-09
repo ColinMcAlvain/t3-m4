@@ -1,0 +1,51 @@
+{
+  "ebon_hawk": {
+    "input_visuals": 6367,
+    "batched_visuals": 56,
+    "triangles": 83956,
+    "collisions": 217,
+    "lights": 13
+  },
+  "ebon_hawk_hangar": {
+    "input_visuals": 1073,
+    "batched_visuals": 24,
+    "triangles": 15228,
+    "collisions": 114,
+    "lights": 10
+  },
+  "ebon_hawk_hangar_ceiling": {
+    "input_visuals": 75,
+    "batched_visuals": 4,
+    "triangles": 900,
+    "collisions": 1,
+    "lights": 0
+  },
+  "ebon_hawk_roof": {
+    "input_visuals": 284,
+    "batched_visuals": 19,
+    "triangles": 9331,
+    "collisions": 25,
+    "lights": 0
+  },
+  "hawk_cargo_pallet": {
+    "input_visuals": 41,
+    "batched_visuals": 3,
+    "triangles": 492,
+    "collisions": 5,
+    "lights": 0
+  },
+  "hawk_power_terminal": {
+    "input_visuals": 24,
+    "batched_visuals": 5,
+    "triangles": 540,
+    "collisions": 3,
+    "lights": 0
+  },
+  "hawk_service_cart": {
+    "input_visuals": 21,
+    "batched_visuals": 6,
+    "triangles": 1176,
+    "collisions": 8,
+    "lights": 0
+  }
+}
