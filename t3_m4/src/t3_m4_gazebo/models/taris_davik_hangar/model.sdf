@@ -1,0 +1,491 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="taris_davik_hangar">
+    <static>true</static>
+    <link name="structure">
+      <collision name="c0000">
+        <pose>33.6 -40.74 2.1 0 0 0.785398</pose>
+        <geometry>
+          <box>
+            <size>4.79176 0.4 4.2</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0001">
+        <pose>35.28 4.62 2.1 0 0 1.5708</pose>
+        <geometry>
+          <box>
+            <size>87.4 0.4 4.2</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0002">
+        <pose>33.6 49.98 2.1 0 0 2.35619</pose>
+        <geometry>
+          <box>
+            <size>4.79176 0.4 4.2</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0003">
+        <pose>-0.84 51.66 2.1 0 0 3.14159</pose>
+        <geometry>
+          <box>
+            <size>65.56 0.4 4.2</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0004">
+        <pose>-33.6 48.93 2.1 0 0 -1.5708</pose>
+        <geometry>
+          <box>
+            <size>5.5 0.4 4.2</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0005">
+        <pose>-34.65 39.69 2.1 0 0 -2.35619</pose>
+        <geometry>
+          <box>
+            <size>1.82191 0.4 4.2</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0006">
+        <pose>-35.28 1.42109e-14 2.1 0 0 -1.5708</pose>
+        <geometry>
+          <box>
+            <size>78.16 0.4 4.2</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0007">
+        <pose>-33.6 -40.74 2.1 0 0 -0.785398</pose>
+        <geometry>
+          <box>
+            <size>4.79176 0.4 4.2</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0008">
+        <pose>7.10543e-15 -42.42 2.1 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>63.88 0.4 4.2</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0009">
+        <pose>-27.72 20.58 1.75 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.3 3.8 3.5</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0010">
+        <pose>-27.72 5.46 1.75 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.3 3.8 3.5</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0011">
+        <pose>-27.72 -13.02 1.75 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.3 3.8 3.5</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0012">
+        <pose>-27.72 -30.66 1.75 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.3 3.8 3.5</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0013">
+        <pose>28.56 23.1 1.75 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.3 3.8 3.5</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0014">
+        <pose>28.56 6.3 1.75 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.3 3.8 3.5</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0015">
+        <pose>28.56 -12.18 1.75 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.3 3.8 3.5</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0016">
+        <pose>28.56 -30.66 1.75 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.3 3.8 3.5</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0017">
+        <pose>-22.68 42.42 0.75 0 0 0.15</pose>
+        <geometry>
+          <box>
+            <size>2.15 1.6 1.5</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0018">
+        <pose>-13.44 42.42 0.75 0 0 0.15</pose>
+        <geometry>
+          <box>
+            <size>2.15 1.6 1.5</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0019">
+        <pose>15.12 42.42 0.75 0 0 0.15</pose>
+        <geometry>
+          <box>
+            <size>2.15 1.6 1.5</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0020">
+        <pose>25.2 42.42 0.75 0 0 0.15</pose>
+        <geometry>
+          <box>
+            <size>2.15 1.6 1.5</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0021">
+        <pose>-20.16 -37.38 0.75 0 0 0.15</pose>
+        <geometry>
+          <box>
+            <size>2.15 1.6 1.5</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0022">
+        <pose>17.64 -37.38 0.75 0 0 0.15</pose>
+        <geometry>
+          <box>
+            <size>2.15 1.6 1.5</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="walkable_floor">
+        <geometry>
+          <mesh>
+            <uri>model://taris_davik_hangar/meshes/floor_collision.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="v_hangar">
+        <geometry>
+          <mesh>
+            <uri>model://taris_davik_hangar/meshes/hangar.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.388235 0.4 0.431373 1</ambient>
+          <diffuse>0.388235 0.4 0.431373 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_davik_material_library/materials/textures/hangar_albedo.png</albedo_map>
+              <metalness>0.38</metalness>
+              <roughness>0.78</roughness>
+              <normal_map>model://taris_davik_material_library/materials/textures/hangar_normal.png</normal_map>
+              <roughness_map>model://taris_davik_material_library/materials/textures/hangar_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_dark">
+        <geometry>
+          <mesh>
+            <uri>model://taris_davik_hangar/meshes/dark.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.156863 0.133333 0.25098 1</ambient>
+          <diffuse>0.156863 0.133333 0.25098 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_davik_material_library/materials/textures/dark_albedo.png</albedo_map>
+              <metalness>0.28</metalness>
+              <roughness>0.62</roughness>
+              <normal_map>model://taris_davik_material_library/materials/textures/dark_normal.png</normal_map>
+              <roughness_map>model://taris_davik_material_library/materials/textures/dark_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_steel">
+        <geometry>
+          <mesh>
+            <uri>model://taris_davik_hangar/meshes/steel.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.313725 0.333333 0.439216 1</ambient>
+          <diffuse>0.313725 0.333333 0.439216 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_davik_material_library/materials/textures/steel_albedo.png</albedo_map>
+              <metalness>0.52</metalness>
+              <roughness>0.5</roughness>
+              <normal_map>model://taris_davik_material_library/materials/textures/steel_normal.png</normal_map>
+              <roughness_map>model://taris_davik_material_library/materials/textures/steel_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_trim">
+        <geometry>
+          <mesh>
+            <uri>model://taris_davik_hangar/meshes/trim.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.729412 0.701961 0.643137 1</ambient>
+          <diffuse>0.729412 0.701961 0.643137 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_davik_material_library/materials/textures/trim_albedo.png</albedo_map>
+              <metalness>0.4</metalness>
+              <roughness>0.48</roughness>
+              <normal_map>model://taris_davik_material_library/materials/textures/trim_normal.png</normal_map>
+              <roughness_map>model://taris_davik_material_library/materials/textures/trim_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_lab">
+        <geometry>
+          <mesh>
+            <uri>model://taris_davik_hangar/meshes/lab.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.34902 0.388235 0.392157 1</ambient>
+          <diffuse>0.34902 0.388235 0.392157 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_davik_material_library/materials/textures/lab_albedo.png</albedo_map>
+              <metalness>0.36</metalness>
+              <roughness>0.67</roughness>
+              <normal_map>model://taris_davik_material_library/materials/textures/lab_normal.png</normal_map>
+              <roughness_map>model://taris_davik_material_library/materials/textures/lab_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_amber">
+        <geometry>
+          <mesh>
+            <uri>model://taris_davik_hangar/meshes/amber.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.937255 0.654902 0.290196 1</ambient>
+          <diffuse>0.937255 0.654902 0.290196 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.65 0.3 0.035 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_davik_material_library/materials/textures/amber_albedo.png</albedo_map>
+              <metalness>0.1</metalness>
+              <roughness>0.42</roughness>
+              <normal_map>model://taris_davik_material_library/materials/textures/amber_normal.png</normal_map>
+              <roughness_map>model://taris_davik_material_library/materials/textures/amber_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_black">
+        <geometry>
+          <mesh>
+            <uri>model://taris_davik_hangar/meshes/black.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.0941176 0.0901961 0.141176 1</ambient>
+          <diffuse>0.0941176 0.0901961 0.141176 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_davik_material_library/materials/textures/black_albedo.png</albedo_map>
+              <metalness>0.2</metalness>
+              <roughness>0.72</roughness>
+              <normal_map>model://taris_davik_material_library/materials/textures/black_normal.png</normal_map>
+              <roughness_map>model://taris_davik_material_library/materials/textures/black_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_hazard">
+        <geometry>
+          <mesh>
+            <uri>model://taris_davik_hangar/meshes/hazard.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.74902 0.592157 0.262745 1</ambient>
+          <diffuse>0.74902 0.592157 0.262745 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_davik_material_library/materials/textures/hazard_albedo.png</albedo_map>
+              <metalness>0.12</metalness>
+              <roughness>0.76</roughness>
+              <normal_map>model://taris_davik_material_library/materials/textures/hazard_normal.png</normal_map>
+              <roughness_map>model://taris_davik_material_library/materials/textures/hazard_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_white_light">
+        <geometry>
+          <mesh>
+            <uri>model://taris_davik_hangar/meshes/white_light.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.87451 0.921569 0.921569 1</ambient>
+          <diffuse>0.87451 0.921569 0.921569 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.65 0.72 0.72 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_davik_material_library/materials/textures/white_light_albedo.png</albedo_map>
+              <metalness>0.05</metalness>
+              <roughness>0.28</roughness>
+              <normal_map>model://taris_davik_material_library/materials/textures/white_light_normal.png</normal_map>
+              <roughness_map>model://taris_davik_material_library/materials/textures/white_light_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_bronze">
+        <geometry>
+          <mesh>
+            <uri>model://taris_davik_hangar/meshes/bronze.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.6 0.435294 0.223529 1</ambient>
+          <diffuse>0.6 0.435294 0.223529 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_davik_material_library/materials/textures/bronze_albedo.png</albedo_map>
+              <metalness>0.53</metalness>
+              <roughness>0.62</roughness>
+              <normal_map>model://taris_davik_material_library/materials/textures/bronze_normal.png</normal_map>
+              <roughness_map>model://taris_davik_material_library/materials/textures/bronze_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <light name="light_00" type="point">
+        <pose>-21 23.1 8.2 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.8989899 0.8989899 1 1</diffuse>
+        <intensity>1.3365</intensity>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>24</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_01" type="point">
+        <pose>19.32 23.1 8.2 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.8989899 0.8989899 1 1</diffuse>
+        <intensity>1.3365</intensity>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>24</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_02" type="point">
+        <pose>-21 -3.78 8.2 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.8989899 0.8989899 1 1</diffuse>
+        <intensity>1.3365</intensity>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>24</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_03" type="point">
+        <pose>19.32 -3.78 8.2 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.8989899 0.8989899 1 1</diffuse>
+        <intensity>1.3365</intensity>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>24</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_04" type="point">
+        <pose>-21 -30.66 8.2 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.8989899 0.8989899 1 1</diffuse>
+        <intensity>1.3365</intensity>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>24</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_05" type="point">
+        <pose>19.32 -30.66 8.2 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.8989899 0.8989899 1 1</diffuse>
+        <intensity>1.3365</intensity>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>24</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+    </link>
+  </model>
+</sdf>

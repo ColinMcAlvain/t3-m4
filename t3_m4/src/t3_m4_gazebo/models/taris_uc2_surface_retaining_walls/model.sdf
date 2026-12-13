@@ -1,0 +1,327 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="taris_uc2_surface_retaining_walls">
+    <static>true</static>
+    <link name="structure">
+      <collision name="c0000">
+        <pose>-20.2442 57.208 1.45 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>33.1285 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0001">
+        <pose>22.69 -49.3294 1.45 0 0 -3.10457</pose>
+        <geometry>
+          <box>
+            <size>9.90676 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0002">
+        <pose>16.02 -47.482 1.45 0 0 2.27942</pose>
+        <geometry>
+          <box>
+            <size>5.38734 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0003">
+        <pose>14.28 -34.142 1.45 0 0 1.5708</pose>
+        <geometry>
+          <box>
+            <size>22.66 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0004">
+        <pose>3.59517 -22.4873 1.45 0 0 3.10935</pose>
+        <geometry>
+          <box>
+            <size>14.6379 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0005">
+        <pose>-6.17828 -27.7593 1.45 0 0 -1.99365</pose>
+        <geometry>
+          <box>
+            <size>12.1184 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0006">
+        <pose>-39.1322 -35.2686 1.45 0 0 2.72017</pose>
+        <geometry>
+          <box>
+            <size>12.6378 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0007">
+        <pose>-46.62 -27.472 1.45 0 0 1.89255</pose>
+        <geometry>
+          <box>
+            <size>11.0447 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0008">
+        <pose>-48.875 -20.5009 1.45 0 0 1.85685</pose>
+        <geometry>
+          <box>
+            <size>3.69044 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0009">
+        <pose>-39.6399 -10.652 1.45 0 0 3.14159</pose>
+        <geometry>
+          <box>
+            <size>3.56018 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0010">
+        <pose>-41.4 -7.752 1.45 0 0 1.5708</pose>
+        <geometry>
+          <box>
+            <size>5.84 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0011">
+        <pose>-39.4886 -4.852 1.45 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>3.86284 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0012">
+        <pose>-45.6304 4.49682 1.45 0 0 1.24905</pose>
+        <geometry>
+          <box>
+            <size>1.11766 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0013">
+        <pose>-53.29 4.138 1.45 0 0 -3.03094</pose>
+        <geometry>
+          <box>
+            <size>15.7964 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0014">
+        <pose>-67.21 8.778 1.45 0 0 2.40615</pose>
+        <geometry>
+          <box>
+            <size>16.4654 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0015">
+        <pose>-73.59 20.088 1.45 0 0 1.62075</pose>
+        <geometry>
+          <box>
+            <size>11.6545 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0016">
+        <pose>-75.62 27.628 1.45 0 0 2.35619</pose>
+        <geometry>
+          <box>
+            <size>4.96146 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0017">
+        <pose>-77.36 40.098 1.45 0 0 1.5708</pose>
+        <geometry>
+          <box>
+            <size>21.5 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0018">
+        <pose>-70.4 50.828 1.45 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>13.96 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0019">
+        <pose>41.8015 54.888 1.45 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>23.877 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0020">
+        <pose>56.62 52.278 1.45 0 0 -0.732815</pose>
+        <geometry>
+          <box>
+            <size>7.8431 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0021">
+        <pose>59.52 45.028 1.45 0 0 -1.5708</pose>
+        <geometry>
+          <box>
+            <size>9.32 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0022">
+        <pose>57.2 37.778 1.45 0 0 -2.29744</pose>
+        <geometry>
+          <box>
+            <size>7.02412 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0023">
+        <pose>65.0345 13.16 1.45 0 0 -0.972377</pose>
+        <geometry>
+          <box>
+            <size>11.3493 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0024">
+        <pose>65.9 2.688 1.45 0 0 -1.9513</pose>
+        <geometry>
+          <box>
+            <size>12.5336 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0025">
+        <pose>65.9 -6.882 1.45 0 0 -1.01914</pose>
+        <geometry>
+          <box>
+            <size>8.89332 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0026">
+        <pose>67.93 -15.582 1.45 0 0 -1.62955</pose>
+        <geometry>
+          <box>
+            <size>9.91704 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0027">
+        <pose>63.29 -24.862 1.45 0 0 -2.35619</pose>
+        <geometry>
+          <box>
+            <size>12.3437 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0028">
+        <pose>54.59 -28.922 1.45 0 0 3.07502</pose>
+        <geometry>
+          <box>
+            <size>8.75931 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0029">
+        <pose>34.1598 -38.6128 1.45 0 0 -2.5861</pose>
+        <geometry>
+          <box>
+            <size>1.78145 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0030">
+        <pose>33.42 -39.362 1.45 0 0 -1.5708</pose>
+        <geometry>
+          <box>
+            <size>0.62 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0031">
+        <pose>33.42 -44.292 1.45 0 0 -1.5708</pose>
+        <geometry>
+          <box>
+            <size>9.32 0.6 2.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="v_concrete">
+        <geometry>
+          <mesh>
+            <uri>model://taris_uc2_surface_retaining_walls/meshes/concrete.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.392157 0.392157 0.443137 1</ambient>
+          <diffuse>0.392157 0.392157 0.443137 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_uc2_material_library/materials/textures/concrete_albedo.png</albedo_map>
+              <metalness>0.05</metalness>
+              <roughness>0.91</roughness>
+              <normal_map>model://taris_uc2_material_library/materials/textures/concrete_normal.png</normal_map>
+              <roughness_map>model://taris_uc2_material_library/materials/textures/concrete_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_dark">
+        <geometry>
+          <mesh>
+            <uri>model://taris_uc2_surface_retaining_walls/meshes/dark.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.188235 0.192157 0.215686 1</ambient>
+          <diffuse>0.188235 0.192157 0.215686 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_uc2_material_library/materials/textures/dark_albedo.png</albedo_map>
+              <metalness>0.26</metalness>
+              <roughness>0.91</roughness>
+              <normal_map>model://taris_uc2_material_library/materials/textures/dark_normal.png</normal_map>
+              <roughness_map>model://taris_uc2_material_library/materials/textures/dark_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_steel">
+        <geometry>
+          <mesh>
+            <uri>model://taris_uc2_surface_retaining_walls/meshes/steel.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.423529 0.4 0.368627 1</ambient>
+          <diffuse>0.423529 0.4 0.368627 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_uc2_material_library/materials/textures/steel_albedo.png</albedo_map>
+              <metalness>0.38</metalness>
+              <roughness>0.74</roughness>
+              <normal_map>model://taris_uc2_material_library/materials/textures/steel_normal.png</normal_map>
+              <roughness_map>model://taris_uc2_material_library/materials/textures/steel_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

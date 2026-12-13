@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="taris_uc2_upper_first_spur">
+    <static>true</static>
+    <link name="structure">
+      <collision name="walkable_floor">
+        <geometry>
+          <mesh>
+            <uri>model://taris_uc2_upper_first_spur/meshes/floor_collision.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="v_deck">
+        <geometry>
+          <mesh>
+            <uri>model://taris_uc2_upper_first_spur/meshes/deck.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.407843 0.368627 0.321569 1</ambient>
+          <diffuse>0.407843 0.368627 0.321569 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_uc2_material_library/materials/textures/deck_albedo.png</albedo_map>
+              <metalness>0.21</metalness>
+              <roughness>0.83</roughness>
+              <normal_map>model://taris_uc2_material_library/materials/textures/deck_normal.png</normal_map>
+              <roughness_map>model://taris_uc2_material_library/materials/textures/deck_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

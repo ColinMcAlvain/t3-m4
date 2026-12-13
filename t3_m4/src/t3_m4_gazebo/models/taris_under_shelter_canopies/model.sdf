@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="taris_under_shelter_canopies">
+    <static>true</static>
+    <link name="structure">
+      <collision name="c0000">
+        <pose>-5.152 -16.661 2.65 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>5.75 5.15 0.18</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0001">
+        <pose>5.848 -15.661 2.65 0 0 0.1</pose>
+        <geometry>
+          <box>
+            <size>5.75 5.15 0.18</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0002">
+        <pose>-4.152 16.339 2.65 0 0 3.14159</pose>
+        <geometry>
+          <box>
+            <size>5.75 5.15 0.18</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0003">
+        <pose>4.848 17.339 2.65 0 0 3.14159</pose>
+        <geometry>
+          <box>
+            <size>5.75 5.15 0.18</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0004">
+        <pose>11.848 0.339 2.65 0 0 1.5708</pose>
+        <geometry>
+          <box>
+            <size>5.75 5.15 0.18</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0005">
+        <pose>-12.152 0.339 2.65 0 0 1.5708</pose>
+        <geometry>
+          <box>
+            <size>6.05 5.65 0.18</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="v_dark">
+        <geometry>
+          <mesh>
+            <uri>model://taris_under_shelter_canopies/meshes/dark.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.14902 0.172549 0.14902 1</ambient>
+          <diffuse>0.14902 0.172549 0.14902 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_under_material_library/materials/textures/dark_albedo.png</albedo_map>
+              <metalness>0.28</metalness>
+              <roughness>0.84</roughness>
+              <normal_map>model://taris_under_material_library/materials/textures/dark_normal.png</normal_map>
+              <roughness_map>model://taris_under_material_library/materials/textures/dark_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_copper">
+        <geometry>
+          <mesh>
+            <uri>model://taris_under_shelter_canopies/meshes/copper.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.435294 0.290196 0.184314 1</ambient>
+          <diffuse>0.435294 0.290196 0.184314 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_under_material_library/materials/textures/copper_albedo.png</albedo_map>
+              <metalness>0.5</metalness>
+              <roughness>0.76</roughness>
+              <normal_map>model://taris_under_material_library/materials/textures/copper_normal.png</normal_map>
+              <roughness_map>model://taris_under_material_library/materials/textures/copper_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

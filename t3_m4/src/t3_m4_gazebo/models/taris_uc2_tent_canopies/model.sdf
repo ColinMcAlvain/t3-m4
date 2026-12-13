@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="taris_uc2_tent_canopies">
+    <static>true</static>
+    <link name="structure">
+      <visual name="v_canvas">
+        <geometry>
+          <mesh>
+            <uri>model://taris_uc2_tent_canopies/meshes/canvas.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.423529 0.356863 0.254902 1</ambient>
+          <diffuse>0.423529 0.356863 0.254902 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_uc2_material_library/materials/textures/canvas_albedo.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>0.98</roughness>
+              <normal_map>model://taris_uc2_material_library/materials/textures/canvas_normal.png</normal_map>
+              <roughness_map>model://taris_uc2_material_library/materials/textures/canvas_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_canvas_dark">
+        <geometry>
+          <mesh>
+            <uri>model://taris_uc2_tent_canopies/meshes/canvas_dark.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.290196 0.266667 0.235294 1</ambient>
+          <diffuse>0.290196 0.266667 0.235294 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_uc2_material_library/materials/textures/canvas_dark_albedo.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>0.98</roughness>
+              <normal_map>model://taris_uc2_material_library/materials/textures/canvas_dark_normal.png</normal_map>
+              <roughness_map>model://taris_uc2_material_library/materials/textures/canvas_dark_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

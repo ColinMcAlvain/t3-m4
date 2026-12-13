@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="taris_davik_calo_quarters_roof">
+    <static>true</static>
+    <link name="structure">
+      <collision name="ceiling">
+        <geometry>
+          <mesh>
+            <uri>model://taris_davik_calo_quarters_roof/meshes/roof_collision.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="v_dark">
+        <geometry>
+          <mesh>
+            <uri>model://taris_davik_calo_quarters_roof/meshes/dark.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.156863 0.133333 0.25098 1</ambient>
+          <diffuse>0.156863 0.133333 0.25098 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_davik_material_library/materials/textures/dark_albedo.png</albedo_map>
+              <metalness>0.28</metalness>
+              <roughness>0.62</roughness>
+              <normal_map>model://taris_davik_material_library/materials/textures/dark_normal.png</normal_map>
+              <roughness_map>model://taris_davik_material_library/materials/textures/dark_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_steel">
+        <geometry>
+          <mesh>
+            <uri>model://taris_davik_calo_quarters_roof/meshes/steel.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.313725 0.333333 0.439216 1</ambient>
+          <diffuse>0.313725 0.333333 0.439216 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_davik_material_library/materials/textures/steel_albedo.png</albedo_map>
+              <metalness>0.52</metalness>
+              <roughness>0.5</roughness>
+              <normal_map>model://taris_davik_material_library/materials/textures/steel_normal.png</normal_map>
+              <roughness_map>model://taris_davik_material_library/materials/textures/steel_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_white_light">
+        <geometry>
+          <mesh>
+            <uri>model://taris_davik_calo_quarters_roof/meshes/white_light.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.87451 0.921569 0.921569 1</ambient>
+          <diffuse>0.87451 0.921569 0.921569 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.65 0.72 0.72 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_davik_material_library/materials/textures/white_light_albedo.png</albedo_map>
+              <metalness>0.05</metalness>
+              <roughness>0.28</roughness>
+              <normal_map>model://taris_davik_material_library/materials/textures/white_light_normal.png</normal_map>
+              <roughness_map>model://taris_davik_material_library/materials/textures/white_light_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+    </link>
+  </model>
+</sdf>

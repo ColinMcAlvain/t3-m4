@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="taris_uc2_surface">
+    <static>true</static>
+    <link name="structure">
+      <collision name="walkable_floor">
+        <geometry>
+          <mesh>
+            <uri>model://taris_uc2_surface/meshes/floor_collision.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="v_soil">
+        <geometry>
+          <mesh>
+            <uri>model://taris_uc2_surface/meshes/soil.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.356863 0.345098 0.392157 1</ambient>
+          <diffuse>0.356863 0.345098 0.392157 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_uc2_material_library/materials/textures/soil_albedo.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>0.98</roughness>
+              <normal_map>model://taris_uc2_material_library/materials/textures/soil_normal.png</normal_map>
+              <roughness_map>model://taris_uc2_material_library/materials/textures/soil_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>
