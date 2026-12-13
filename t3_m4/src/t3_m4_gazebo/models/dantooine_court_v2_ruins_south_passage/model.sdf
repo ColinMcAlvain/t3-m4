@@ -1,0 +1,175 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_court_v2_ruins_south_passage">
+    <static>true</static>
+    <link name="structure">
+      <collision name="c0000">
+        <pose>4.58726 3.21203 2.85 0 0 2.18166</pose>
+        <geometry>
+          <box>
+            <size>13.225 0.75 5.7</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0001">
+        <pose>-4.58726 -3.21202 2.85 0 0 -0.959931</pose>
+        <geometry>
+          <box>
+            <size>13.225 0.75 5.7</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0002">
+        <pose>-7.10317 3.08342 2.4 0 0 0.610865</pose>
+        <geometry>
+          <box>
+            <size>1.2 1.45 4.8</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0003">
+        <pose>-0.468038 7.72939 2.4 0 0 0.610865</pose>
+        <geometry>
+          <box>
+            <size>1.2 1.45 4.8</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0004">
+        <pose>-3.7856 5.4064 4.95 0 0 0.610865</pose>
+        <geometry>
+          <box>
+            <size>9.35 1.6 0.6</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="floor_collision">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_court_v2_ruins_south_passage/meshes/floor_collision.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="v_ruinstone">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_court_v2_ruins_south_passage/meshes/ruinstone.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.407843 0.4 0.388235 1</ambient>
+          <diffuse>0.407843 0.4 0.388235 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_court_v2_materials/materials/textures/ruinstone_albedo.png</albedo_map>
+              <metalness>0.06</metalness>
+              <roughness>0.87</roughness>
+              <normal_map>model://dantooine_court_v2_materials/materials/textures/ruinstone_normal.png</normal_map>
+              <roughness_map>model://dantooine_court_v2_materials/materials/textures/ruinstone_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_ruinshadow">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_court_v2_ruins_south_passage/meshes/ruinshadow.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.247059 0.25098 0.258824 1</ambient>
+          <diffuse>0.247059 0.25098 0.258824 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_court_v2_materials/materials/textures/ruinshadow_albedo.png</albedo_map>
+              <metalness>0.15</metalness>
+              <roughness>0.79</roughness>
+              <normal_map>model://dantooine_court_v2_materials/materials/textures/ruinshadow_normal.png</normal_map>
+              <roughness_map>model://dantooine_court_v2_materials/materials/textures/ruinshadow_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_ruintrim">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_court_v2_ruins_south_passage/meshes/ruintrim.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.541176 0.52549 0.486275 1</ambient>
+          <diffuse>0.541176 0.52549 0.486275 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_court_v2_materials/materials/textures/ruintrim_albedo.png</albedo_map>
+              <metalness>0.32</metalness>
+              <roughness>0.69</roughness>
+              <normal_map>model://dantooine_court_v2_materials/materials/textures/ruintrim_normal.png</normal_map>
+              <roughness_map>model://dantooine_court_v2_materials/materials/textures/ruintrim_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_ruinmetal">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_court_v2_ruins_south_passage/meshes/ruinmetal.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.27451 0.301961 0.313725 1</ambient>
+          <diffuse>0.27451 0.301961 0.313725 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_court_v2_materials/materials/textures/ruinmetal_albedo.png</albedo_map>
+              <metalness>0.57</metalness>
+              <roughness>0.48</roughness>
+              <normal_map>model://dantooine_court_v2_materials/materials/textures/ruinmetal_normal.png</normal_map>
+              <roughness_map>model://dantooine_court_v2_materials/materials/textures/ruinmetal_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_runeglow">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_court_v2_ruins_south_passage/meshes/runeglow.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.262745 0.588235 0.623529 1</ambient>
+          <diffuse>0.262745 0.588235 0.623529 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <emissive>0.06 0.37 0.4 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_court_v2_materials/materials/textures/runeglow_albedo.png</albedo_map>
+              <metalness>0.2</metalness>
+              <roughness>0.35</roughness>
+              <normal_map>model://dantooine_court_v2_materials/materials/textures/runeglow_normal.png</normal_map>
+              <roughness_map>model://dantooine_court_v2_materials/materials/textures/runeglow_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <light name="light_00" type="point">
+        <pose>-0.114714 0.163832 4.65 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.65 0.7 0.73 1</diffuse>
+        <intensity>0.5</intensity>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>12</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+    </link>
+  </model>
+</sdf>

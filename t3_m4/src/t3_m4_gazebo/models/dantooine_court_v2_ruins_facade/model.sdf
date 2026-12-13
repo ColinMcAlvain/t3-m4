@@ -1,0 +1,162 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_court_v2_ruins_facade">
+    <static>true</static>
+    <link name="structure">
+      <collision name="c0000">
+        <pose>-26.91 24.4838 1.15 0 0 0.610865</pose>
+        <geometry>
+          <box>
+            <size>3.8 5.2 2.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0001">
+        <pose>-26.91 24.4838 2.95 0 0 0.610865</pose>
+        <geometry>
+          <box>
+            <size>3.1 4.4 2</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0002">
+        <pose>-26.91 24.4838 4.75 0 0 0.610865</pose>
+        <geometry>
+          <box>
+            <size>2.4 3.7 1.6</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0003">
+        <pose>-16.5203 11.738 1.2 0 0 0.610865</pose>
+        <geometry>
+          <box>
+            <size>2.6 3.6 2.4</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0004">
+        <pose>-11.2434 4.20184 1.2 0 0 0.610865</pose>
+        <geometry>
+          <box>
+            <size>2.6 3.6 2.4</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0005">
+        <pose>14.2234 -32.1685 1.2 0 0 0.610865</pose>
+        <geometry>
+          <box>
+            <size>2.6 3.6 2.4</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0006">
+        <pose>21.7946 -42.9813 1.2 0 0 0.610865</pose>
+        <geometry>
+          <box>
+            <size>2.6 3.6 2.4</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0007">
+        <pose>-13.8035 33.6611 1.15 0 0 0.610865</pose>
+        <geometry>
+          <box>
+            <size>3.8 5.2 2.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0008">
+        <pose>-13.8035 33.6611 2.95 0 0 0.610865</pose>
+        <geometry>
+          <box>
+            <size>3.1 4.4 2</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0009">
+        <pose>-13.8035 33.6611 4.75 0 0 0.610865</pose>
+        <geometry>
+          <box>
+            <size>2.4 3.7 1.6</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0010">
+        <pose>-5.37986 19.5387 1.2 0 0 0.610865</pose>
+        <geometry>
+          <box>
+            <size>2.6 3.6 2.4</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0011">
+        <pose>-0.102958 12.0025 1.2 0 0 0.610865</pose>
+        <geometry>
+          <box>
+            <size>2.6 3.6 2.4</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0012">
+        <pose>25.3638 -24.3679 1.2 0 0 0.610865</pose>
+        <geometry>
+          <box>
+            <size>2.6 3.6 2.4</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0013">
+        <pose>32.935 -35.1807 1.2 0 0 0.610865</pose>
+        <geometry>
+          <box>
+            <size>2.6 3.6 2.4</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="v_ruinstone">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_court_v2_ruins_facade/meshes/ruinstone.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.407843 0.4 0.388235 1</ambient>
+          <diffuse>0.407843 0.4 0.388235 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_court_v2_materials/materials/textures/ruinstone_albedo.png</albedo_map>
+              <metalness>0.06</metalness>
+              <roughness>0.87</roughness>
+              <normal_map>model://dantooine_court_v2_materials/materials/textures/ruinstone_normal.png</normal_map>
+              <roughness_map>model://dantooine_court_v2_materials/materials/textures/ruinstone_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_ruintrim">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_court_v2_ruins_facade/meshes/ruintrim.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.541176 0.52549 0.486275 1</ambient>
+          <diffuse>0.541176 0.52549 0.486275 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_court_v2_materials/materials/textures/ruintrim_albedo.png</albedo_map>
+              <metalness>0.32</metalness>
+              <roughness>0.69</roughness>
+              <normal_map>model://dantooine_court_v2_materials/materials/textures/ruintrim_normal.png</normal_map>
+              <roughness_map>model://dantooine_court_v2_materials/materials/textures/ruintrim_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

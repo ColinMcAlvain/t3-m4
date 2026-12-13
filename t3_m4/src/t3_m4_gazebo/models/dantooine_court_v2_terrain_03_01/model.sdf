@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_court_v2_terrain_03_01">
+    <static>true</static>
+    <link name="structure">
+      <visual name="v_landscape">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_court_v2_terrain_03_01/meshes/landscape.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_court_v2_materials/materials/textures/landscape_albedo.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>0.94</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <collision name="ramp_landscape">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_court_v2_terrain_03_01/meshes/landscape.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>
