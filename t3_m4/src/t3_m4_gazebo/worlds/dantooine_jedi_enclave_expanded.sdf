@@ -31,707 +31,587 @@
     <include>
       <uri>model://dantooine_enclave_v2_landing_bay</uri>
       <name>dantooine_enclave_v2_landing_bay</name>
-      <pose>-1.2 -31.8 0 0 0 0</pose>
+      <pose>-23.3345238 -21.6374675 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_aratech_mercantile</uri>
       <name>dantooine_enclave_v2_aratech_mercantile</name>
-      <pose>50.4706 5.47059 0 0 0 0</pose>
+      <pose>39.5563948 -31.8198122 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_aratech_mercantile_roof</uri>
       <name>dantooine_enclave_v2_aratech_mercantile_roof</name>
-      <pose>50.4706 5.47059 0 0 0 0</pose>
+      <pose>39.5563948 -31.8198122 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_landing_passage</uri>
       <name>dantooine_enclave_v2_landing_passage</name>
-      <pose>12.2889 69.9111 0 0 0 0</pose>
+      <pose>58.1241774 40.7450484 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_landing_passage_roof</uri>
       <name>dantooine_enclave_v2_landing_passage_roof</name>
-      <pose>12.2889 69.9111 0 0 0 0</pose>
+      <pose>58.1241774 40.7450484 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_central_courtyard</uri>
       <name>dantooine_enclave_v2_central_courtyard</name>
-      <pose>25.2 126 0 0 0 0</pose>
+      <pose>106.914545 71.2763635 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_east_exit</uri>
       <name>dantooine_enclave_v2_east_exit</name>
-      <pose>61.2 126 0 0 0 0</pose>
+      <pose>132.370389 45.8205194 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_east_exit_roof</uri>
       <name>dantooine_enclave_v2_east_exit_roof</name>
-      <pose>61.2 126 0 0 0 0</pose>
+      <pose>132.370389 45.8205194 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_west_gallery</uri>
       <name>dantooine_enclave_v2_west_gallery</name>
-      <pose>-20.2698 126.096 0 0 0 0</pose>
+      <pose>74.8304236 103.49625 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_west_gallery_roof</uri>
       <name>dantooine_enclave_v2_west_gallery_roof</name>
-      <pose>-20.2698 126.096 0 0 0 0</pose>
+      <pose>74.8304236 103.49625 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_training_chamber</uri>
       <name>dantooine_enclave_v2_training_chamber</name>
-      <pose>-40.4045 144.019 0 0 0 0</pose>
+      <pose>73.2665156 130.407107 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_training_chamber_roof</uri>
       <name>dantooine_enclave_v2_training_chamber_roof</name>
-      <pose>-40.4045 144.019 0 0 0 0</pose>
+      <pose>73.2665156 130.407107 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_council_chamber</uri>
       <name>dantooine_enclave_v2_council_chamber</name>
-      <pose>-54 99.6 0 0 0 0</pose>
+      <pose>32.2440692 108.611602 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_council_chamber_roof</uri>
       <name>dantooine_enclave_v2_council_chamber_roof</name>
-      <pose>-54 99.6 0 0 0 0</pose>
+      <pose>32.2440692 108.611602 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_north_gallery</uri>
       <name>dantooine_enclave_v2_north_gallery</name>
-      <pose>9.15 175.425 0 0 0 0</pose>
+      <pose>130.514234 117.57418 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_north_gallery_roof</uri>
       <name>dantooine_enclave_v2_north_gallery_roof</name>
-      <pose>9.15 175.425 0 0 0 0</pose>
+      <pose>130.514234 117.57418 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_guest_west</uri>
       <name>dantooine_enclave_v2_guest_west</name>
-      <pose>-19.2 166.737 0 0 0 0</pose>
+      <pose>104.324413 131.477314 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_guest_west_roof</uri>
       <name>dantooine_enclave_v2_guest_west_roof</name>
-      <pose>-19.2 166.737 0 0 0 0</pose>
+      <pose>104.324413 131.477314 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_guest_middle</uri>
       <name>dantooine_enclave_v2_guest_middle</name>
-      <pose>-7.2 166.737 0 0 0 0</pose>
+      <pose>112.809695 122.992032 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_guest_middle_roof</uri>
       <name>dantooine_enclave_v2_guest_middle_roof</name>
-      <pose>-7.2 166.737 0 0 0 0</pose>
+      <pose>112.809695 122.992032 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_guest_solaa</uri>
       <name>dantooine_enclave_v2_guest_solaa</name>
-      <pose>8.4 166.515 0 0 0 0</pose>
+      <pose>123.683583 111.804189 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_guest_solaa_roof</uri>
       <name>dantooine_enclave_v2_guest_solaa_roof</name>
-      <pose>8.4 166.515 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_v2_outer_walkway</uri>
-      <name>dantooine_enclave_v2_outer_walkway</name>
-      <pose>96.9009 125.407 0 0 0 0</pose>
+      <pose>123.683583 111.804189 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_pylon_0</uri>
       <name>dantooine_enclave_v2_pylon_0</name>
-      <pose>56.8626 155.537 0 0 0 0</pose>
+      <pose>150.189197 69.7733374 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_pylon_1</uri>
       <name>dantooine_enclave_v2_pylon_1</name>
-      <pose>58.0626 93.1374 0 0 0 0</pose>
+      <pose>106.914545 24.8016289 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_pylon_2</uri>
       <name>dantooine_enclave_v2_pylon_2</name>
-      <pose>-5.53736 91.9374 0 0 0 0</pose>
+      <pose>61.0940542 68.9250638 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_pylon_3</uri>
       <name>dantooine_enclave_v2_pylon_3</name>
-      <pose>-51.1374 30.7374 0 0 0 0</pose>
+      <pose>-14.4249783 57.8942263 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_pylon_4</uri>
       <name>dantooine_enclave_v2_pylon_4</name>
-      <pose>54.4626 30.7374 0 0 0 0</pose>
+      <pose>60.2454978 -16.7762498 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_pylon_5</uri>
       <name>dantooine_enclave_v2_pylon_5</name>
-      <pose>-54.7374 -43.6626 0 0 0 0</pose>
+      <pose>-69.5793073 7.83106618 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_pylon_6</uri>
       <name>dantooine_enclave_v2_pylon_6</name>
-      <pose>60.4626 -43.6626 0 0 0 0</pose>
+      <pose>11.8793939 -73.627635 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_pylon_7</uri>
       <name>dantooine_enclave_v2_pylon_7</name>
-      <pose>-51.1374 -102.463 0 0 0 0</pose>
+      <pose>-108.611884 -36.2926798 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_pylon_8</uri>
       <name>dantooine_enclave_v2_pylon_8</name>
-      <pose>54.4626 -103.663 0 0 0 0</pose>
+      <pose>-34.7899365 -111.811684 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_pylon_9</uri>
       <name>dantooine_enclave_v2_pylon_9</name>
-      <pose>-81.1374 97.9374 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_v2_grounds</uri>
-      <name>dantooine_enclave_v2_grounds</name>
-      <pose>33.1 43.2 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_v2_creek_surface</uri>
-      <name>dantooine_enclave_v2_creek_surface</name>
-      <pose>132.8 128 0 0 0 0</pose>
+      <pose>11.8793939 126.625005 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_landing_bay_decorative</uri>
       <name>dantooine_enclave_v2_landing_bay_decorative</name>
-      <pose>-1.93435 18.1545 0 0 0 0</pose>
+      <pose>11.4693781 14.2049621 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_central_courtyard_decorative</uri>
       <name>dantooine_enclave_v2_central_courtyard_decorative</name>
-      <pose>25.2349 126.373 0 0 0 0</pose>
+      <pose>107.202974 71.5154363 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_v2_council_chamber_decorative</uri>
       <name>dantooine_enclave_v2_council_chamber_decorative</name>
-      <pose>-42.4778 103.474 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_v2_grounds_decorative</uri>
-      <name>dantooine_enclave_v2_grounds_decorative</name>
-      <pose>32.0137 35.6758 0 0 0 0</pose>
+      <pose>43.1308266 103.203508 0 0 0 -0.785398163</pose>
     </include>
     <include>
       <uri>model://ebon_hawk</uri>
       <name>ebon_hawk</name>
-      <pose>-1.2 -56.4 0 0 0 1.5708</pose>
+      <pose>-40.7293506 -39.0322943 0 0 0 0.785401837</pose>
     </include>
     <include>
       <uri>model://ebon_hawk_roof</uri>
       <name>ebon_hawk_roof</name>
-      <pose>-1.2 -56.4 0 0 0 1.5708</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_exp_open_bridge</uri>
-      <name>dantooine_enclave_exp_open_bridge</name>
-      <pose>146 126 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_exp_outer_forecourt</uri>
-      <name>dantooine_enclave_exp_outer_forecourt</name>
-      <pose>213.833 125.653 0 0 0 0</pose>
+      <pose>-40.7293506 -39.0322943 0 0 0 0.785401837</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_descent</uri>
       <name>dantooine_enclave_exp_sublevel_descent</name>
-      <pose>225 166.5 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_exp_ceremonial_entry</uri>
-      <name>dantooine_enclave_exp_ceremonial_entry</name>
-      <pose>225 68.675 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_exp_ceremonial_entry_roof</uri>
-      <name>dantooine_enclave_exp_ceremonial_entry_roof</name>
-      <pose>225 68.675 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_exp_ceremonial_atrium</uri>
-      <name>dantooine_enclave_exp_ceremonial_atrium</name>
-      <pose>225 3.5 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_exp_ceremonial_north_alcove</uri>
-      <name>dantooine_enclave_exp_ceremonial_north_alcove</name>
-      <pose>187.875 3.5 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_exp_ceremonial_north_alcove_roof</uri>
-      <name>dantooine_enclave_exp_ceremonial_north_alcove_roof</name>
-      <pose>187.875 3.5 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_exp_ceremonial_south_gallery</uri>
-      <name>dantooine_enclave_exp_ceremonial_south_gallery</name>
-      <pose>287.19 -6.60764 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_exp_ceremonial_south_gallery_roof</uri>
-      <name>dantooine_enclave_exp_ceremonial_south_gallery_roof</name>
-      <pose>287.19 -6.60764 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_exp_ceremonial_west_gallery</uri>
-      <name>dantooine_enclave_exp_ceremonial_west_gallery</name>
-      <pose>219.794 -51.3418 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_exp_ceremonial_west_gallery_roof</uri>
-      <name>dantooine_enclave_exp_ceremonial_west_gallery_roof</name>
-      <pose>219.794 -51.3418 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_exp_ceremonial_training_hall</uri>
-      <name>dantooine_enclave_exp_ceremonial_training_hall</name>
-      <pose>205.089 -75.6953 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_exp_ceremonial_training_hall_roof</uri>
-      <name>dantooine_enclave_exp_ceremonial_training_hall_roof</name>
-      <pose>205.089 -75.6953 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_exp_ceremonial_council</uri>
-      <name>dantooine_enclave_exp_ceremonial_council</name>
-      <pose>258.009 -93.8104 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_exp_ceremonial_council_roof</uri>
-      <name>dantooine_enclave_exp_ceremonial_council_roof</name>
-      <pose>258.009 -93.8104 0 0 0 0</pose>
+      <pose>170 169.5 0 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_entry</uri>
       <name>dantooine_enclave_exp_sublevel_entry</name>
-      <pose>225 205.675 -4.2 0 0 0</pose>
+      <pose>170 208.675 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_entry_roof</uri>
       <name>dantooine_enclave_exp_sublevel_entry_roof</name>
-      <pose>225 205.675 -4.2 0 0 0</pose>
+      <pose>170 208.675 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_garden</uri>
       <name>dantooine_enclave_exp_sublevel_garden</name>
-      <pose>225 232.9 -4.2 0 0 0</pose>
+      <pose>170 235.9 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_garden_roof</uri>
       <name>dantooine_enclave_exp_sublevel_garden_roof</name>
-      <pose>225 232.9 -4.2 0 0 0</pose>
+      <pose>170 235.9 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_west_north</uri>
       <name>dantooine_enclave_exp_sublevel_west_north</name>
-      <pose>189.274 239.63 -4.2 0 0 0</pose>
+      <pose>134.274 242.63 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_west_north_roof</uri>
       <name>dantooine_enclave_exp_sublevel_west_north_roof</name>
-      <pose>189.274 239.63 -4.2 0 0 0</pose>
+      <pose>134.274 242.63 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_nw_outer_room</uri>
       <name>dantooine_enclave_exp_sublevel_nw_outer_room</name>
-      <pose>174.144 233.917 -4.2 0 0 0</pose>
+      <pose>119.144 236.917 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_nw_outer_room_roof</uri>
       <name>dantooine_enclave_exp_sublevel_nw_outer_room_roof</name>
-      <pose>174.144 233.917 -4.2 0 0 0</pose>
+      <pose>119.144 236.917 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_west_south</uri>
       <name>dantooine_enclave_exp_sublevel_west_south</name>
-      <pose>261.817 238.875 -4.2 0 0 0</pose>
+      <pose>206.817 241.875 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_west_south_roof</uri>
       <name>dantooine_enclave_exp_sublevel_west_south_roof</name>
-      <pose>261.817 238.875 -4.2 0 0 0</pose>
+      <pose>206.817 241.875 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_sw_outer_room</uri>
       <name>dantooine_enclave_exp_sublevel_sw_outer_room</name>
-      <pose>276.15 233.897 -4.2 0 0 0</pose>
+      <pose>221.15 236.897 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_sw_outer_room_roof</uri>
       <name>dantooine_enclave_exp_sublevel_sw_outer_room_roof</name>
-      <pose>276.15 233.897 -4.2 0 0 0</pose>
+      <pose>221.15 236.897 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_north_perimeter</uri>
       <name>dantooine_enclave_exp_sublevel_north_perimeter</name>
-      <pose>161.75 299.175 -4.2 0 0 0</pose>
+      <pose>106.75 302.175 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_north_perimeter_roof</uri>
       <name>dantooine_enclave_exp_sublevel_north_perimeter_roof</name>
-      <pose>161.75 299.175 -4.2 0 0 0</pose>
+      <pose>106.75 302.175 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_south_perimeter</uri>
       <name>dantooine_enclave_exp_sublevel_south_perimeter</name>
-      <pose>288.25 299.175 -4.2 0 0 0</pose>
+      <pose>233.25 302.175 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_south_perimeter_roof</uri>
       <name>dantooine_enclave_exp_sublevel_south_perimeter_roof</name>
-      <pose>288.25 299.175 -4.2 0 0 0</pose>
+      <pose>233.25 302.175 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_east_perimeter</uri>
       <name>dantooine_enclave_exp_sublevel_east_perimeter</name>
-      <pose>225.09 358.925 -4.2 0 0 0</pose>
+      <pose>170.09 361.925 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_east_perimeter_roof</uri>
       <name>dantooine_enclave_exp_sublevel_east_perimeter_roof</name>
-      <pose>225.09 358.925 -4.2 0 0 0</pose>
+      <pose>170.09 361.925 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_north_meditation</uri>
       <name>dantooine_enclave_exp_sublevel_north_meditation</name>
-      <pose>181.162 298.9 -4.2 0 0 0</pose>
+      <pose>126.162 301.9 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_north_meditation_roof</uri>
       <name>dantooine_enclave_exp_sublevel_north_meditation_roof</name>
-      <pose>181.162 298.9 -4.2 0 0 0</pose>
+      <pose>126.162 301.9 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_south_meditation</uri>
       <name>dantooine_enclave_exp_sublevel_south_meditation</name>
-      <pose>268.565 298.9 -4.2 0 0 0</pose>
+      <pose>213.565 301.9 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_south_meditation_roof</uri>
       <name>dantooine_enclave_exp_sublevel_south_meditation_roof</name>
-      <pose>268.565 298.9 -4.2 0 0 0</pose>
+      <pose>213.565 301.9 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_nw_common</uri>
       <name>dantooine_enclave_exp_sublevel_nw_common</name>
-      <pose>175.814 268.925 -4.2 0 0 0</pose>
+      <pose>120.814 271.925 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_nw_common_roof</uri>
       <name>dantooine_enclave_exp_sublevel_nw_common_roof</name>
-      <pose>175.814 268.925 -4.2 0 0 0</pose>
+      <pose>120.814 271.925 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_nw_small_west</uri>
       <name>dantooine_enclave_exp_sublevel_nw_small_west</name>
-      <pose>169.974 257.925 -4.2 0 0 0</pose>
+      <pose>114.974 260.925 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_nw_small_west_roof</uri>
       <name>dantooine_enclave_exp_sublevel_nw_small_west_roof</name>
-      <pose>169.974 257.925 -4.2 0 0 0</pose>
+      <pose>114.974 260.925 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_nw_small_east</uri>
       <name>dantooine_enclave_exp_sublevel_nw_small_east</name>
-      <pose>169.974 279.925 -4.2 0 0 0</pose>
+      <pose>114.974 282.925 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_nw_small_east_roof</uri>
       <name>dantooine_enclave_exp_sublevel_nw_small_east_roof</name>
-      <pose>169.974 279.925 -4.2 0 0 0</pose>
+      <pose>114.974 282.925 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_nw_study</uri>
       <name>dantooine_enclave_exp_sublevel_nw_study</name>
-      <pose>185.816 261.5 -4.2 0 0 0</pose>
+      <pose>130.816 264.5 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_nw_study_roof</uri>
       <name>dantooine_enclave_exp_sublevel_nw_study_roof</name>
-      <pose>185.816 261.5 -4.2 0 0 0</pose>
+      <pose>130.816 264.5 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_nw_quarters</uri>
       <name>dantooine_enclave_exp_sublevel_nw_quarters</name>
-      <pose>185.816 276.35 -4.2 0 0 0</pose>
+      <pose>130.816 279.35 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_nw_quarters_roof</uri>
       <name>dantooine_enclave_exp_sublevel_nw_quarters_roof</name>
-      <pose>185.816 276.35 -4.2 0 0 0</pose>
+      <pose>130.816 279.35 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_ne_common</uri>
       <name>dantooine_enclave_exp_sublevel_ne_common</name>
-      <pose>175.769 329.425 -4.2 0 0 0</pose>
+      <pose>120.769 332.425 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_ne_common_roof</uri>
       <name>dantooine_enclave_exp_sublevel_ne_common_roof</name>
-      <pose>175.769 329.425 -4.2 0 0 0</pose>
+      <pose>120.769 332.425 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_ne_small_west</uri>
       <name>dantooine_enclave_exp_sublevel_ne_small_west</name>
-      <pose>169.974 318.975 -4.2 0 0 0</pose>
+      <pose>114.974 321.975 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_ne_small_west_roof</uri>
       <name>dantooine_enclave_exp_sublevel_ne_small_west_roof</name>
-      <pose>169.974 318.975 -4.2 0 0 0</pose>
+      <pose>114.974 321.975 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_ne_small_east</uri>
       <name>dantooine_enclave_exp_sublevel_ne_small_east</name>
-      <pose>169.974 339.875 -4.2 0 0 0</pose>
+      <pose>114.974 342.875 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_ne_small_east_roof</uri>
       <name>dantooine_enclave_exp_sublevel_ne_small_east_roof</name>
-      <pose>169.974 339.875 -4.2 0 0 0</pose>
+      <pose>114.974 342.875 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_ne_droid</uri>
       <name>dantooine_enclave_exp_sublevel_ne_droid</name>
-      <pose>190.754 329.425 -4.2 0 0 0</pose>
+      <pose>135.754 332.425 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_ne_droid_roof</uri>
       <name>dantooine_enclave_exp_sublevel_ne_droid_roof</name>
-      <pose>190.754 329.425 -4.2 0 0 0</pose>
+      <pose>135.754 332.425 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_sw_common</uri>
       <name>dantooine_enclave_exp_sublevel_sw_common</name>
-      <pose>274.186 268.925 -4.2 0 0 0</pose>
+      <pose>219.186 271.925 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_sw_common_roof</uri>
       <name>dantooine_enclave_exp_sublevel_sw_common_roof</name>
-      <pose>274.186 268.925 -4.2 0 0 0</pose>
+      <pose>219.186 271.925 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_sw_small_west</uri>
       <name>dantooine_enclave_exp_sublevel_sw_small_west</name>
-      <pose>280.026 257.925 -4.2 0 0 0</pose>
+      <pose>225.026 260.925 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_sw_small_west_roof</uri>
       <name>dantooine_enclave_exp_sublevel_sw_small_west_roof</name>
-      <pose>280.026 257.925 -4.2 0 0 0</pose>
+      <pose>225.026 260.925 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_sw_small_east</uri>
       <name>dantooine_enclave_exp_sublevel_sw_small_east</name>
-      <pose>280.026 279.925 -4.2 0 0 0</pose>
+      <pose>225.026 282.925 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_sw_small_east_roof</uri>
       <name>dantooine_enclave_exp_sublevel_sw_small_east_roof</name>
-      <pose>280.026 279.925 -4.2 0 0 0</pose>
+      <pose>225.026 282.925 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_sw_study</uri>
       <name>dantooine_enclave_exp_sublevel_sw_study</name>
-      <pose>264.184 261.5 -4.2 0 0 0</pose>
+      <pose>209.184 264.5 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_sw_study_roof</uri>
       <name>dantooine_enclave_exp_sublevel_sw_study_roof</name>
-      <pose>264.184 261.5 -4.2 0 0 0</pose>
+      <pose>209.184 264.5 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_sw_quarters</uri>
       <name>dantooine_enclave_exp_sublevel_sw_quarters</name>
-      <pose>264.184 276.35 -4.2 0 0 0</pose>
+      <pose>209.184 279.35 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_sw_quarters_roof</uri>
       <name>dantooine_enclave_exp_sublevel_sw_quarters_roof</name>
-      <pose>264.184 276.35 -4.2 0 0 0</pose>
+      <pose>209.184 279.35 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_se_common</uri>
       <name>dantooine_enclave_exp_sublevel_se_common</name>
-      <pose>274.231 329.425 -4.2 0 0 0</pose>
+      <pose>219.231 332.425 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_se_common_roof</uri>
       <name>dantooine_enclave_exp_sublevel_se_common_roof</name>
-      <pose>274.231 329.425 -4.2 0 0 0</pose>
+      <pose>219.231 332.425 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_se_small_west</uri>
       <name>dantooine_enclave_exp_sublevel_se_small_west</name>
-      <pose>280.026 318.975 -4.2 0 0 0</pose>
+      <pose>225.026 321.975 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_se_small_west_roof</uri>
       <name>dantooine_enclave_exp_sublevel_se_small_west_roof</name>
-      <pose>280.026 318.975 -4.2 0 0 0</pose>
+      <pose>225.026 321.975 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_se_small_east</uri>
       <name>dantooine_enclave_exp_sublevel_se_small_east</name>
-      <pose>280.026 339.875 -4.2 0 0 0</pose>
+      <pose>225.026 342.875 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_se_small_east_roof</uri>
       <name>dantooine_enclave_exp_sublevel_se_small_east_roof</name>
-      <pose>280.026 339.875 -4.2 0 0 0</pose>
+      <pose>225.026 342.875 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_se_relay</uri>
       <name>dantooine_enclave_exp_sublevel_se_relay</name>
-      <pose>259.246 329.425 -4.2 0 0 0</pose>
+      <pose>204.246 332.425 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_se_relay_roof</uri>
       <name>dantooine_enclave_exp_sublevel_se_relay_roof</name>
-      <pose>259.246 329.425 -4.2 0 0 0</pose>
+      <pose>204.246 332.425 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_se_storage</uri>
       <name>dantooine_enclave_exp_sublevel_se_storage</name>
-      <pose>257.491 309.802 -4.2 0 0 0</pose>
+      <pose>202.491 312.802 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_se_storage_roof</uri>
       <name>dantooine_enclave_exp_sublevel_se_storage_roof</name>
-      <pose>257.491 309.802 -4.2 0 0 0</pose>
+      <pose>202.491 312.802 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_inner_gallery</uri>
       <name>dantooine_enclave_exp_sublevel_inner_gallery</name>
-      <pose>225 266.45 -4.2 0 0 0</pose>
+      <pose>170 269.45 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_inner_gallery_roof</uri>
       <name>dantooine_enclave_exp_sublevel_inner_gallery_roof</name>
-      <pose>225 266.45 -4.2 0 0 0</pose>
+      <pose>170 269.45 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_inner_north</uri>
       <name>dantooine_enclave_exp_sublevel_inner_north</name>
-      <pose>213.456 258.14 -4.2 0 0 0</pose>
+      <pose>158.456 261.14 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_inner_north_roof</uri>
       <name>dantooine_enclave_exp_sublevel_inner_north_roof</name>
-      <pose>213.456 258.14 -4.2 0 0 0</pose>
+      <pose>158.456 261.14 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_inner_south</uri>
       <name>dantooine_enclave_exp_sublevel_inner_south</name>
-      <pose>236.991 258.121 -4.2 0 0 0</pose>
+      <pose>181.991 261.121 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_inner_south_roof</uri>
       <name>dantooine_enclave_exp_sublevel_inner_south_roof</name>
-      <pose>236.991 258.121 -4.2 0 0 0</pose>
+      <pose>181.991 261.121 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_inner_east</uri>
       <name>dantooine_enclave_exp_sublevel_inner_east</name>
-      <pose>225 279.963 -4.2 0 0 0</pose>
+      <pose>170 282.963 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_inner_east_roof</uri>
       <name>dantooine_enclave_exp_sublevel_inner_east_roof</name>
-      <pose>225 279.963 -4.2 0 0 0</pose>
+      <pose>170 282.963 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_computer_north</uri>
       <name>dantooine_enclave_exp_sublevel_computer_north</name>
-      <pose>217.036 347.254 -4.2 0 0 0</pose>
+      <pose>162.036 350.254 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_computer_north_roof</uri>
       <name>dantooine_enclave_exp_sublevel_computer_north_roof</name>
-      <pose>217.036 347.254 -4.2 0 0 0</pose>
+      <pose>162.036 350.254 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_computer_south</uri>
       <name>dantooine_enclave_exp_sublevel_computer_south</name>
-      <pose>233.239 347.226 -4.2 0 0 0</pose>
+      <pose>178.239 350.226 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_computer_south_roof</uri>
       <name>dantooine_enclave_exp_sublevel_computer_south_roof</name>
-      <pose>233.239 347.226 -4.2 0 0 0</pose>
+      <pose>178.239 350.226 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_jedi_archives</uri>
       <name>dantooine_enclave_exp_sublevel_jedi_archives</name>
-      <pose>225 381.588 -4.2 0 0 0</pose>
+      <pose>170 384.588 -4.2 0 0 0</pose>
     </include>
     <include>
       <uri>model://dantooine_enclave_exp_sublevel_jedi_archives_roof</uri>
       <name>dantooine_enclave_exp_sublevel_jedi_archives_roof</name>
-      <pose>225 381.588 -4.2 0 0 0</pose>
+      <pose>170 384.588 -4.2 0 0 0</pose>
     </include>
     <include>
-      <uri>model://dantooine_enclave_exp_outer_fin_0</uri>
-      <name>dantooine_enclave_exp_outer_fin_0</name>
-      <pose>190 93.7216 0 0 0 0</pose>
+      <uri>model://dantooine_enclave_corr_exterior_walkway</uri>
+      <name>dantooine_enclave_corr_exterior_walkway</name>
+      <pose>164.194 78.7262 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://dantooine_enclave_exp_outer_fin_1</uri>
-      <name>dantooine_enclave_exp_outer_fin_1</name>
-      <pose>260 95.7216 0 0 0 0</pose>
+      <uri>model://dantooine_enclave_corr_plains_bridge</uri>
+      <name>dantooine_enclave_corr_plains_bridge</name>
+      <pose>197.995 71.2764 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://dantooine_enclave_exp_outer_fin_2</uri>
-      <name>dantooine_enclave_exp_outer_fin_2</name>
-      <pose>187 153.722 0 0 0 0</pose>
+      <uri>model://dantooine_enclave_corr_grounds</uri>
+      <name>dantooine_enclave_corr_grounds</name>
+      <pose>99.3596 166.02 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://dantooine_enclave_exp_outer_fin_3</uri>
-      <name>dantooine_enclave_exp_outer_fin_3</name>
-      <pose>264 152.722 0 0 0 0</pose>
+      <uri>model://dantooine_enclave_corr_creek</uri>
+      <name>dantooine_enclave_corr_creek</name>
+      <pose>237.435 169 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://dantooine_enclave_exp_outer_fin_4</uri>
-      <name>dantooine_enclave_exp_outer_fin_4</name>
-      <pose>151 273.722 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_exp_outer_fin_5</uri>
-      <name>dantooine_enclave_exp_outer_fin_5</name>
-      <pose>297 273.722 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_exp_outer_fin_6</uri>
-      <name>dantooine_enclave_exp_outer_fin_6</name>
-      <pose>151 343.722 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_exp_outer_fin_7</uri>
-      <name>dantooine_enclave_exp_outer_fin_7</name>
-      <pose>297 343.722 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_exp_outer_fin_8</uri>
-      <name>dantooine_enclave_exp_outer_fin_8</name>
-      <pose>171 -71.2784 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_enclave_exp_landscape</uri>
-      <name>dantooine_enclave_exp_landscape</name>
-      <pose>231.414 115.966 0 0 0 0</pose>
+      <uri>model://dantooine_enclave_corr_grounds_decorative</uri>
+      <name>dantooine_enclave_corr_grounds_decorative</name>
+      <pose>78.6761 174.978 0 0 0 0</pose>
     </include>
   </world>
 </sdf>
