@@ -1,0 +1,337 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="taris_under_sewer_utilities">
+    <static>true</static>
+    <link name="structure">
+      <collision name="c0000">
+        <pose>-56.494 -37.739 0.18 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.73</radius>
+            <length>0.36</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0001">
+        <pose>-56.494 -37.739 1.2 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.58</radius>
+            <length>2.4</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0002">
+        <pose>-37.494 -25.739 0.18 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.73</radius>
+            <length>0.36</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0003">
+        <pose>-37.494 -25.739 1.2 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.58</radius>
+            <length>2.4</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0004">
+        <pose>-19.494 -8.739 0.18 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.73</radius>
+            <length>0.36</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0005">
+        <pose>-19.494 -8.739 1.2 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.58</radius>
+            <length>2.4</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0006">
+        <pose>54.506 42.261 0.18 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.73</radius>
+            <length>0.36</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0007">
+        <pose>54.506 42.261 1.2 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.58</radius>
+            <length>2.4</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0008">
+        <pose>60.506 32.261 0.18 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.73</radius>
+            <length>0.36</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0009">
+        <pose>60.506 32.261 1.2 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.58</radius>
+            <length>2.4</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="v_dark">
+        <geometry>
+          <mesh>
+            <uri>model://taris_under_sewer_utilities/meshes/dark.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.14902 0.172549 0.14902 1</ambient>
+          <diffuse>0.14902 0.172549 0.14902 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_under_material_library/materials/textures/dark_albedo.png</albedo_map>
+              <metalness>0.28</metalness>
+              <roughness>0.84</roughness>
+              <normal_map>model://taris_under_material_library/materials/textures/dark_normal.png</normal_map>
+              <roughness_map>model://taris_under_material_library/materials/textures/dark_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_steel">
+        <geometry>
+          <mesh>
+            <uri>model://taris_under_sewer_utilities/meshes/steel.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.298039 0.329412 0.305882 1</ambient>
+          <diffuse>0.298039 0.329412 0.305882 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_under_material_library/materials/textures/steel_albedo.png</albedo_map>
+              <metalness>0.55</metalness>
+              <roughness>0.62</roughness>
+              <normal_map>model://taris_under_material_library/materials/textures/steel_normal.png</normal_map>
+              <roughness_map>model://taris_under_material_library/materials/textures/steel_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_copper">
+        <geometry>
+          <mesh>
+            <uri>model://taris_under_sewer_utilities/meshes/copper.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.435294 0.290196 0.184314 1</ambient>
+          <diffuse>0.435294 0.290196 0.184314 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_under_material_library/materials/textures/copper_albedo.png</albedo_map>
+              <metalness>0.5</metalness>
+              <roughness>0.76</roughness>
+              <normal_map>model://taris_under_material_library/materials/textures/copper_normal.png</normal_map>
+              <roughness_map>model://taris_under_material_library/materials/textures/copper_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_trim">
+        <geometry>
+          <mesh>
+            <uri>model://taris_under_sewer_utilities/meshes/trim.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.623529 0.552941 0.447059 1</ambient>
+          <diffuse>0.623529 0.552941 0.447059 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_under_material_library/materials/textures/trim_albedo.png</albedo_map>
+              <metalness>0.48</metalness>
+              <roughness>0.51</roughness>
+              <normal_map>model://taris_under_material_library/materials/textures/trim_normal.png</normal_map>
+              <roughness_map>model://taris_under_material_library/materials/textures/trim_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_amber">
+        <geometry>
+          <mesh>
+            <uri>model://taris_under_sewer_utilities/meshes/amber.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.937255 0.654902 0.290196 1</ambient>
+          <diffuse>0.937255 0.654902 0.290196 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.65 0.3 0.035 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_under_material_library/materials/textures/amber_albedo.png</albedo_map>
+              <metalness>0.1</metalness>
+              <roughness>0.42</roughness>
+              <normal_map>model://taris_under_material_library/materials/textures/amber_normal.png</normal_map>
+              <roughness_map>model://taris_under_material_library/materials/textures/amber_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <light name="light_00" type="point">
+        <pose>-65.494 -37.035 3.7 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4032 0.567 0.4851 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>14</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_01" type="point">
+        <pose>-95.494 -61.1133 3.7 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4032 0.567 0.4851 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>14</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_02" type="point">
+        <pose>-104.494 -23.739 3.7 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4032 0.567 0.4851 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>14</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_03" type="point">
+        <pose>-84.994 -17.739 3.7 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4032 0.567 0.4851 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>14</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_04" type="point">
+        <pose>-65.494 -30.239 3.7 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4032 0.567 0.4851 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>14</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_05" type="point">
+        <pose>3.03678 -29.9568 3.7 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4032 0.567 0.4851 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>14</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_06" type="point">
+        <pose>19.006 -16.239 3.7 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4032 0.567 0.4851 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>14</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_07" type="point">
+        <pose>-31.494 8.261 3.7 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4032 0.567 0.4851 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>14</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_08" type="point">
+        <pose>-31.04 42.0185 3.7 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4032 0.567 0.4851 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>14</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_09" type="point">
+        <pose>36.84 74.5314 3.7 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4032 0.567 0.4851 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>14</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_10" type="point">
+        <pose>79.506 32.261 3.7 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4032 0.567 0.4851 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>14</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+    </link>
+  </model>
+</sdf>

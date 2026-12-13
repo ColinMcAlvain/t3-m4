@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="taris_under_locker">
+    <static>true</static>
+    <link name="structure">
+      <collision name="walkable_floor">
+        <geometry>
+          <mesh>
+            <uri>model://taris_under_locker/meshes/floor_collision.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="v_deck">
+        <geometry>
+          <mesh>
+            <uri>model://taris_under_locker/meshes/deck.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.313725 0.34902 0.313725 1</ambient>
+          <diffuse>0.313725 0.34902 0.313725 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_under_material_library/materials/textures/deck_albedo.png</albedo_map>
+              <metalness>0.25</metalness>
+              <roughness>0.8</roughness>
+              <normal_map>model://taris_under_material_library/materials/textures/deck_normal.png</normal_map>
+              <roughness_map>model://taris_under_material_library/materials/textures/deck_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_dark">
+        <geometry>
+          <mesh>
+            <uri>model://taris_under_locker/meshes/dark.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.14902 0.172549 0.14902 1</ambient>
+          <diffuse>0.14902 0.172549 0.14902 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_under_material_library/materials/textures/dark_albedo.png</albedo_map>
+              <metalness>0.28</metalness>
+              <roughness>0.84</roughness>
+              <normal_map>model://taris_under_material_library/materials/textures/dark_normal.png</normal_map>
+              <roughness_map>model://taris_under_material_library/materials/textures/dark_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_grate">
+        <geometry>
+          <mesh>
+            <uri>model://taris_under_locker/meshes/grate.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.207843 0.239216 0.27451 1</ambient>
+          <diffuse>0.207843 0.239216 0.27451 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_under_material_library/materials/textures/grate_albedo.png</albedo_map>
+              <metalness>0.54</metalness>
+              <roughness>0.68</roughness>
+              <normal_map>model://taris_under_material_library/materials/textures/grate_normal.png</normal_map>
+              <roughness_map>model://taris_under_material_library/materials/textures/grate_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

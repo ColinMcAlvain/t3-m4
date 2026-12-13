@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="taris_under_west_loop">
+    <static>true</static>
+    <link name="structure">
+      <collision name="walkable_floor">
+        <geometry>
+          <mesh>
+            <uri>model://taris_under_west_loop/meshes/floor_collision.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="v_deck">
+        <geometry>
+          <mesh>
+            <uri>model://taris_under_west_loop/meshes/deck.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.313725 0.34902 0.313725 1</ambient>
+          <diffuse>0.313725 0.34902 0.313725 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_under_material_library/materials/textures/deck_albedo.png</albedo_map>
+              <metalness>0.25</metalness>
+              <roughness>0.8</roughness>
+              <normal_map>model://taris_under_material_library/materials/textures/deck_normal.png</normal_map>
+              <roughness_map>model://taris_under_material_library/materials/textures/deck_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>
