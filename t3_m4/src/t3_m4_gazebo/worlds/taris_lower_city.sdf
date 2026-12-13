@@ -137,5 +137,17 @@
       <name>taris_lower_prop_crate_3</name>
       <pose>263 74 0 0 0 0</pose>
     </include>
+    <include>
+      <uri>model://taris_lower_streets_overhead</uri>
+      <name>taris_lower_streets_overhead</name>
+    </include>
+    <include>
+      <uri>model://taris_lower_swoop_track_overhead</uri>
+      <name>taris_lower_swoop_track_overhead</name>
+    </include>
+    <include>
+      <uri>model://taris_lower_superstructure_overhead</uri>
+      <name>taris_lower_superstructure_overhead</name>
+    </include>
   </world>
 </sdf>

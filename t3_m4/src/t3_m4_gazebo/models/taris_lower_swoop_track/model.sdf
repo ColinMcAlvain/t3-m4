@@ -572,29 +572,6 @@
           </pbr>
         </material>
       </visual>
-      <visual name="v_white_light">
-        <geometry>
-          <mesh>
-            <uri>model://taris_lower_swoop_track/meshes/white_light.dae</uri>
-          </mesh>
-        </geometry>
-        <material>
-          <ambient>0.87451 0.921569 0.921569 1</ambient>
-          <diffuse>0.87451 0.921569 0.921569 1</diffuse>
-          <specular>0.20 0.20 0.20 1</specular>
-          <emissive>0.65 0.72 0.72 1</emissive>
-          <pbr>
-            <metal>
-              <albedo_map>model://taris_lower_material_library/materials/textures/white_light_albedo.png</albedo_map>
-              <metalness>0.05</metalness>
-              <roughness>0.28</roughness>
-              <normal_map>model://taris_lower_material_library/materials/textures/white_light_normal.png</normal_map>
-              <roughness_map>model://taris_lower_material_library/materials/textures/white_light_roughness.png</roughness_map>
-            </metal>
-          </pbr>
-        </material>
-        <cast_shadows>false</cast_shadows>
-      </visual>
       <visual name="v_cream">
         <geometry>
           <mesh>
@@ -615,27 +592,6 @@
             </metal>
           </pbr>
         </material>
-      </visual>
-      <visual name="v_sign_lc_race">
-        <geometry>
-          <mesh>
-            <uri>model://taris_lower_swoop_track/meshes/sign_lc_race.dae</uri>
-          </mesh>
-        </geometry>
-        <material>
-          <ambient>0.921569 0.921569 0.921569 1</ambient>
-          <diffuse>0.921569 0.921569 0.921569 1</diffuse>
-          <specular>0.20 0.20 0.20 1</specular>
-          <emissive>0.08 0.08 0.08 1</emissive>
-          <pbr>
-            <metal>
-              <albedo_map>model://taris_lower_material_library/materials/textures/sign_lc_race_albedo.png</albedo_map>
-              <metalness>0.05</metalness>
-              <roughness>0.5</roughness>
-            </metal>
-          </pbr>
-        </material>
-        <cast_shadows>false</cast_shadows>
       </visual>
       <visual name="v_bronze">
         <geometry>

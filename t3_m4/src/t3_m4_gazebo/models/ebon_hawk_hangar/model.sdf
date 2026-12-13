@@ -227,46 +227,6 @@
           </box>
         </geometry>
       </collision>
-      <collision name="ceiling_truss_0_collision">
-        <pose>-38.0000000 0.0000000 14.4000000 0.0000000 0.0000000 0.0000000</pose>
-        <geometry>
-          <box>
-            <size>0.7000000 87.0000000 0.8500000</size>
-          </box>
-        </geometry>
-      </collision>
-      <collision name="ceiling_truss_1_collision">
-        <pose>-19.0000000 0.0000000 14.4000000 0.0000000 0.0000000 0.0000000</pose>
-        <geometry>
-          <box>
-            <size>0.7000000 87.0000000 0.8500000</size>
-          </box>
-        </geometry>
-      </collision>
-      <collision name="ceiling_truss_2_collision">
-        <pose>0.0000000 0.0000000 14.4000000 0.0000000 0.0000000 0.0000000</pose>
-        <geometry>
-          <box>
-            <size>0.7000000 87.0000000 0.8500000</size>
-          </box>
-        </geometry>
-      </collision>
-      <collision name="ceiling_truss_3_collision">
-        <pose>19.0000000 0.0000000 14.4000000 0.0000000 0.0000000 0.0000000</pose>
-        <geometry>
-          <box>
-            <size>0.7000000 87.0000000 0.8500000</size>
-          </box>
-        </geometry>
-      </collision>
-      <collision name="ceiling_truss_4_collision">
-        <pose>38.0000000 0.0000000 14.4000000 0.0000000 0.0000000 0.0000000</pose>
-        <geometry>
-          <box>
-            <size>0.7000000 87.0000000 0.8500000</size>
-          </box>
-        </geometry>
-      </collision>
       <collision name="cargo_0_collision">
         <pose>-37.0000000 28.0000000 1.5000000 0.0000000 0.0000000 0.0000000</pose>
         <geometry>
@@ -1160,19 +1120,6 @@
               <roughness>0.5</roughness>
             </metal>
           </pbr>
-        </material>
-      </visual>
-      <visual name="batch_hangar_structure_006">
-        <geometry>
-          <mesh>
-            <uri>model://ebon_hawk_hangar/meshes/batch_hangar_structure_006.dae</uri>
-          </mesh>
-        </geometry>
-        <material>
-          <ambient>0.84 0.88 0.91 1</ambient>
-          <diffuse>0.84 0.88 0.91 1</diffuse>
-          <specular>0.20 0.20 0.20 1</specular>
-          <emissive>0.55 0.62 0.7 1</emissive>
         </material>
       </visual>
       <visual name="batch_hangar_structure_007">

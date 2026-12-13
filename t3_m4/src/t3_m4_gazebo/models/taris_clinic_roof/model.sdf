@@ -131,6 +131,13 @@
           </pbr>
         </material>
       </visual>
+      <collision name="ceiling">
+        <geometry>
+          <mesh>
+            <uri>model://taris_clinic_roof/meshes/roof_collision.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
     </link>
   </model>
 </sdf>

@@ -3,7 +3,7 @@
   <name>t3_m4_slam</name>
   <version>0.0.0</version>
   <description>LiDAR-based mapping and localization configuration for T3-M4.</description>
-  <maintainer email="todo@todo.todo">TODO</maintainer>
+  <maintainer email="colin.mcalvain@yahoo.com">cmcalvain</maintainer>
   <license>TODO</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
