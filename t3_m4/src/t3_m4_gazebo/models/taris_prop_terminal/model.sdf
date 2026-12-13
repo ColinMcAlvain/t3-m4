@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="taris_prop_terminal">
+    <static>true</static>
+    <link name="structure">
+      <collision name="c0000">
+        <pose>0 0 0.45 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.17 0.75 0.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="v_dark">
+        <geometry>
+          <mesh>
+            <uri>model://taris_prop_terminal/meshes/dark.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.152941 0.188235 0.239216 1</ambient>
+          <diffuse>0.152941 0.188235 0.239216 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_material_library/materials/textures/dark_albedo.png</albedo_map>
+              <metalness>0.5</metalness>
+              <roughness>0.58</roughness>
+              <normal_map>model://taris_material_library/materials/textures/dark_normal.png</normal_map>
+              <roughness_map>model://taris_material_library/materials/textures/dark_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_steel">
+        <geometry>
+          <mesh>
+            <uri>model://taris_prop_terminal/meshes/steel.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.333333 0.388235 0.435294 1</ambient>
+          <diffuse>0.333333 0.388235 0.435294 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_material_library/materials/textures/steel_albedo.png</albedo_map>
+              <metalness>0.65</metalness>
+              <roughness>0.39</roughness>
+              <normal_map>model://taris_material_library/materials/textures/steel_normal.png</normal_map>
+              <roughness_map>model://taris_material_library/materials/textures/steel_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_black">
+        <geometry>
+          <mesh>
+            <uri>model://taris_prop_terminal/meshes/black.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.0862745 0.113725 0.14902 1</ambient>
+          <diffuse>0.0862745 0.113725 0.14902 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_material_library/materials/textures/black_albedo.png</albedo_map>
+              <metalness>0.3</metalness>
+              <roughness>0.65</roughness>
+              <normal_map>model://taris_material_library/materials/textures/black_normal.png</normal_map>
+              <roughness_map>model://taris_material_library/materials/textures/black_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_display_nav">
+        <geometry>
+          <mesh>
+            <uri>model://taris_prop_terminal/meshes/display_nav.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.921569 0.921569 0.921569 1</ambient>
+          <diffuse>0.921569 0.921569 0.921569 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.1 0.15 0.17 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_material_library/materials/textures/display_nav_albedo.png</albedo_map>
+              <metalness>0.05</metalness>
+              <roughness>0.35</roughness>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_amber">
+        <geometry>
+          <mesh>
+            <uri>model://taris_prop_terminal/meshes/amber.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.937255 0.654902 0.290196 1</ambient>
+          <diffuse>0.937255 0.654902 0.290196 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.65 0.3 0.035 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_material_library/materials/textures/amber_albedo.png</albedo_map>
+              <metalness>0.1</metalness>
+              <roughness>0.42</roughness>
+              <normal_map>model://taris_material_library/materials/textures/amber_normal.png</normal_map>
+              <roughness_map>model://taris_material_library/materials/textures/amber_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_cyan">
+        <geometry>
+          <mesh>
+            <uri>model://taris_prop_terminal/meshes/cyan.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.188235 0.733333 0.901961 1</ambient>
+          <diffuse>0.188235 0.733333 0.901961 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.06 0.46 0.68 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_material_library/materials/textures/cyan_albedo.png</albedo_map>
+              <metalness>0.15</metalness>
+              <roughness>0.35</roughness>
+              <normal_map>model://taris_material_library/materials/textures/cyan_normal.png</normal_map>
+              <roughness_map>model://taris_material_library/materials/textures/cyan_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_trim">
+        <geometry>
+          <mesh>
+            <uri>model://taris_prop_terminal/meshes/trim.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.760784 0.776471 0.72549 1</ambient>
+          <diffuse>0.760784 0.776471 0.72549 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_material_library/materials/textures/trim_albedo.png</albedo_map>
+              <metalness>0.4</metalness>
+              <roughness>0.36</roughness>
+              <normal_map>model://taris_material_library/materials/textures/trim_normal.png</normal_map>
+              <roughness_map>model://taris_material_library/materials/textures/trim_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

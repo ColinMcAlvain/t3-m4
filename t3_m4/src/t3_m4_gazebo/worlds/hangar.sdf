@@ -108,5 +108,9 @@
       <name>pallet_c</name>
       <pose>32 -30 0 0 0 0</pose>
     </include>
+    <include>
+      <uri>model://ebon_hawk_hangar_overhead</uri>
+      <name>ebon_hawk_hangar_overhead</name>
+    </include>
   </world>
 </sdf>
