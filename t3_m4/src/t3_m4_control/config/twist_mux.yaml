@@ -1,0 +1,10 @@
+twist_mux:
+  ros__parameters:
+    use_sim_time: true
+    use_stamped: true
+    topics.manual.topic: /cmd_vel_manual
+    topics.manual.timeout: 0.5
+    topics.manual.priority: 100
+    topics.navigation.topic: /cmd_vel_nav
+    topics.navigation.timeout: 0.5
+    topics.navigation.priority: 50

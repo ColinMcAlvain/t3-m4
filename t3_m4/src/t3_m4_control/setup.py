@@ -7,7 +7,10 @@ setup(
     data_files=[
         ('share/ament_index/resource_index/packages', ['resource/t3_m4_control']),
         ('share/t3_m4_control', ['package.xml']),
-        ('share/t3_m4_control/config', ['config/controllers.yaml']),
+        ('share/t3_m4_control/config', [
+            'config/controllers.yaml',
+            'config/twist_mux.yaml',
+        ]),
     ],
     install_requires=['setuptools'],
     zip_safe=True,

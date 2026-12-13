@@ -190,6 +190,19 @@ def generate_launch_description():
         condition=IfCondition(LaunchConfiguration('rviz'))
     )
 
+    twist_mux = Node(
+        package='twist_mux',
+        executable='twist_mux',
+        name='twist_mux',
+        output='screen',
+        parameters=[
+            os.path.join(control_pkg, 'config', 'twist_mux.yaml')
+        ],
+        remappings=[
+            ('cmd_vel_out', '/diff_drive_controller/cmd_vel')
+        ]
+    )
+
     articulation_gui = Node(
         package='t3_m4_control',
         executable='articulation_gui',
@@ -200,6 +213,9 @@ def generate_launch_description():
             'controllers_file': controllers_file,
             'use_sim_time': True
         }],
+        remappings=[
+            ('/diff_drive_controller/cmd_vel', '/cmd_vel_manual')
+        ],
         condition=IfCondition(LaunchConfiguration('gui'))
     )
 
@@ -220,8 +236,8 @@ def generate_launch_description():
 
     def on_controllers_exit(event, context):
         if event.returncode != 0:
-            return [LogInfo(msg='Controller activation failed; localization, SLAM, RViz and articulation GUI will not start.')]
-        return [localization, slam, rviz, articulation_gui]
+            return [LogInfo(msg='Controller activation failed; Twist Mux, localization, SLAM, RViz and articulation GUI will not start.')]
+        return [twist_mux, localization, slam, rviz, articulation_gui]
 
     start_subsystems = RegisterEventHandler(
         OnProcessExit(
