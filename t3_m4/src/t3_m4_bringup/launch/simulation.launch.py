@@ -15,7 +15,13 @@ from launch.conditions import IfCondition
 from launch.event_handlers import OnProcessExit
 from launch.events import Shutdown
 from launch.launch_description_sources import PythonLaunchDescriptionSource
-from launch.substitutions import Command, LaunchConfiguration, PathJoinSubstitution, PythonExpression
+from launch.substitutions import (
+    Command,
+    EqualsSubstitution,
+    LaunchConfiguration,
+    PathJoinSubstitution,
+    PythonExpression
+)
 
 from launch_ros.actions import Node
 from launch_ros.parameter_descriptions import ParameterValue
@@ -45,10 +51,11 @@ def generate_launch_description():
         description='Launch the T3-M4 articulation controls'
     )
 
-    slam_arg = DeclareLaunchArgument(
-        'slam',
-        default_value='false',
-        description='Launch SLAM Toolbox in mapping mode'
+    mode_arg = DeclareLaunchArgument(
+        'mode',
+        default_value='manual',
+        choices=['manual', 'mapping'],
+        description='Robot operating mode'
     )
 
     xacro_file = os.path.join(
@@ -178,7 +185,9 @@ def generate_launch_description():
             os.path.join(slam_pkg, 'launch', 'slam.launch.py')
         ),
         launch_arguments={'use_sim_time': 'true'}.items(),
-        condition=IfCondition(LaunchConfiguration('slam'))
+        condition=IfCondition(
+            EqualsSubstitution(LaunchConfiguration('mode'), 'mapping')
+        )
     )
 
     rviz = Node(
@@ -249,7 +258,7 @@ def generate_launch_description():
     return LaunchDescription([
         rviz_arg,
         gui_arg,
-        slam_arg,
+        mode_arg,
         world_arg,
         spawn_x_arg,
         spawn_y_arg,
