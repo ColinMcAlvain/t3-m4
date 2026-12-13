@@ -1,0 +1,341 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_enclave_v2_landing_passage">
+    <static>true</static>
+    <link name="structure">
+      <collision name="c0000">
+        <pose>-7.48889 -17.9694 2.125 0 0 1.5708</pose>
+        <geometry>
+          <box>
+            <size>28.1516 0.42 4.25</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0001">
+        <pose>0.311111 -3.91111 2.125 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>15.635 0.42 4.25</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0002">
+        <pose>12.9111 -3.91111 2.125 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>9.635 0.42 4.25</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0003">
+        <pose>17.7111 0.888889 2.125 0 0 1.5708</pose>
+        <geometry>
+          <box>
+            <size>9.635 0.42 4.25</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0004">
+        <pose>17.7111 19.1342 2.125 0 0 1.5708</pose>
+        <geometry>
+          <box>
+            <size>26.9257 0.42 4.25</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0005">
+        <pose>8.11111 19.1342 2.125 0 0 -1.5708</pose>
+        <geometry>
+          <box>
+            <size>26.9257 0.42 4.25</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0006">
+        <pose>0.311111 5.68889 2.125 0 0 3.14159</pose>
+        <geometry>
+          <box>
+            <size>15.635 0.42 4.25</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0007">
+        <pose>-12.2889 5.68889 2.125 0 0 3.14159</pose>
+        <geometry>
+          <box>
+            <size>9.635 0.42 4.25</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0008">
+        <pose>-17.0889 0.888889 2.125 0 0 -1.5708</pose>
+        <geometry>
+          <box>
+            <size>9.635 0.42 4.25</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0009">
+        <pose>-17.0889 -17.7995 2.125 0 0 -1.5708</pose>
+        <geometry>
+          <box>
+            <size>27.8119 0.42 4.25</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0010">
+        <pose>-15.5789 -31.5111 1.55 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.38 0.54 3.1</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0011">
+        <pose>-8.99889 -31.5111 1.55 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.38 0.54 3.1</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0012">
+        <pose>9.62111 32.0889 1.55 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.38 0.54 3.1</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0013">
+        <pose>16.2011 32.0889 1.55 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.38 0.54 3.1</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="floor_collision">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_enclave_v2_landing_passage/meshes/floor_collision.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="v_tile">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_enclave_v2_landing_passage/meshes/tile.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.654902 0.592157 0.458824 1</ambient>
+          <diffuse>0.654902 0.592157 0.458824 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_enclave_v2_materials/materials/textures/tile_albedo.png</albedo_map>
+              <metalness>0.03</metalness>
+              <roughness>0.78</roughness>
+              <normal_map>model://dantooine_enclave_v2_materials/materials/textures/tile_normal.png</normal_map>
+              <roughness_map>model://dantooine_enclave_v2_materials/materials/textures/tile_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_dark">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_enclave_v2_landing_passage/meshes/dark.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.215686 0.231373 0.2 1</ambient>
+          <diffuse>0.215686 0.231373 0.2 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_enclave_v2_materials/materials/textures/dark_albedo.png</albedo_map>
+              <metalness>0.22</metalness>
+              <roughness>0.72</roughness>
+              <normal_map>model://dantooine_enclave_v2_materials/materials/textures/dark_normal.png</normal_map>
+              <roughness_map>model://dantooine_enclave_v2_materials/materials/textures/dark_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_bronze">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_enclave_v2_landing_passage/meshes/bronze.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.545098 0.423529 0.301961 1</ambient>
+          <diffuse>0.545098 0.423529 0.301961 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_enclave_v2_materials/materials/textures/bronze_albedo.png</albedo_map>
+              <metalness>0.35</metalness>
+              <roughness>0.64</roughness>
+              <normal_map>model://dantooine_enclave_v2_materials/materials/textures/bronze_normal.png</normal_map>
+              <roughness_map>model://dantooine_enclave_v2_materials/materials/textures/bronze_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_plaster">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_enclave_v2_landing_passage/meshes/plaster.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.631373 0.658824 0.580392 1</ambient>
+          <diffuse>0.631373 0.658824 0.580392 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_enclave_v2_materials/materials/textures/plaster_albedo.png</albedo_map>
+              <metalness>0.02</metalness>
+              <roughness>0.82</roughness>
+              <normal_map>model://dantooine_enclave_v2_materials/materials/textures/plaster_normal.png</normal_map>
+              <roughness_map>model://dantooine_enclave_v2_materials/materials/textures/plaster_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_stone">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_enclave_v2_landing_passage/meshes/stone.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.631373 0.607843 0.517647 1</ambient>
+          <diffuse>0.631373 0.607843 0.517647 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_enclave_v2_materials/materials/textures/stone_albedo.png</albedo_map>
+              <metalness>0.04</metalness>
+              <roughness>0.86</roughness>
+              <normal_map>model://dantooine_enclave_v2_materials/materials/textures/stone_normal.png</normal_map>
+              <roughness_map>model://dantooine_enclave_v2_materials/materials/textures/stone_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_wood">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_enclave_v2_landing_passage/meshes/wood.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.478431 0.345098 0.231373 1</ambient>
+          <diffuse>0.478431 0.345098 0.231373 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_enclave_v2_materials/materials/textures/wood_albedo.png</albedo_map>
+              <metalness>0.02</metalness>
+              <roughness>0.84</roughness>
+              <normal_map>model://dantooine_enclave_v2_materials/materials/textures/wood_normal.png</normal_map>
+              <roughness_map>model://dantooine_enclave_v2_materials/materials/textures/wood_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_white_light">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_enclave_v2_landing_passage/meshes/white_light.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.87451 0.921569 0.921569 1</ambient>
+          <diffuse>0.87451 0.921569 0.921569 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.65 0.72 0.72 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_enclave_v2_materials/materials/textures/white_light_albedo.png</albedo_map>
+              <metalness>0.05</metalness>
+              <roughness>0.28</roughness>
+              <normal_map>model://dantooine_enclave_v2_materials/materials/textures/white_light_normal.png</normal_map>
+              <roughness_map>model://dantooine_enclave_v2_materials/materials/textures/white_light_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_trim">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_enclave_v2_landing_passage/meshes/trim.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.745098 0.737255 0.65098 1</ambient>
+          <diffuse>0.745098 0.737255 0.65098 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_enclave_v2_materials/materials/textures/trim_albedo.png</albedo_map>
+              <metalness>0.18</metalness>
+              <roughness>0.65</roughness>
+              <normal_map>model://dantooine_enclave_v2_materials/materials/textures/trim_normal.png</normal_map>
+              <roughness_map>model://dantooine_enclave_v2_materials/materials/textures/trim_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_cyan">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_enclave_v2_landing_passage/meshes/cyan.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.188235 0.733333 0.901961 1</ambient>
+          <diffuse>0.188235 0.733333 0.901961 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.06 0.46 0.68 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_enclave_v2_materials/materials/textures/cyan_albedo.png</albedo_map>
+              <metalness>0.15</metalness>
+              <roughness>0.35</roughness>
+              <normal_map>model://dantooine_enclave_v2_materials/materials/textures/cyan_normal.png</normal_map>
+              <roughness_map>model://dantooine_enclave_v2_materials/materials/textures/cyan_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_steel">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_enclave_v2_landing_passage/meshes/steel.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.372549 0.403922 0.388235 1</ambient>
+          <diffuse>0.372549 0.403922 0.388235 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_enclave_v2_materials/materials/textures/steel_albedo.png</albedo_map>
+              <metalness>0.5</metalness>
+              <roughness>0.46</roughness>
+              <normal_map>model://dantooine_enclave_v2_materials/materials/textures/steel_normal.png</normal_map>
+              <roughness_map>model://dantooine_enclave_v2_materials/materials/textures/steel_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>
