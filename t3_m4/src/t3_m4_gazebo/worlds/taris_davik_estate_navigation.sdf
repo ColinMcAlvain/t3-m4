@@ -1,0 +1,156 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <world name="taris_davik_estate_navigation">
+    <gravity>0 0 -9.81</gravity>
+    <physics name="1ms" type="ignored">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics" />
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands" />
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster" />
+    <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu" />
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <scene>
+      <ambient>0.67 0.65 0.71 1</ambient>
+      <background>0.16 0.17 0.24 1</background>
+      <shadows>false</shadows>
+      <grid>false</grid>
+      <origin_visual>false</origin_visual>
+    </scene>
+    <light name="estate_diffuse" type="directional">
+      <pose>0 0 100 0 0 0</pose>
+      <cast_shadows>false</cast_shadows>
+      <diffuse>0.82 0.80 0.88 1</diffuse>
+      <specular>0.12 0.12 0.12 1</specular>
+      <direction>-0.35 0.24 -0.9</direction>
+    </light>
+    <include>
+      <uri>model://taris_davik_east_corridor</uri>
+      <name>taris_davik_east_corridor</name>
+      <pose>0 7.56 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_davik_servants_quarters</uri>
+      <name>taris_davik_servants_quarters</name>
+      <pose>0.84 36.96 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_davik_guest_quarters</uri>
+      <name>taris_davik_guest_quarters</name>
+      <pose>-32.76 2.94 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_davik_rodian_quarters</uri>
+      <name>taris_davik_rodian_quarters</name>
+      <pose>-15.54 2.94 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_davik_bounty_hunter_quarters</uri>
+      <name>taris_davik_bounty_hunter_quarters</name>
+      <pose>-33.18 -36.96 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_davik_calo_quarters</uri>
+      <name>taris_davik_calo_quarters</name>
+      <pose>-14.28 -36.96 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_davik_storage_barracks</uri>
+      <name>taris_davik_storage_barracks</name>
+      <pose>-24.78 29.82 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_davik_storage_closet</uri>
+      <name>taris_davik_storage_closet</name>
+      <pose>-10.5 30.24 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_davik_throne_room</uri>
+      <name>taris_davik_throne_room</name>
+      <pose>-68.04 -4.2 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_davik_north_gallery</uri>
+      <name>taris_davik_north_gallery</name>
+      <pose>-49.56 28.56 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_davik_throne_barracks</uri>
+      <name>taris_davik_throne_barracks</name>
+      <pose>-40.74 31.5 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_davik_west_corridor</uri>
+      <name>taris_davik_west_corridor</name>
+      <pose>-94.92 -5.846 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_davik_detention</uri>
+      <name>taris_davik_detention</name>
+      <pose>-81.48 49.56 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_davik_noble_quarters</uri>
+      <name>taris_davik_noble_quarters</name>
+      <pose>-113.82 28.56 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_davik_spice_barracks</uri>
+      <name>taris_davik_spice_barracks</name>
+      <pose>-114.24 10.08 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_davik_spice_lab</uri>
+      <name>taris_davik_spice_lab</name>
+      <pose>-122.22 -5.88 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_davik_south_gallery</uri>
+      <name>taris_davik_south_gallery</name>
+      <pose>-134.4 -49.56 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_davik_hangar_barracks</uri>
+      <name>taris_davik_hangar_barracks</name>
+      <pose>-118.44 -43.68 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_davik_hangar_access</uri>
+      <name>taris_davik_hangar_access</name>
+      <pose>-104.16 -65.73 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_davik_hangar</uri>
+      <name>taris_davik_hangar</name>
+      <pose>-63.84 -103.74 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_davik_secondary_bay</uri>
+      <name>taris_davik_secondary_bay</name>
+      <pose>13.44 -99.12 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://ebon_hawk</uri>
+      <name>ebon_hawk</name>
+      <pose>-66.36 -109.2 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://hawk_service_cart</uri>
+      <name>davik_service_cart</name>
+      <pose>-88.2 -71.4 0 0 0 0.5</pose>
+    </include>
+    <include>
+      <uri>model://hawk_power_terminal</uri>
+      <name>davik_power_terminal</name>
+      <pose>-37.8 -68.88 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://hawk_cargo_pallet</uri>
+      <name>davik_pallet</name>
+      <pose>-88.2 -129.36 0 0 0 0</pose>
+    </include>
+  </world>
+</sdf>
