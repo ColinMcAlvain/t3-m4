@@ -1,0 +1,414 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_cave_crystal_chamber">
+    <static>true</static>
+    <link name="structure">
+      <collision name="c0000">
+        <pose>-27.2485 -9.10042 2.15 0 0 -0.86217</pose>
+        <geometry>
+          <box>
+            <size>11.3916 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0001">
+        <pose>-19.008 -17.306 2.15 0 0 -0.708626</pose>
+        <geometry>
+          <box>
+            <size>12.0354 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0002">
+        <pose>-8.608 -19.581 2.15 0 0 0.270947</pose>
+        <geometry>
+          <box>
+            <size>12.193 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0003">
+        <pose>1.467 -15.031 2.15 0 0 0.605545</pose>
+        <geometry>
+          <box>
+            <size>10.3274 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0004">
+        <pose>10.892 -12.756 2.15 0 0 -0.124355</pose>
+        <geometry>
+          <box>
+            <size>10.5309 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0005">
+        <pose>20.967 -9.831 2.15 0 0 0.632749</pose>
+        <geometry>
+          <box>
+            <size>12.1407 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0006">
+        <pose>25.192 1.219 2.15 0 0 1.65753</pose>
+        <geometry>
+          <box>
+            <size>15.0564 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0007">
+        <pose>19.342 12.919 2.15 0 0 2.45928</pose>
+        <geometry>
+          <box>
+            <size>13.4501 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0008">
+        <pose>7.317 19.744 2.15 0 0 2.77761</pose>
+        <geometry>
+          <box>
+            <size>14.6569 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0009">
+        <pose>-8.933 22.019 2.15 0 0 -3.10712</pose>
+        <geometry>
+          <box>
+            <size>18.9112 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0010">
+        <pose>-26.795 19.9043 2.15 0 0 -2.93257</pose>
+        <geometry>
+          <box>
+            <size>17.2994 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0011">
+        <pose>-12.508 14.544 0.2795 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.2449999999999999</radius>
+            <length>0.559</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0012">
+        <pose>7.642 13.894 0.2795 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.2449999999999999</radius>
+            <length>0.559</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0013">
+        <pose>18.042 0.244 0.2795 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.2449999999999999</radius>
+            <length>0.559</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0014">
+        <pose>6.992 -8.206 0.2795 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.2449999999999999</radius>
+            <length>0.559</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0015">
+        <pose>-13.808 -9.506 0.2795 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.2449999999999999</radius>
+            <length>0.559</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0016">
+        <pose>-2.108 4.794 0.2795 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.2449999999999999</radius>
+            <length>0.559</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0017">
+        <pose>-20.958 5.444 0.2795 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.2449999999999999</radius>
+            <length>0.559</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="walkable_floor">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_cave_crystal_chamber/meshes/floor_collision.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="v_rock">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_cave_crystal_chamber/meshes/rock.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.462745 0.419608 0.364706 1</ambient>
+          <diffuse>0.462745 0.419608 0.364706 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/rock_albedo.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>0.94</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/rock_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/rock_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_rocklight">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_cave_crystal_chamber/meshes/rocklight.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.647059 0.568627 0.443137 1</ambient>
+          <diffuse>0.647059 0.568627 0.443137 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/rocklight_albedo.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>0.92</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/rocklight_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/rocklight_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_crystalblue">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_cave_crystal_chamber/meshes/crystalblue.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.247059 0.678431 0.878431 1</ambient>
+          <diffuse>0.247059 0.678431 0.878431 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.08 0.3 0.48 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/crystalblue_albedo.png</albedo_map>
+              <metalness>0.18</metalness>
+              <roughness>0.23</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/crystalblue_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/crystalblue_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_crystalgreen">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_cave_crystal_chamber/meshes/crystalgreen.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.309804 0.776471 0.552941 1</ambient>
+          <diffuse>0.309804 0.776471 0.552941 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.06 0.4 0.18 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/crystalgreen_albedo.png</albedo_map>
+              <metalness>0.14</metalness>
+              <roughness>0.29</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/crystalgreen_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/crystalgreen_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_crystalamber">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_cave_crystal_chamber/meshes/crystalamber.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.905882 0.576471 0.247059 1</ambient>
+          <diffuse>0.905882 0.576471 0.247059 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.47 0.22 0.035 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/crystalamber_albedo.png</albedo_map>
+              <metalness>0.16</metalness>
+              <roughness>0.25</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/crystalamber_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/crystalamber_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_crystalviolet">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_cave_crystal_chamber/meshes/crystalviolet.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.647059 0.415686 0.901961 1</ambient>
+          <diffuse>0.647059 0.415686 0.901961 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.28 0.1 0.43 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/crystalviolet_albedo.png</albedo_map>
+              <metalness>0.15</metalness>
+              <roughness>0.25</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/crystalviolet_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/crystalviolet_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_crystalred">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_cave_crystal_chamber/meshes/crystalred.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.843137 0.266667 0.27451 1</ambient>
+          <diffuse>0.843137 0.266667 0.27451 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.4 0.05 0.04 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/crystalred_albedo.png</albedo_map>
+              <metalness>0.12</metalness>
+              <roughness>0.27</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/crystalred_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/crystalred_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <light name="light_00" type="point">
+        <pose>-12.508 14.544 1.9 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.247059 0.678431 0.878431 1</diffuse>
+        <intensity>0.55</intensity>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>6.0</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_01" type="point">
+        <pose>7.642 13.894 1.9 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.309804 0.776471 0.552941 1</diffuse>
+        <intensity>0.55</intensity>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>6.0</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_02" type="point">
+        <pose>18.042 0.244 1.9 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.905882 0.576471 0.247059 1</diffuse>
+        <intensity>0.55</intensity>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>6.0</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_03" type="point">
+        <pose>6.992 -8.206 1.9 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.647059 0.415686 0.901961 1</diffuse>
+        <intensity>0.55</intensity>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>6.0</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_04" type="point">
+        <pose>-13.808 -9.506 1.9 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.247059 0.678431 0.878431 1</diffuse>
+        <intensity>0.55</intensity>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>6.0</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_05" type="point">
+        <pose>-2.108 4.794 1.9 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.905882 0.576471 0.247059 1</diffuse>
+        <intensity>0.55</intensity>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>6.0</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_06" type="point">
+        <pose>-20.958 5.444 1.9 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.843137 0.266667 0.27451 1</diffuse>
+        <intensity>0.55</intensity>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>6.0</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+    </link>
+  </model>
+</sdf>

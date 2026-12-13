@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_terrain_01_04">
+    <static>true</static>
+    <link name="structure">
+      <collision name="terrain_surface">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_terrain_01_04/meshes/terrain_collision.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="v_dirt">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_terrain_01_04/meshes/dirt.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.592157 0.494118 0.356863 1</ambient>
+          <diffuse>0.592157 0.494118 0.356863 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/dirt_albedo.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>0.96</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/dirt_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/dirt_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_grass">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_terrain_01_04/meshes/grass.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.501961 0.478431 0.32549 1</ambient>
+          <diffuse>0.501961 0.478431 0.32549 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/grass_albedo.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>0.98</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/grass_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/grass_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_grass2">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_terrain_01_04/meshes/grass2.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.509804 0.435294 0.466667 1</ambient>
+          <diffuse>0.509804 0.435294 0.466667 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/grass2_albedo.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>0.96</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/grass2_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/grass2_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_rock">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_terrain_01_04/meshes/rock.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.462745 0.419608 0.364706 1</ambient>
+          <diffuse>0.462745 0.419608 0.364706 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/rock_albedo.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>0.94</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/rock_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/rock_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+    </link>
+  </model>
+</sdf>

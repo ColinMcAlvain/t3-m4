@@ -1,0 +1,265 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_cave_passage">
+    <static>true</static>
+    <link name="structure">
+      <collision name="c0000">
+        <pose>-41.638 -2.925 2.15 0 0 3.14159</pose>
+        <geometry>
+          <box>
+            <size>27.35 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0001">
+        <pose>-60.813 -4.875 2.15 0 0 -2.8023</pose>
+        <geometry>
+          <box>
+            <size>11.768 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0002">
+        <pose>-79.338 -7.15 2.15 0 0 -3.1166</pose>
+        <geometry>
+          <box>
+            <size>26.0581 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0003">
+        <pose>-95.588 -9.75 2.15 0 0 -2.53087</pose>
+        <geometry>
+          <box>
+            <size>7.98426 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0004">
+        <pose>-102.969 -23.7829 2.15 0 0 -1.90867</pose>
+        <geometry>
+          <box>
+            <size>24.975 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0005">
+        <pose>-104.201 -47.8069 2.15 0 0 -1.31347</pose>
+        <geometry>
+          <box>
+            <size>1.32832 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0006">
+        <pose>-99.488 -49.725 2.15 0 0 -0.2783</pose>
+        <geometry>
+          <box>
+            <size>9.51414 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0007">
+        <pose>-90.063 -49.4 2.15 0 0 0.321751</pose>
+        <geometry>
+          <box>
+            <size>10.3274 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0008">
+        <pose>-80.963 -38.35 2.15 0 0 1.14938</pose>
+        <geometry>
+          <box>
+            <size>20.7073 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0009">
+        <pose>-70.238 -26.325 2.15 0 0 0.380506</pose>
+        <geometry>
+          <box>
+            <size>14.0514 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0010">
+        <pose>-57.238 -23.075 2.15 0 0 0.0996687</pose>
+        <geometry>
+          <box>
+            <size>13.1148 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0011">
+        <pose>-46.513 -25.025 2.15 0 0 -0.551655</pose>
+        <geometry>
+          <box>
+            <size>9.97182 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0012">
+        <pose>-32.863 -26.975 2.15 0 0 0.0688565</pose>
+        <geometry>
+          <box>
+            <size>18.9448 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0013">
+        <pose>-10.763 -19.825 2.15 0 0 0.473851</pose>
+        <geometry>
+          <box>
+            <size>28.539 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0014">
+        <pose>8.737 -7.475 2.15 0 0 0.708626</pose>
+        <geometry>
+          <box>
+            <size>18.0281 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0015">
+        <pose>23.687 6.825 2.15 0 0 0.805003</pose>
+        <geometry>
+          <box>
+            <size>23.4951 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0016">
+        <pose>38.962 21.125 2.15 0 0 0.68573</pose>
+        <geometry>
+          <box>
+            <size>18.5265 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0017">
+        <pose>53.587 25.025 2.15 0 0 -0.255182</pose>
+        <geometry>
+          <box>
+            <size>15.5003 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0018">
+        <pose>61.9215 23.8056 2.15 0 0 0.704494</pose>
+        <geometry>
+          <box>
+            <size>2.3061 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0019">
+        <pose>57.5 47.6103 2.15 0 0 2.97644</pose>
+        <geometry>
+          <box>
+            <size>2.05326 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0020">
+        <pose>50.337 45.825 2.15 0 0 -2.83571</pose>
+        <geometry>
+          <box>
+            <size>13.0012 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0021">
+        <pose>38.962 41.925 2.15 0 0 -2.78282</pose>
+        <geometry>
+          <box>
+            <size>11.1572 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0022">
+        <pose>29.537 35.1 2.15 0 0 -2.28489</pose>
+        <geometry>
+          <box>
+            <size>12.9521 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0023">
+        <pose>16.862 24.05 2.15 0 0 -2.51051</pose>
+        <geometry>
+          <box>
+            <size>20.9816 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0024">
+        <pose>-1.338 9.75 2.15 0 0 -2.44685</pose>
+        <geometry>
+          <box>
+            <size>25.4333 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0025">
+        <pose>-19.538 -0.65 2.15 0 0 -2.8786</pose>
+        <geometry>
+          <box>
+            <size>17.5518 0.48 4.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="walkable_floor">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_cave_passage/meshes/floor_collision.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="v_rock">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_cave_passage/meshes/rock.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.462745 0.419608 0.364706 1</ambient>
+          <diffuse>0.462745 0.419608 0.364706 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/rock_albedo.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>0.94</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/rock_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/rock_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_rocklight">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_cave_passage/meshes/rocklight.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.647059 0.568627 0.443137 1</ambient>
+          <diffuse>0.647059 0.568627 0.443137 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/rocklight_albedo.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>0.92</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/rocklight_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/rocklight_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

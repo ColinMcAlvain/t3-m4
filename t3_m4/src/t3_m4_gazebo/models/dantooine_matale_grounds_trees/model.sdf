@@ -1,0 +1,332 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_matale_grounds_trees">
+    <static>true</static>
+    <link name="structure">
+      <collision name="c0000">
+        <pose>-110.884 33.8548 4.30425 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.3966506546523874</radius>
+            <length>5.250831564271318</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0001">
+        <pose>-68.9686 11.6639 2.49883 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.36929567102500876</radius>
+            <length>4.88870834630602</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0002">
+        <pose>-33.1059 41.9545 2.87793 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.2904446648206988</radius>
+            <length>3.844884650578124</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0003">
+        <pose>-9.16045 42.747 3.84267 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.3479178998969337</radius>
+            <length>4.605711018313612</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0004">
+        <pose>1.77227 41.5322 4.18164 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.37286967179244185</radius>
+            <length>4.936020699935724</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0005">
+        <pose>52.0601 16.5186 4.40789 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.40330931774996454</radius>
+            <length>5.3389784460639325</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0006">
+        <pose>106.622 35.5404 2.47922 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.24119966737521428</radius>
+            <length>3.192983074376719</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0007">
+        <pose>130.232 9.2817 3.17626 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.362373703444686</radius>
+            <length>4.797075859553983</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0008">
+        <pose>151.333 -14.3493 3.2441 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.3016410356167065</radius>
+            <length>3.993101365945668</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0009">
+        <pose>163.226 -45.1317 2.94853 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.3528415269358927</radius>
+            <length>4.670889623122729</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0010">
+        <pose>147.819 -57.8433 2.59104 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.25033955008697145</radius>
+            <length>3.313976154997475</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0011">
+        <pose>123.841 -57.9092 3.2436 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.41196505475987444</radius>
+            <length>5.453562442259519</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0012">
+        <pose>108.437 -67.3756 2.03844 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.25834815775124004</radius>
+            <length>3.419993501536988</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0013">
+        <pose>39.7466 -29.9111 3.91227 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.3103672905715194</radius>
+            <length>4.108618873397573</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0014">
+        <pose>-89.2096 -7.62069 4.15073 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.3903197950506537</radius>
+            <length>5.1670241205274365</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0015">
+        <pose>-104.34 12.0231 3.91509 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.2861237009088618</radius>
+            <length>3.787684054965254</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0016">
+        <pose>-192.224 -6.83277 3.45712 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.34820582574945325</radius>
+            <length>4.609522559116197</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0017">
+        <pose>-190.197 3.97883 3.67204 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.3951527816555132</radius>
+            <length>5.231002834080139</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0018">
+        <pose>-7.91263 28.3446 2.9056 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.3580593006259988</radius>
+            <length>4.739962119199268</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0019">
+        <pose>-163.661 11.1972 2.04643 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.2608249510442371</radius>
+            <length>3.4527811050578787</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0020">
+        <pose>129.011 -25.9339 1.769 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.26290098343803037</radius>
+            <length>3.4802634659059484</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0021">
+        <pose>-9.75871 22.7419 2.45816 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.2804301206595722</radius>
+            <length>3.7123128674075745</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0022">
+        <pose>-145.21 33.92 2.55363 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.31735592451617795</radius>
+            <length>4.201133884471765</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0023">
+        <pose>-14.6396 -35.3982 2.16182 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.33677680476768196</radius>
+            <length>4.458226038069493</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0024">
+        <pose>-46.7613 17.2122 1.38876 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.2209730247128602</radius>
+            <length>2.9252242985244465</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0025">
+        <pose>-14.0406 31.8533 2.17918 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.25728924603483555</radius>
+            <length>3.405975707795677</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0026">
+        <pose>134.395 -13.7253 1.50184 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.24288788721040197</radius>
+            <length>3.21533160171194</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0027">
+        <pose>130.601 -45.7788 1.78711 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.26020521003460134</radius>
+            <length>3.4445770201360464</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0028">
+        <pose>-177.059 19.902 2.01577 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.24302922179438602</radius>
+            <length>3.2172025783156646</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="v_bark">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_matale_grounds_trees/meshes/bark.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.356863 0.270588 0.203922 1</ambient>
+          <diffuse>0.356863 0.270588 0.203922 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/bark_albedo.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>0.93</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/bark_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/bark_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_leaflight">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_matale_grounds_trees/meshes/leaflight.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.552941 0.568627 0.286275 1</ambient>
+          <diffuse>0.552941 0.568627 0.286275 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/leaflight_albedo.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>0.95</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/leaflight_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/leaflight_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_leaves">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_matale_grounds_trees/meshes/leaves.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.309804 0.4 0.223529 1</ambient>
+          <diffuse>0.309804 0.4 0.223529 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/leaves_albedo.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>0.95</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/leaves_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/leaves_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

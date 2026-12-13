@@ -1,0 +1,189 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_grove_raider_camp">
+    <static>true</static>
+    <link name="structure">
+      <collision name="c0000">
+        <pose>3.775 0.133 0.455228 0 0 0.25</pose>
+        <geometry>
+          <box>
+            <size>1.4 0.95 0.85</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0001">
+        <pose>-0.025 3.933 0.49903 0 0 0.25</pose>
+        <geometry>
+          <box>
+            <size>1.4 0.95 0.85</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0002">
+        <pose>-3.825 0.133 0.542938 0 0 0.25</pose>
+        <geometry>
+          <box>
+            <size>1.4 0.95 0.85</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0003">
+        <pose>-0.025 -3.667 0.505688 0 0 0.25</pose>
+        <geometry>
+          <box>
+            <size>1.4 0.95 0.85</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="v_dark">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_grove_raider_camp/meshes/dark.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.203922 0.231373 0.223529 1</ambient>
+          <diffuse>0.203922 0.231373 0.223529 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/dark_albedo.png</albedo_map>
+              <metalness>0.24</metalness>
+              <roughness>0.76</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/dark_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/dark_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_steel">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_grove_raider_camp/meshes/steel.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.392157 0.423529 0.423529 1</ambient>
+          <diffuse>0.392157 0.423529 0.423529 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/steel_albedo.png</albedo_map>
+              <metalness>0.52</metalness>
+              <roughness>0.5</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/steel_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/steel_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_trim">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_grove_raider_camp/meshes/trim.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.803922 0.760784 0.666667 1</ambient>
+          <diffuse>0.803922 0.760784 0.666667 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/trim_albedo.png</albedo_map>
+              <metalness>0.35</metalness>
+              <roughness>0.52</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/trim_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/trim_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_bronze">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_grove_raider_camp/meshes/bronze.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.6 0.435294 0.223529 1</ambient>
+          <diffuse>0.6 0.435294 0.223529 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/bronze_albedo.png</albedo_map>
+              <metalness>0.53</metalness>
+              <roughness>0.62</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/bronze_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/bronze_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_black">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_grove_raider_camp/meshes/black.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.0862745 0.113725 0.14902 1</ambient>
+          <diffuse>0.0862745 0.113725 0.14902 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/black_albedo.png</albedo_map>
+              <metalness>0.3</metalness>
+              <roughness>0.65</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/black_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/black_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_rock">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_grove_raider_camp/meshes/rock.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.462745 0.419608 0.364706 1</ambient>
+          <diffuse>0.462745 0.419608 0.364706 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/rock_albedo.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>0.94</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/rock_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/rock_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_amber">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_grove_raider_camp/meshes/amber.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.937255 0.654902 0.290196 1</ambient>
+          <diffuse>0.937255 0.654902 0.290196 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.65 0.3 0.035 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/amber_albedo.png</albedo_map>
+              <metalness>0.1</metalness>
+              <roughness>0.42</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/amber_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/amber_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+    </link>
+  </model>
+</sdf>

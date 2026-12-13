@@ -1,0 +1,197 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_grove_trees">
+    <static>true</static>
+    <link name="structure">
+      <collision name="c0000">
+        <pose>-104.798 75.2852 2.70358 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.2603552003434569</radius>
+            <length>3.446562580575279</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0001">
+        <pose>3.64855 62.533 3.36628 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.3907525058403838</radius>
+            <length>5.172752313450519</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0002">
+        <pose>83.929 -38.4445 3.3065 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.3120334678812808</radius>
+            <length>4.130675603437348</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0003">
+        <pose>94.1644 -62.1046 3.65676 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.3720907808045596</radius>
+            <length>4.925709799559465</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0004">
+        <pose>59.0519 -90.1358 3.27436 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.2785966771106968</radius>
+            <length>3.688041879461818</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0005">
+        <pose>15.8302 -88.5198 3.33224 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.29871797830498037</radius>
+            <length>3.9544061528745162</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0006">
+        <pose>-17.4858 39.4685 3.44622 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.25231881350851054</radius>
+            <length>3.3401774954614996</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0007">
+        <pose>-111.723 -30.9169 3.28865 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.314084558497732</radius>
+            <length>4.157827786910942</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0008">
+        <pose>-116.23 42.4738 2.13953 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.32113933842805537</radius>
+            <length>4.251218433573542</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0009">
+        <pose>31.2212 -31.513 1.78574 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.2131364901845149</radius>
+            <length>2.821484843229714</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0010">
+        <pose>59.2742 80.9221 1.32848 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.21988421311997097</radius>
+            <length>2.910810692464732</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0011">
+        <pose>21.6094 -28.6623 2.2755 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.26399303346778974</radius>
+            <length>3.4947199421496316</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0012">
+        <pose>74.8614 17.2217 2.19772 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.3393804865186191</radius>
+            <length>4.492693381462936</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0013">
+        <pose>-80.4199 37.7549 2.26933 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.33428601418369497</radius>
+            <length>4.425253139462152</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="v_bark">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_grove_trees/meshes/bark.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.356863 0.270588 0.203922 1</ambient>
+          <diffuse>0.356863 0.270588 0.203922 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/bark_albedo.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>0.93</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/bark_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/bark_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_leaflight">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_grove_trees/meshes/leaflight.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.552941 0.568627 0.286275 1</ambient>
+          <diffuse>0.552941 0.568627 0.286275 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/leaflight_albedo.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>0.95</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/leaflight_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/leaflight_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_leaves">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_grove_trees/meshes/leaves.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.309804 0.4 0.223529 1</ambient>
+          <diffuse>0.309804 0.4 0.223529 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_material_library/materials/textures/leaves_albedo.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>0.95</roughness>
+              <normal_map>model://dantooine_material_library/materials/textures/leaves_normal.png</normal_map>
+              <roughness_map>model://dantooine_material_library/materials/textures/leaves_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

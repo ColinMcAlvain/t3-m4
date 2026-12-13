@@ -1,0 +1,617 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <world name="dantooine">
+    <gravity>0 0 -9.81</gravity>
+    <physics name="1ms" type="ignored">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics" />
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands" />
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster" />
+    <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu" />
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <scene>
+      <ambient>0.62 0.59 0.54 1</ambient>
+      <background>0.59 0.70 0.77 1</background>
+      <shadows>true</shadows>
+      <grid>false</grid>
+      <origin_visual>false</origin_visual>
+    </scene>
+    <light name="dantooine_sun" type="directional">
+      <pose>0 0 100 0 0 0</pose>
+      <cast_shadows>true</cast_shadows>
+      <diffuse>0.95 0.88 0.74 1</diffuse>
+      <intensity>1.0</intensity>
+      <specular>0.18 0.18 0.17 1</specular>
+      <direction>-0.40 0.30 -0.86</direction>
+    </light>
+    <include>
+      <uri>model://dantooine_landing_bay</uri>
+      <name>dantooine_landing_bay</name>
+      <pose>3.6 -26.4 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_merchant_quarter</uri>
+      <name>dantooine_merchant_quarter</name>
+      <pose>37.118 20.1 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_enclave_dogleg</uri>
+      <name>dantooine_enclave_dogleg</name>
+      <pose>16.2 67.2 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_enclave_rotunda</uri>
+      <name>dantooine_enclave_rotunda</name>
+      <pose>25.659 116.4 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_enclave_exit</uri>
+      <name>dantooine_enclave_exit</name>
+      <pose>63.748 120.05 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_guest_gallery</uri>
+      <name>dantooine_guest_gallery</name>
+      <pose>-15.337 121.2 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_training_room</uri>
+      <name>dantooine_training_room</name>
+      <pose>6.6 163.2 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_guest_rooms</uri>
+      <name>dantooine_guest_rooms</name>
+      <pose>-33 142.15 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_council_chamber</uri>
+      <name>dantooine_council_chamber</name>
+      <pose>-51 95.4 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_lobby</uri>
+      <name>dantooine_sandral_lobby</name>
+      <pose>213.675 -524.025 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_north_hall</uri>
+      <name>dantooine_sandral_north_hall</name>
+      <pose>242.55 -548.525 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_west_hall</uri>
+      <name>dantooine_sandral_west_hall</name>
+      <pose>183.05 -563.025 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_mid_hall</uri>
+      <name>dantooine_sandral_mid_hall</name>
+      <pose>200.65 -560.875 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_bedroom_1</uri>
+      <name>dantooine_sandral_bedroom_1</name>
+      <pose>196.175 -549.4 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_bedroom_2</uri>
+      <name>dantooine_sandral_bedroom_2</name>
+      <pose>196.175 -563.325 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_prison</uri>
+      <name>dantooine_sandral_prison</name>
+      <pose>191.575 -574.95 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_security_computer</uri>
+      <name>dantooine_sandral_security_computer</name>
+      <pose>205.575 -574.6 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_bedroom_3</uri>
+      <name>dantooine_sandral_bedroom_3</name>
+      <pose>231.6 -549.05 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_security_control</uri>
+      <name>dantooine_sandral_security_control</name>
+      <pose>231.6 -558.85 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_storage</uri>
+      <name>dantooine_sandral_storage</name>
+      <pose>221.775 -575.65 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_rahasia_room</uri>
+      <name>dantooine_sandral_rahasia_room</name>
+      <pose>233.625 -575.3 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_repair_room</uri>
+      <name>dantooine_sandral_repair_room</name>
+      <pose>243.6 -574.925 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_ruin_entry</uri>
+      <name>dantooine_ruin_entry</name>
+      <pose>359.4 80.2 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_ruin_hub</uri>
+      <name>dantooine_ruin_hub</name>
+      <pose>359.7 52 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_ruin_west_trial</uri>
+      <name>dantooine_ruin_west_trial</name>
+      <pose>329.4 51.1 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_ruin_east_trial</uri>
+      <name>dantooine_ruin_east_trial</name>
+      <pose>389.1 50.8 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_ruin_south_passage</uri>
+      <name>dantooine_ruin_south_passage</name>
+      <pose>359.4 32.2 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_ruin_star_map</uri>
+      <name>dantooine_ruin_star_map</name>
+      <pose>359.4 3.4 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_cave_passage</uri>
+      <name>dantooine_cave_passage</name>
+      <pose>651.588 -498.175 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_cave_crystal_chamber</uri>
+      <name>dantooine_cave_crystal_chamber</name>
+      <pose>745.308 -468.844 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_enclave_dogleg_roof</uri>
+      <name>dantooine_enclave_dogleg_roof</name>
+      <pose>16.081 67.959 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_enclave_rotunda_roof</uri>
+      <name>dantooine_enclave_rotunda_roof</name>
+      <pose>25.353 116.869 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_enclave_exit_roof</uri>
+      <name>dantooine_enclave_exit_roof</name>
+      <pose>62.983 120.747 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_guest_gallery_roof</uri>
+      <name>dantooine_guest_gallery_roof</name>
+      <pose>-15.522 121.2 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_training_room_roof</uri>
+      <name>dantooine_training_room_roof</name>
+      <pose>7.444 157.902 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_guest_rooms_roof</uri>
+      <name>dantooine_guest_rooms_roof</name>
+      <pose>-32.076 129.512 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_council_chamber_roof</uri>
+      <name>dantooine_council_chamber_roof</name>
+      <pose>-46.885 101.36 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_lobby_roof</uri>
+      <name>dantooine_sandral_lobby_roof</name>
+      <pose>213.671 -524.205 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_north_hall_roof</uri>
+      <name>dantooine_sandral_north_hall_roof</name>
+      <pose>231.91 -546.043 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_west_hall_roof</uri>
+      <name>dantooine_sandral_west_hall_roof</name>
+      <pose>189.181 -564.349 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_mid_hall_roof</uri>
+      <name>dantooine_sandral_mid_hall_roof</name>
+      <pose>209.231 -562.886 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_bedroom_1_roof</uri>
+      <name>dantooine_sandral_bedroom_1_roof</name>
+      <pose>195.689 -550.902 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_bedroom_2_roof</uri>
+      <name>dantooine_sandral_bedroom_2_roof</name>
+      <pose>195.1 -558.984 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_prison_roof</uri>
+      <name>dantooine_sandral_prison_roof</name>
+      <pose>190.968 -574.748 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_security_computer_roof</uri>
+      <name>dantooine_sandral_security_computer_roof</name>
+      <pose>206.166 -574.64 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_bedroom_3_roof</uri>
+      <name>dantooine_sandral_bedroom_3_roof</name>
+      <pose>233.01 -549.09 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_security_control_roof</uri>
+      <name>dantooine_sandral_security_control_roof</name>
+      <pose>233.117 -558.977 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_storage_roof</uri>
+      <name>dantooine_sandral_storage_roof</name>
+      <pose>221.941 -575.529 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_rahasia_room_roof</uri>
+      <name>dantooine_sandral_rahasia_room_roof</name>
+      <pose>233.409 -577.228 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_repair_room_roof</uri>
+      <name>dantooine_sandral_repair_room_roof</name>
+      <pose>243.501 -572.568 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_ruin_entry_roof</uri>
+      <name>dantooine_ruin_entry_roof</name>
+      <pose>359.35 97.643 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_ruin_hub_roof</uri>
+      <name>dantooine_ruin_hub_roof</name>
+      <pose>358.936 56.371 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_ruin_west_trial_roof</uri>
+      <name>dantooine_ruin_west_trial_roof</name>
+      <pose>329.4 51.1 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_ruin_east_trial_roof</uri>
+      <name>dantooine_ruin_east_trial_roof</name>
+      <pose>385.32 50.98 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_ruin_south_passage_roof</uri>
+      <name>dantooine_ruin_south_passage_roof</name>
+      <pose>359.4 32.2 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_ruin_star_map_roof</uri>
+      <name>dantooine_ruin_star_map_roof</name>
+      <pose>358.868 11.886 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_cave_passage_roof</uri>
+      <name>dantooine_cave_passage_roof</name>
+      <pose>631.781 -499.363 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_cave_crystal_chamber_roof</uri>
+      <name>dantooine_cave_crystal_chamber_roof</name>
+      <pose>739.838 -466.716 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_manor</uri>
+      <name>dantooine_matale_manor</name>
+      <pose>317 -30.125 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_courtyard_water</uri>
+      <name>dantooine_courtyard_water</name>
+      <pose>137.644 158.474 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_courtyard_bridge</uri>
+      <name>dantooine_courtyard_bridge</name>
+      <pose>135.338 166.409 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_water</uri>
+      <name>dantooine_matale_water</name>
+      <pose>255.959 -21.907 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_bridge</uri>
+      <name>dantooine_matale_bridge</name>
+      <pose>251.739 -11.263 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_grove_water</uri>
+      <name>dantooine_grove_water</name>
+      <pose>276.824 -240.625 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_grove_bridge</uri>
+      <name>dantooine_grove_bridge</name>
+      <pose>297.977 -193.02 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_water</uri>
+      <name>dantooine_sandral_water</name>
+      <pose>288.411 -478.462 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_bridge</uri>
+      <name>dantooine_sandral_bridge</name>
+      <pose>286.141 -496.651 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_00_00</uri>
+      <name>dantooine_terrain_00_00</name>
+      <pose>10.082 -564.525 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_01_00</uri>
+      <name>dantooine_terrain_01_00</name>
+      <pose>199.287 -569.538 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_02_00</uri>
+      <name>dantooine_terrain_02_00</name>
+      <pose>415.099 -543.71 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_03_00</uri>
+      <name>dantooine_terrain_03_00</name>
+      <pose>581.902 -561.637 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_04_00</uri>
+      <name>dantooine_terrain_04_00</name>
+      <pose>733.628 -549.887 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_00_01</uri>
+      <name>dantooine_terrain_00_01</name>
+      <pose>13.137 -381.363 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_01_01</uri>
+      <name>dantooine_terrain_01_01</name>
+      <pose>199.723 -372.265 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_02_01</uri>
+      <name>dantooine_terrain_02_01</name>
+      <pose>392.28 -384.244 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_03_01</uri>
+      <name>dantooine_terrain_03_01</name>
+      <pose>567.132 -387.816 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_04_01</uri>
+      <name>dantooine_terrain_04_01</name>
+      <pose>731.352 -392.268 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_00_02</uri>
+      <name>dantooine_terrain_00_02</name>
+      <pose>3.316 -153.84 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_01_02</uri>
+      <name>dantooine_terrain_01_02</name>
+      <pose>204.665 -175.875 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_02_02</uri>
+      <name>dantooine_terrain_02_02</name>
+      <pose>385.173 -172.536 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_03_02</uri>
+      <name>dantooine_terrain_03_02</name>
+      <pose>563.628 -162.468 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_04_02</uri>
+      <name>dantooine_terrain_04_02</name>
+      <pose>731.246 -181.197 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_00_03</uri>
+      <name>dantooine_terrain_00_03</name>
+      <pose>9.423 5.129 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_01_03</uri>
+      <name>dantooine_terrain_01_03</name>
+      <pose>197.622 14.122 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_02_03</uri>
+      <name>dantooine_terrain_02_03</name>
+      <pose>401.287 19.635 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_03_03</uri>
+      <name>dantooine_terrain_03_03</name>
+      <pose>565.185 -1.258 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_04_03</uri>
+      <name>dantooine_terrain_04_03</name>
+      <pose>737.599 6.289 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_00_04</uri>
+      <name>dantooine_terrain_00_04</name>
+      <pose>11.524 196.012 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_01_04</uri>
+      <name>dantooine_terrain_01_04</name>
+      <pose>185.952 186.036 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_02_04</uri>
+      <name>dantooine_terrain_02_04</name>
+      <pose>380.278 175.188 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_03_04</uri>
+      <name>dantooine_terrain_03_04</name>
+      <pose>578.935 194.141 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_terrain_04_04</uri>
+      <name>dantooine_terrain_04_04</name>
+      <pose>738.179 193.435 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_courtyard_geology</uri>
+      <name>dantooine_courtyard_geology</name>
+      <pose>194.733 149.22 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_courtyard_trees</uri>
+      <name>dantooine_courtyard_trees</name>
+      <pose>196.534 146.64 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_courtyard_grass</uri>
+      <name>dantooine_courtyard_grass</name>
+      <pose>206.045 142.181 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_grounds_geology</uri>
+      <name>dantooine_matale_grounds_geology</name>
+      <pose>281.97 -19.164 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_grounds_trees</uri>
+      <name>dantooine_matale_grounds_trees</name>
+      <pose>328.827 -14.386 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_grounds_grass</uri>
+      <name>dantooine_matale_grounds_grass</name>
+      <pose>344.086 -26.723 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_grove_geology</uri>
+      <name>dantooine_grove_geology</name>
+      <pose>329.508 -231.08 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_grove_trees</uri>
+      <name>dantooine_grove_trees</name>
+      <pose>327.806 -249.987 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_grove_grass</uri>
+      <name>dantooine_grove_grass</name>
+      <pose>367.323 -240.253 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_grounds_geology</uri>
+      <name>dantooine_sandral_grounds_geology</name>
+      <pose>345.507 -506.977 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_grounds_trees</uri>
+      <name>dantooine_sandral_grounds_trees</name>
+      <pose>333.762 -498.765 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_grounds_grass</uri>
+      <name>dantooine_sandral_grounds_grass</name>
+      <pose>296.187 -490.869 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_ancient_grove</uri>
+      <name>dantooine_ancient_grove</name>
+      <pose>346.854 -317.501 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_raider_camp</uri>
+      <name>dantooine_matale_raider_camp</name>
+      <pose>194.624 10.968 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_grove_raider_camp</uri>
+      <name>dantooine_grove_raider_camp</name>
+      <pose>206.825 -207.233 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_raider_camp</uri>
+      <name>dantooine_sandral_raider_camp</name>
+      <pose>392.124 -535.631 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_courtyard_speeder</uri>
+      <name>dantooine_courtyard_speeder</name>
+      <pose>105.165 164.464 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_grove_waterfall</uri>
+      <name>dantooine_grove_waterfall</name>
+      <pose>311.99 -154.182 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_sandral_farm_equipment</uri>
+      <name>dantooine_sandral_farm_equipment</name>
+      <pose>203.209 -477.981 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_ruins_masonry</uri>
+      <name>dantooine_ruins_masonry</name>
+      <pose>359.992 55.84 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_enclave_crown</uri>
+      <name>dantooine_enclave_crown</name>
+      <pose>-6.7 123.946 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_enclave_forecourt</uri>
+      <name>dantooine_enclave_forecourt</name>
+      <pose>120.424 188.528 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_cave_rock_crown</uri>
+      <name>dantooine_cave_rock_crown</name>
+      <pose>658.097 -491.355 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://ebon_hawk</uri>
+      <name>ebon_hawk</name>
+      <pose>4.8 -52.8 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://ebon_hawk_roof</uri>
+      <name>ebon_hawk_roof</name>
+      <pose>4.8 -52.8 0 0 0 1.5708</pose>
+    </include>
+  </world>
+</sdf>
