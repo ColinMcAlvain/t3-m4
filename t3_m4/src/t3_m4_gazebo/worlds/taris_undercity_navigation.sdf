@@ -14,8 +14,8 @@
       <render_engine>ogre2</render_engine>
     </plugin>
     <scene>
-      <ambient>0.49 0.49 0.43 1</ambient>
-      <background>0.09 0.12 0.13 1</background>
+      <ambient>0.65 0.65 0.69 1</ambient>
+      <background>0.045 0.05 0.075 1</background>
       <shadows>false</shadows>
       <grid>false</grid>
       <origin_visual>false</origin_visual>
@@ -23,159 +23,229 @@
     <light type="directional" name="taris_diffuse">
       <pose>0 0 100 0 0 0</pose>
       <cast_shadows>false</cast_shadows>
-      <direction>-0.45 0.3 -0.86</direction>
-      <diffuse>0.67 0.66 0.58 1</diffuse>
+      <direction>-0.35 0.24 -0.9</direction>
+      <diffuse>0.75 0.76 0.83 1</diffuse>
       <specular>0.12 0.12 0.12 1</specular>
     </light>
     <include>
-      <uri>model://taris_under_surface</uri>
-      <name>taris_under_surface</name>
-      <pose>57.346 21.138 0 0 0 0</pose>
+      <uri>model://taris_uc2_surface</uri>
+      <name>taris_uc2_surface</name>
+      <pose>12.404 12.069 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_north_access</uri>
-      <name>taris_under_north_access</name>
-      <pose>48 118.929 0 0 0 0</pose>
+      <uri>model://taris_uc2_north_transition</uri>
+      <name>taris_uc2_north_transition</name>
+      <pose>30.74 74.82 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_east_access</uri>
-      <name>taris_under_east_access</name>
-      <pose>145 35.532 0 0 0 0</pose>
+      <uri>model://taris_uc2_south_transition</uri>
+      <name>taris_uc2_south_transition</name>
+      <pose>237 20.3 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_gear_chamber</uri>
-      <name>taris_under_gear_chamber</name>
-      <pose>48 154.704 0 0 0 0</pose>
+      <uri>model://taris_uc2_upper_transition</uri>
+      <name>taris_uc2_upper_transition</name>
+      <pose>146.23 127 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_west_waterfall</uri>
-      <name>taris_under_west_waterfall</name>
-      <pose>18 130.626 0 0 0 0</pose>
+      <uri>model://taris_uc2_lower_north_entry</uri>
+      <name>taris_uc2_lower_north_entry</name>
+      <pose>140.75 87 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_west_loop</uri>
-      <name>taris_under_west_loop</name>
-      <pose>23.268 147.268 0 0 0 0</pose>
+      <uri>model://taris_uc2_lower_north_to_center</uri>
+      <name>taris_uc2_lower_north_to_center</name>
+      <pose>138.72 50.504 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_detention</uri>
-      <name>taris_under_detention</name>
-      <pose>9 168 0 0 0 0</pose>
+      <uri>model://taris_uc2_lower_upper_exit</uri>
+      <name>taris_uc2_lower_upper_exit</name>
+      <pose>169.46 84.68 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_locker</uri>
-      <name>taris_under_locker</name>
-      <pose>28.5 174 0 0 0 0</pose>
+      <uri>model://taris_uc2_lower_north_east</uri>
+      <name>taris_uc2_lower_north_east</name>
+      <pose>169.861 72.734 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_rusted_droid</uri>
-      <name>taris_under_rusted_droid</name>
-      <pose>62 170.75 0 0 0 0</pose>
+      <uri>model://taris_uc2_lower_east_circle</uri>
+      <name>taris_uc2_lower_east_circle</name>
+      <pose>173.034 59.252 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_east_waterfall</uri>
-      <name>taris_under_east_waterfall</name>
-      <pose>116.531 161.782 0 0 0 0</pose>
+      <uri>model://taris_uc2_lower_east_entry</uri>
+      <name>taris_uc2_lower_east_entry</name>
+      <pose>204.84 73.056 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_east_rooms</uri>
-      <name>taris_under_east_rooms</name>
-      <pose>132.5 175.5 0 0 0 0</pose>
+      <uri>model://taris_uc2_lower_east_journal</uri>
+      <name>taris_uc2_lower_east_journal</name>
+      <pose>219.34 72.5 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_east_loop</uri>
-      <name>taris_under_east_loop</name>
-      <pose>77.602 170.065 0 0 0 0</pose>
+      <uri>model://taris_uc2_lower_central_east_loop</uri>
+      <name>taris_uc2_lower_central_east_loop</name>
+      <pose>166.666 43.197 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_forcefield</uri>
-      <name>taris_under_forcefield</name>
-      <pose>82 200 0 0 0 0</pose>
+      <uri>model://taris_uc2_lower_central_circle</uri>
+      <name>taris_uc2_lower_central_circle</name>
+      <pose>129.313 25.83 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_upper_entry</uri>
-      <name>taris_under_upper_entry</name>
-      <pose>82 224.5 0 0 0 0</pose>
+      <uri>model://taris_uc2_lower_south_spur</uri>
+      <name>taris_uc2_lower_south_spur</name>
+      <pose>137.56 10.15 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_waterfall_one</uri>
-      <name>taris_under_waterfall_one</name>
-      <pose>88.078 233.757 0 0 0 0</pose>
+      <uri>model://taris_uc2_lower_central_south</uri>
+      <name>taris_uc2_lower_central_south</name>
+      <pose>124.239 13.129 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_long_corridor</uri>
-      <name>taris_under_long_corridor</name>
-      <pose>94.799 253.799 0 0 0 0</pose>
+      <uri>model://taris_uc2_lower_south_circle</uri>
+      <name>taris_uc2_lower_south_circle</name>
+      <pose>107.762 4.89 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_waterfall_two</uri>
-      <name>taris_under_waterfall_two</name>
-      <pose>150.334 266.27 0 0 0 0</pose>
+      <uri>model://taris_uc2_lower_south_deadend</uri>
+      <name>taris_uc2_lower_south_deadend</name>
+      <pose>115.52 -10.44 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_approach</uri>
-      <name>taris_under_approach</name>
-      <pose>166 234.405 0 0 0 0</pose>
+      <uri>model://taris_uc2_lower_west_loop</uri>
+      <name>taris_uc2_lower_west_loop</name>
+      <pose>100.44 32.495 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_rancor</uri>
-      <name>taris_under_rancor</name>
-      <pose>201.5 224 0 0 0 0</pose>
+      <uri>model://taris_uc2_lower_compound</uri>
+      <name>taris_uc2_lower_compound</name>
+      <pose>119.87 43.935 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_vulkar_exit</uri>
-      <name>taris_under_vulkar_exit</name>
-      <pose>235 224 0 0 0 0</pose>
+      <uri>model://taris_uc2_lower_prison</uri>
+      <name>taris_uc2_lower_prison</name>
+      <pose>121.03 38.898 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_boundary</uri>
-      <name>taris_under_boundary</name>
-      <pose>84.231 128.12 0 0 0 0</pose>
+      <uri>model://taris_uc2_lower_rusted_droid</uri>
+      <name>taris_uc2_lower_rusted_droid</name>
+      <pose>149.45 56.26 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_outcast_village</uri>
-      <name>taris_under_outcast_village</name>
-      <pose>15.66 13.814 0 0 0 0</pose>
+      <uri>model://taris_uc2_upper_entry</uri>
+      <name>taris_uc2_upper_entry</name>
+      <pose>153.384 149.184 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_load_columns</uri>
-      <name>taris_under_load_columns</name>
-      <pose>53.302 24.138 0 0 0 0</pose>
+      <uri>model://taris_uc2_upper_first_circle</uri>
+      <name>taris_uc2_upper_first_circle</name>
+      <pose>190.012 148.463 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_wasteland_detail</uri>
-      <name>taris_under_wasteland_detail</name>
-      <pose>62.927 28.437 0 0 0 0</pose>
+      <uri>model://taris_uc2_upper_first_spur</uri>
+      <name>taris_uc2_upper_first_spur</name>
+      <pose>196.779 129.999 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_crashed_escape_pod</uri>
-      <name>taris_under_crashed_escape_pod</name>
-      <pose>99.676 69.198 0 0 0 0</pose>
+      <uri>model://taris_uc2_upper_main_corridor</uri>
+      <name>taris_uc2_upper_main_corridor</name>
+      <pose>194.565 161.911 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_water_chambers</uri>
-      <name>taris_under_water_chambers</name>
-      <pose>79.346 186.466 0 0 0 0</pose>
+      <uri>model://taris_uc2_upper_second_circle</uri>
+      <name>taris_uc2_upper_second_circle</name>
+      <pose>281.652 167.603 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_gamorrean_compound</uri>
-      <name>taris_under_gamorrean_compound</name>
-      <pose>53.112 176.689 0 0 0 0</pose>
+      <uri>model://taris_uc2_upper_second_spur</uri>
+      <name>taris_uc2_upper_second_spur</name>
+      <pose>289.056 185.576 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_sewer_utilities</uri>
-      <name>taris_under_sewer_utilities</name>
-      <pose>113.494 191.739 0 0 0 0</pose>
+      <uri>model://taris_uc2_upper_rancor_approach</uri>
+      <name>taris_uc2_upper_rancor_approach</name>
+      <pose>289.28 123.325 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_rancor_chamber_detail</uri>
-      <name>taris_under_rancor_chamber_detail</name>
-      <pose>218.368 225.681 0 0 0 0</pose>
+      <uri>model://taris_uc2_upper_rancor</uri>
+      <name>taris_uc2_upper_rancor</name>
+      <pose>309.29 93.58 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://taris_under_access_details</uri>
-      <name>taris_under_access_details</name>
-      <pose>102.068 84.642 0 0 0 0</pose>
+      <uri>model://taris_uc2_upper_vulkar_exit</uri>
+      <name>taris_uc2_upper_vulkar_exit</name>
+      <pose>350.47 93.58 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_uc2_tower_foundations</uri>
+      <name>taris_uc2_tower_foundations</name>
+      <pose>33.267 15.425 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_uc2_surface_retaining_walls</uri>
+      <name>taris_uc2_surface_retaining_walls</name>
+      <pose>31.54 8.332 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_uc2_sewer_bulkheads</uri>
+      <name>taris_uc2_sewer_bulkheads</name>
+      <pose>177.584 73.142 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_uc2_drain_railings</uri>
+      <name>taris_uc2_drain_railings</name>
+      <pose>177.02 81.048 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_uc2_drain_shafts</uri>
+      <name>taris_uc2_drain_shafts</name>
+      <pose>178.131 80.48 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_uc2_shaft_lower_ducts</uri>
+      <name>taris_uc2_shaft_lower_ducts</name>
+      <pose>181.77 86.267 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_uc2_outcast_village</uri>
+      <name>taris_uc2_outcast_village</name>
+      <pose>14.352 -2.871 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_uc2_tent_canopies</uri>
+      <name>taris_uc2_tent_canopies</name>
+      <pose>12.469 -3.564 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_uc2_village_security</uri>
+      <name>taris_uc2_village_security</name>
+      <pose>17.209 9.87 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_uc2_wasteland_props</uri>
+      <name>taris_uc2_wasteland_props</name>
+      <pose>33.606 24.467 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_uc2_escape_pod</uri>
+      <name>taris_uc2_escape_pod</name>
+      <pose>74.837 51.502 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_uc2_surface_lighting</uri>
+      <name>taris_uc2_surface_lighting</name>
+      <pose>0 0 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_uc2_sewer_equipment</uri>
+      <name>taris_uc2_sewer_equipment</name>
+      <pose>186.288 64.455 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://taris_uc2_access_frames</uri>
+      <name>taris_uc2_access_frames</name>
+      <pose>140.619 50.964 0 0 0 0</pose>
     </include>
   </world>
 </sdf>

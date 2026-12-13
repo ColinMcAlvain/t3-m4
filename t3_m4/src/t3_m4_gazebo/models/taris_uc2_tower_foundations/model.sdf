@@ -1,0 +1,169 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="taris_uc2_tower_foundations">
+    <static>true</static>
+    <link name="structure">
+      <collision name="c0000">
+        <pose>-52.407 49.535 1 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>13.779999999999998</radius>
+            <length>2</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0001">
+        <pose>14.293 48.955 1 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>13.779999999999998</radius>
+            <length>2</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0002">
+        <pose>-20.507 14.735 1 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>13.779999999999998</radius>
+            <length>2</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0003">
+        <pose>46.193 14.735 1 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>14.359999999999998</radius>
+            <length>2</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0004">
+        <pose>10.813 -16.005 1 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>13.779999999999998</radius>
+            <length>2</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0005">
+        <pose>-21.667 -48.485 1 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>13.779999999999998</radius>
+            <length>2</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0006">
+        <pose>46.773 -50.225 1 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>14.359999999999998</radius>
+            <length>2</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="c0007">
+        <pose>-50.667 -14.265 1 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>11.459999999999999</radius>
+            <length>2</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="v_concrete">
+        <geometry>
+          <mesh>
+            <uri>model://taris_uc2_tower_foundations/meshes/concrete.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.392157 0.392157 0.443137 1</ambient>
+          <diffuse>0.392157 0.392157 0.443137 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_uc2_material_library/materials/textures/concrete_albedo.png</albedo_map>
+              <metalness>0.05</metalness>
+              <roughness>0.91</roughness>
+              <normal_map>model://taris_uc2_material_library/materials/textures/concrete_normal.png</normal_map>
+              <roughness_map>model://taris_uc2_material_library/materials/textures/concrete_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_dark">
+        <geometry>
+          <mesh>
+            <uri>model://taris_uc2_tower_foundations/meshes/dark.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.188235 0.192157 0.215686 1</ambient>
+          <diffuse>0.188235 0.192157 0.215686 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_uc2_material_library/materials/textures/dark_albedo.png</albedo_map>
+              <metalness>0.26</metalness>
+              <roughness>0.91</roughness>
+              <normal_map>model://taris_uc2_material_library/materials/textures/dark_normal.png</normal_map>
+              <roughness_map>model://taris_uc2_material_library/materials/textures/dark_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_steel">
+        <geometry>
+          <mesh>
+            <uri>model://taris_uc2_tower_foundations/meshes/steel.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.423529 0.4 0.368627 1</ambient>
+          <diffuse>0.423529 0.4 0.368627 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_uc2_material_library/materials/textures/steel_albedo.png</albedo_map>
+              <metalness>0.38</metalness>
+              <roughness>0.74</roughness>
+              <normal_map>model://taris_uc2_material_library/materials/textures/steel_normal.png</normal_map>
+              <roughness_map>model://taris_uc2_material_library/materials/textures/steel_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_white_light">
+        <geometry>
+          <mesh>
+            <uri>model://taris_uc2_tower_foundations/meshes/white_light.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.87451 0.921569 0.921569 1</ambient>
+          <diffuse>0.87451 0.921569 0.921569 1</diffuse>
+          <specular>0.20 0.20 0.20 1</specular>
+          <emissive>0.65 0.72 0.72 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://taris_uc2_material_library/materials/textures/white_light_albedo.png</albedo_map>
+              <metalness>0.05</metalness>
+              <roughness>0.28</roughness>
+              <normal_map>model://taris_uc2_material_library/materials/textures/white_light_normal.png</normal_map>
+              <roughness_map>model://taris_uc2_material_library/materials/textures/white_light_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+    </link>
+  </model>
+</sdf>

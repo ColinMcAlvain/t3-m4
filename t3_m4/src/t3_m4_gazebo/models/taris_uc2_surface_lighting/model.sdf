@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="taris_uc2_surface_lighting">
+    <static>true</static>
+    <link name="structure">
+      <light name="light_00" type="point">
+        <pose>-0.58 5.8 4.2 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4104 0.4266 0.5076 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>17</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_01" type="point">
+        <pose>19.14 14.5 4.2 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4104 0.4266 0.5076 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>17</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_02" type="point">
+        <pose>27.84 -5.8 4.2 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4104 0.4266 0.5076 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>17</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_03" type="point">
+        <pose>-4.64 -18.56 4.2 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4104 0.4266 0.5076 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>17</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_04" type="point">
+        <pose>41.76 41.18 4.2 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4104 0.4266 0.5076 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>17</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_05" type="point">
+        <pose>62.64 16.82 4.2 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4104 0.4266 0.5076 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>17</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_06" type="point">
+        <pose>59.74 -15.66 4.2 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4104 0.4266 0.5076 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>17</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_07" type="point">
+        <pose>77.14 48.72 4.2 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4104 0.4266 0.5076 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>17</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_08" type="point">
+        <pose>-24.94 38.28 4.2 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4104 0.4266 0.5076 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>17</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_09" type="point">
+        <pose>-29 22.04 4.2 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4104 0.4266 0.5076 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>17</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_10" type="point">
+        <pose>10.44 51.04 4.2 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4104 0.4266 0.5076 1</diffuse>
+        <specular>0.12 0.12 0.12 1</specular>
+        <attenuation>
+          <range>17</range>
+          <constant>0.65</constant>
+          <linear>0.06</linear>
+          <quadratic>0.015</quadratic>
+        </attenuation>
+      </light>
+    </link>
+  </model>
+</sdf>
