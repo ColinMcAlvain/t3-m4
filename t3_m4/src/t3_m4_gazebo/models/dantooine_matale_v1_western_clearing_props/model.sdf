@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_matale_v1_western_clearing_props">
+    <static>true</static>
+    <link name="structure">
+      <collision name="c0000">
+        <pose>-3.9 1.33333 0.0846954 0 0 0.2</pose>
+        <geometry>
+          <box>
+            <size>1.8 1.4 0.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0001">
+        <pose>-1.7 2.33333 0.0613081 0 0 0.15</pose>
+        <geometry>
+          <box>
+            <size>1.8 1.4 0.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0002">
+        <pose>5.6 -3.66667 0.0514067 0 0 -0.7</pose>
+        <geometry>
+          <box>
+            <size>1.8 1.4 0.9</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="v_estate_base">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_matale_v1_western_clearing_props/meshes/estate_base.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.403922 0.411765 0.333333 1</ambient>
+          <diffuse>0.403922 0.411765 0.333333 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_matale_v1_materials/materials/textures/estate_base_albedo.png</albedo_map>
+              <metalness>0.06</metalness>
+              <roughness>0.85</roughness>
+              <normal_map>model://dantooine_matale_v1_materials/materials/textures/estate_base_normal.png</normal_map>
+              <roughness_map>model://dantooine_matale_v1_materials/materials/textures/estate_base_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_steel">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_matale_v1_western_clearing_props/meshes/steel.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.372549 0.403922 0.388235 1</ambient>
+          <diffuse>0.372549 0.403922 0.388235 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_enclave_v2_materials/materials/textures/steel_albedo.png</albedo_map>
+              <metalness>0.5</metalness>
+              <roughness>0.46</roughness>
+              <normal_map>model://dantooine_enclave_v2_materials/materials/textures/steel_normal.png</normal_map>
+              <roughness_map>model://dantooine_enclave_v2_materials/materials/textures/steel_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_trim">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_matale_v1_western_clearing_props/meshes/trim.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.745098 0.737255 0.65098 1</ambient>
+          <diffuse>0.745098 0.737255 0.65098 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_enclave_v2_materials/materials/textures/trim_albedo.png</albedo_map>
+              <metalness>0.18</metalness>
+              <roughness>0.65</roughness>
+              <normal_map>model://dantooine_enclave_v2_materials/materials/textures/trim_normal.png</normal_map>
+              <roughness_map>model://dantooine_enclave_v2_materials/materials/textures/trim_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

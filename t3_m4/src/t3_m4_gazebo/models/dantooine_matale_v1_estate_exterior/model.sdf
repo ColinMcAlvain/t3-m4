@@ -1,0 +1,278 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_matale_v1_estate_exterior">
+    <static>true</static>
+    <link name="structure">
+      <collision name="c0000">
+        <pose>0.0464345 -0.0259324 3.1 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>65.9 62.555 7.1</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0001">
+        <pose>0.0464345 32.1516 2.65 0 0 3.14159</pose>
+        <geometry>
+          <box>
+            <size>9.2 1.3 5.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0002">
+        <pose>4.14643 32.7116 2.68 0 0 3.14159</pose>
+        <geometry>
+          <box>
+            <size>1.15 1.8 5.1</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0003">
+        <pose>-4.05357 32.7116 2.68 0 0 3.14159</pose>
+        <geometry>
+          <box>
+            <size>1.15 1.8 5.1</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0004">
+        <pose>-33.8036 -0.0259324 2.65 0 0 -1.5708</pose>
+        <geometry>
+          <box>
+            <size>9.2 1.3 5.3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0005">
+        <pose>-34.3636 4.07407 2.68 0 0 -1.5708</pose>
+        <geometry>
+          <box>
+            <size>1.15 1.8 5.1</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="c0006">
+        <pose>-34.3636 -4.12593 2.68 0 0 -1.5708</pose>
+        <geometry>
+          <box>
+            <size>1.15 1.8 5.1</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="v_estate_base">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_matale_v1_estate_exterior/meshes/estate_base.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.403922 0.411765 0.333333 1</ambient>
+          <diffuse>0.403922 0.411765 0.333333 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_matale_v1_materials/materials/textures/estate_base_albedo.png</albedo_map>
+              <metalness>0.06</metalness>
+              <roughness>0.85</roughness>
+              <normal_map>model://dantooine_matale_v1_materials/materials/textures/estate_base_normal.png</normal_map>
+              <roughness_map>model://dantooine_matale_v1_materials/materials/textures/estate_base_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_estate_stucco">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_matale_v1_estate_exterior/meshes/estate_stucco.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.698039 0.647059 0.517647 1</ambient>
+          <diffuse>0.698039 0.647059 0.517647 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_matale_v1_materials/materials/textures/estate_stucco_albedo.png</albedo_map>
+              <metalness>0.04</metalness>
+              <roughness>0.88</roughness>
+              <normal_map>model://dantooine_matale_v1_materials/materials/textures/estate_stucco_normal.png</normal_map>
+              <roughness_map>model://dantooine_matale_v1_materials/materials/textures/estate_stucco_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_estate_roof">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_matale_v1_estate_exterior/meshes/estate_roof.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.529412 0.462745 0.329412 1</ambient>
+          <diffuse>0.529412 0.462745 0.329412 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_matale_v1_materials/materials/textures/estate_roof_albedo.png</albedo_map>
+              <metalness>0.08</metalness>
+              <roughness>0.9</roughness>
+              <normal_map>model://dantooine_matale_v1_materials/materials/textures/estate_roof_normal.png</normal_map>
+              <roughness_map>model://dantooine_matale_v1_materials/materials/textures/estate_roof_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_trim">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_matale_v1_estate_exterior/meshes/trim.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.745098 0.737255 0.65098 1</ambient>
+          <diffuse>0.745098 0.737255 0.65098 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_enclave_v2_materials/materials/textures/trim_albedo.png</albedo_map>
+              <metalness>0.18</metalness>
+              <roughness>0.65</roughness>
+              <normal_map>model://dantooine_enclave_v2_materials/materials/textures/trim_normal.png</normal_map>
+              <roughness_map>model://dantooine_enclave_v2_materials/materials/textures/trim_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_estate_glass">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_matale_v1_estate_exterior/meshes/estate_glass.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.282353 0.392157 0.380392 1</ambient>
+          <diffuse>0.282353 0.392157 0.380392 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_matale_v1_materials/materials/textures/estate_glass_albedo.png</albedo_map>
+              <metalness>0.35</metalness>
+              <roughness>0.34</roughness>
+              <normal_map>model://dantooine_matale_v1_materials/materials/textures/estate_glass_normal.png</normal_map>
+              <roughness_map>model://dantooine_matale_v1_materials/materials/textures/estate_glass_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_estate_door">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_matale_v1_estate_exterior/meshes/estate_door.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.364706 0.294118 0.235294 1</ambient>
+          <diffuse>0.364706 0.294118 0.235294 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_matale_v1_materials/materials/textures/estate_door_albedo.png</albedo_map>
+              <metalness>0.45</metalness>
+              <roughness>0.66</roughness>
+              <normal_map>model://dantooine_matale_v1_materials/materials/textures/estate_door_normal.png</normal_map>
+              <roughness_map>model://dantooine_matale_v1_materials/materials/textures/estate_door_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_cyan">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_matale_v1_estate_exterior/meshes/cyan.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.188235 0.733333 0.901961 1</ambient>
+          <diffuse>0.188235 0.733333 0.901961 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <emissive>0.06 0.46 0.68 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_enclave_v2_materials/materials/textures/cyan_albedo.png</albedo_map>
+              <metalness>0.15</metalness>
+              <roughness>0.35</roughness>
+              <normal_map>model://dantooine_enclave_v2_materials/materials/textures/cyan_normal.png</normal_map>
+              <roughness_map>model://dantooine_enclave_v2_materials/materials/textures/cyan_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_steel">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_matale_v1_estate_exterior/meshes/steel.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.372549 0.403922 0.388235 1</ambient>
+          <diffuse>0.372549 0.403922 0.388235 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_enclave_v2_materials/materials/textures/steel_albedo.png</albedo_map>
+              <metalness>0.5</metalness>
+              <roughness>0.46</roughness>
+              <normal_map>model://dantooine_enclave_v2_materials/materials/textures/steel_normal.png</normal_map>
+              <roughness_map>model://dantooine_enclave_v2_materials/materials/textures/steel_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_white_light">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_matale_v1_estate_exterior/meshes/white_light.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.87451 0.921569 0.921569 1</ambient>
+          <diffuse>0.87451 0.921569 0.921569 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <emissive>0.65 0.72 0.72 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_enclave_v2_materials/materials/textures/white_light_albedo.png</albedo_map>
+              <metalness>0.05</metalness>
+              <roughness>0.28</roughness>
+              <normal_map>model://dantooine_enclave_v2_materials/materials/textures/white_light_normal.png</normal_map>
+              <roughness_map>model://dantooine_enclave_v2_materials/materials/textures/white_light_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="v_dark">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_matale_v1_estate_exterior/meshes/dark.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.215686 0.231373 0.2 1</ambient>
+          <diffuse>0.215686 0.231373 0.2 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_enclave_v2_materials/materials/textures/dark_albedo.png</albedo_map>
+              <metalness>0.22</metalness>
+              <roughness>0.72</roughness>
+              <normal_map>model://dantooine_enclave_v2_materials/materials/textures/dark_normal.png</normal_map>
+              <roughness_map>model://dantooine_enclave_v2_materials/materials/textures/dark_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>
