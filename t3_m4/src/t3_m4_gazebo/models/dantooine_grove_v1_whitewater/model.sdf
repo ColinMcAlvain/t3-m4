@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_grove_v1_whitewater">
+    <static>true</static>
+    <link name="structure">
+      <visual name="v_foam">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_grove_v1_whitewater/meshes/foam.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.862745 0.905882 0.854902 1</ambient>
+          <diffuse>0.862745 0.905882 0.854902 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_grove_v1_materials/materials/textures/foam_albedo.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>0.75</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

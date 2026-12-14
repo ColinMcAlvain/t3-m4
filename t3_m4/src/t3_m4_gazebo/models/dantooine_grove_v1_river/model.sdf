@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_grove_v1_river">
+    <static>true</static>
+    <link name="structure">
+      <visual name="v_riverwater">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_grove_v1_river/meshes/riverwater.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.309804 0.509804 0.533333 1</ambient>
+          <diffuse>0.309804 0.509804 0.533333 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_matale_v1_materials/materials/textures/riverwater_albedo.png</albedo_map>
+              <metalness>0.12</metalness>
+              <roughness>0.29</roughness>
+              <normal_map>model://dantooine_matale_v1_materials/materials/textures/riverwater_normal.png</normal_map>
+              <roughness_map>model://dantooine_matale_v1_materials/materials/textures/riverwater_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>
