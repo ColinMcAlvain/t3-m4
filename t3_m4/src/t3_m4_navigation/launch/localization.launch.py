@@ -56,6 +56,21 @@ def generate_launch_description():
         ]
     )
 
+    amcl = Node(
+        package='nav2_amcl',
+        executable='amcl',
+        name='amcl',
+        output='screen',
+        parameters=[
+            params_file,
+            {
+                'use_sim_time': ParameterValue(
+                    use_sim_time, value_type=bool
+                )
+            }
+        ]
+    )
+
     lifecycle_manager = Node(
         package='nav2_lifecycle_manager',
         executable='lifecycle_manager',
@@ -76,5 +91,6 @@ def generate_launch_description():
         params_file_arg,
         map_arg,
         map_server,
+        amcl,
         lifecycle_manager
     ])

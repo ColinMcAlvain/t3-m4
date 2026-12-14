@@ -4,8 +4,18 @@ map_server:
     topic_name: map
     frame_id: map
 
+amcl:
+  ros__parameters:
+    use_sim_time: true
+    base_frame_id: base_link
+    odom_frame_id: odom
+    global_frame_id: map
+    scan_topic: /scan
+    robot_model_type: nav2_amcl::DifferentialMotionModel
+    tf_broadcast: true
+
 lifecycle_manager_localization:
   ros__parameters:
     use_sim_time: true
     autostart: true
-    node_names: [map_server]
+    node_names: [map_server, amcl]
