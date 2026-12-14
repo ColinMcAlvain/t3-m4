@@ -444,15 +444,6 @@
           </cylinder>
         </geometry>
       </collision>
-      <collision name="c0049">
-        <pose>201.64 -19.4418 2.40722 0 0 0</pose>
-        <geometry>
-          <cylinder>
-            <radius>2.796871905854529</radius>
-            <length>4.304679575370614</length>
-          </cylinder>
-        </geometry>
-      </collision>
       <collision name="c0050">
         <pose>-280.354 28.1158 1.39396 0 0 0</pose>
         <geometry>
@@ -1530,15 +1521,6 @@
           <cylinder>
             <radius>1.7895534947050267</radius>
             <length>2.812994597715515</length>
-          </cylinder>
-        </geometry>
-      </collision>
-      <collision name="c0170">
-        <pose>202.825 -26.5412 1.3181 0 0 0</pose>
-        <geometry>
-          <cylinder>
-            <radius>2.249124950754494</radius>
-            <length>1.811175918816514</length>
           </cylinder>
         </geometry>
       </collision>

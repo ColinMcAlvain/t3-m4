@@ -1268,5 +1268,25 @@
       <name>dantooine_grove_v1_trees</name>
       <pose>325.252 -530.042 0 0 0 0</pose>
     </include>
+    <include>
+      <uri>model://dantooine_grove_v2_ancient_sanctuary</uri>
+      <name>dantooine_grove_v2_ancient_sanctuary</name>
+      <pose>545.0 -563.0 0.4 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_grove_v2_sanctuary_trees</uri>
+      <name>dantooine_grove_v2_sanctuary_trees</name>
+      <pose>545.0 -563.0 0.4 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_grove_v2_hill_cap_0</uri>
+      <name>dantooine_grove_v2_hill_cap_0</name>
+      <pose>177.99922431 -548.53954692 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_grove_v2_hill_cap_1</uri>
+      <name>dantooine_grove_v2_hill_cap_1</name>
+      <pose>442.38130883 -532.61176564 0 0 0 0</pose>
+    </include>
   </world>
 </sdf>

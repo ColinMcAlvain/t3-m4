@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_sandral_v1_materials">
+    <static>true</static>
+    <link name="resource" />
+  </model>
+</sdf>

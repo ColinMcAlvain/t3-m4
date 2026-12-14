@@ -1,0 +1,177 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_sandral_v1_landscape_props_2_1">
+    <static>true</static>
+    <link name="structure">
+      <visual name="v_rock">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_landscape_props_2_1/meshes/rock.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/rock.png</albedo_map>
+              <roughness>.91</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_bark">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_landscape_props_2_1/meshes/bark.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/bark.png</albedo_map>
+              <roughness>.91</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_leaf_gold">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_landscape_props_2_1/meshes/leaf_gold.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/leaf_gold.png</albedo_map>
+              <roughness>.91</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_leaf_dark">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_landscape_props_2_1/meshes/leaf_dark.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/leaf_dark.png</albedo_map>
+              <roughness>.91</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_leaf">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_landscape_props_2_1/meshes/leaf.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/leaf.png</albedo_map>
+              <roughness>.91</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <collision name="collision_0">
+        <pose>8.341341 23.00255 0.5816407 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>2.91741 2.292251 1.667091</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_1">
+        <pose>28.08201 1.220145 0.5188162 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.547137 1.215607 0.884078</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_2">
+        <pose>119.6284 3.911126 1.399545 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.5123575987772326</radius>
+            <length>3.1083027659152114</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="collision_3">
+        <pose>89.51607 2.348892 1.088182 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.37296811442175637</radius>
+            <length>2.262673227491989</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="collision_4">
+        <pose>100.1113 10.28638 0.150423 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.998456 1.570215 1.141975</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_5">
+        <pose>21.94089 18.8105 0.7103776 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>3.551379 2.790369 2.029359</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_6">
+        <pose>80.54726 7.963947 0.3820995 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>2.776015 2.181154 1.586294</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_7">
+        <pose>66.39929 5.014853 0.5025487 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>2.824482 2.219236 1.61399</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_8">
+        <pose>35.77223 14.78265 0.4826012 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.933877 1.519474 1.105072</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>

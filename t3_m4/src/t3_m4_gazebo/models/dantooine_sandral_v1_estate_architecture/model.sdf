@@ -1,0 +1,1658 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_sandral_v1_estate_architecture">
+    <static>true</static>
+    <link name="structure">
+      <visual name="v_concrete">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_estate_architecture/meshes/concrete.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/concrete.png</albedo_map>
+              <roughness>.91</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_trim">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_estate_architecture/meshes/trim.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/trim.png</albedo_map>
+              <roughness>.91</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_wooddark">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_estate_architecture/meshes/wooddark.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/wooddark.png</albedo_map>
+              <roughness>.91</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_wood">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_estate_architecture/meshes/wood.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/wood.png</albedo_map>
+              <roughness>.91</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_glow">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_estate_architecture/meshes/glow.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <emissive>0.2752941 0.3416471 0.3247059 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/glow.png</albedo_map>
+              <roughness>.91</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_metal">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_estate_architecture/meshes/metal.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/metal.png</albedo_map>
+              <roughness>.32</roughness>
+              <metalness>.48</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <collision name="collision_0">
+        <pose>2.5 64.25 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>11.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_1">
+        <pose>1.875 70 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>1.25 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_2">
+        <pose>-1.875 70 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>1.25 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_3">
+        <pose>-2.5 64.25 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>11.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_4">
+        <pose>-2.25 58.5 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_5">
+        <pose>2.25 58.5 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_6">
+        <pose>22 44.5 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>28 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_7">
+        <pose>12.25 58.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>19.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_8">
+        <pose>-11.75 58.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>18.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_9">
+        <pose>-21 44.5 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>28 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_10">
+        <pose>-17.25 30.5 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>7.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_11">
+        <pose>0.5 30.5 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>20 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_12">
+        <pose>18.25 30.5 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>7.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_13">
+        <pose>50.5 21.5 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>15 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_14">
+        <pose>50.5 29.75 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>1.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_15">
+        <pose>36.25 30.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>28.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_16">
+        <pose>-21.75 30.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>1.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_17">
+        <pose>-22.5 22.25 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>16.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_18">
+        <pose>-18.5 14 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>8 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_19">
+        <pose>-9 14 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>3 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_20">
+        <pose>-5.25 14 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>4.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_21">
+        <pose>3.5 14 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_22">
+        <pose>8 14 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>4 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_23">
+        <pose>11.5 14 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>3 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_24">
+        <pose>18.5 14 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>3 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_25">
+        <pose>20.25 14 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_26">
+        <pose>23.5 14 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>6 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_27">
+        <pose>33.25 14 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>5.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_28">
+        <pose>37 14 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>2 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_29">
+        <pose>49.25 14 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>2.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_30">
+        <pose>-36.5 -34.5 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>18 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_31">
+        <pose>-36.5 -18.5 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>6 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_32">
+        <pose>-36.5 -14.75 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>1.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_33">
+        <pose>-36.5 -11.75 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>4.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_34">
+        <pose>-36.5 -3.25 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>4.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_35">
+        <pose>-36.5 0 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>2 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_36">
+        <pose>-36.5 2.75 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>3.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_37">
+        <pose>-36.5 11.25 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>5.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_38">
+        <pose>-36.5 14.5 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>1 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_39">
+        <pose>-43.75 15 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>14.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_40">
+        <pose>-51 -14.25 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>58.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_41">
+        <pose>-49.375 -43.5 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>3.25 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_42">
+        <pose>-38.375 -43.5 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>3.75 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_43">
+        <pose>36 -51 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>15 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_44">
+        <pose>33.75 -43.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>4.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_45">
+        <pose>25.25 -43.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>4.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_46">
+        <pose>22 -43.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>2 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_47">
+        <pose>19 -43.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>4 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_48">
+        <pose>10.25 -43.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>5.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_49">
+        <pose>7 -43.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>1 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_50">
+        <pose>4.25 -43.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>4.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_51">
+        <pose>-4.25 -43.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>4.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_52">
+        <pose>-7 -43.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>1 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_53">
+        <pose>-10.25 -43.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>5.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_54">
+        <pose>-19 -43.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>4 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_55">
+        <pose>-21.75 -43.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>1.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_56">
+        <pose>-29.5 -43.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>14 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_57">
+        <pose>-51 -51 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>15 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_58">
+        <pose>-7.5 -58.5 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>87 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_59">
+        <pose>50.5 -19.75 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>19.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_60">
+        <pose>50.5 -9.75 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>0.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_61">
+        <pose>50.5 -5.25 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>0.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_62">
+        <pose>50.5 4.5 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>19 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_63">
+        <pose>43.25 29 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>14.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_64">
+        <pose>36 21.5 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>15 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_65">
+        <pose>36 11.75 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>4.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_66">
+        <pose>36 3.25 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>4.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_67">
+        <pose>36 -0.5 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>3 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_68">
+        <pose>36 -4 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>4 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_69">
+        <pose>36 -12 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>4 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_70">
+        <pose>36 -14.75 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>1.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_71">
+        <pose>36 -18 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_72">
+        <pose>36 -27 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_73">
+        <pose>43.25 -29.5 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>14.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_74">
+        <pose>61 -9.375 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>1.25 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_75">
+        <pose>61 -5.625 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>1.25 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_76">
+        <pose>55.75 -5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>10.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_77">
+        <pose>55.75 -10 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>10.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_78">
+        <pose>-7.5 7.5 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>13 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_79">
+        <pose>-24.625 14 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>4.25 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_80">
+        <pose>-33.375 14 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>6.25 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_81">
+        <pose>-22 1 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>29 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_82">
+        <pose>10.5 0.25 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>1.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_83">
+        <pose>10.5 -9 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>17 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_84">
+        <pose>8.5 -17.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>4 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_85">
+        <pose>4.25 -17.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>4.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_86">
+        <pose>-4.25 -17.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>4.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_87">
+        <pose>-6.75 -17.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>0.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_88">
+        <pose>-7 -9.75 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>15.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_89">
+        <pose>-7.25 -2 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>0.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_90">
+        <pose>-7.5 -0.5 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>3 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_91">
+        <pose>6 7.5 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>13 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_92">
+        <pose>8 1 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>4 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_93">
+        <pose>10.25 1 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_94">
+        <pose>20 6.75 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>14.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_95">
+        <pose>10 7.5 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>13 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_96">
+        <pose>10 0.25 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>1.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_97">
+        <pose>10.25 -0.5 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_98">
+        <pose>15.25 -0.5 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>9.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_99">
+        <pose>20.5 7.5 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>13 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_100">
+        <pose>28.25 1 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>15.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_101">
+        <pose>24.25 -2 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>23.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_102">
+        <pose>12.5 -8 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>12 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_103">
+        <pose>20.125 -14 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>15.25 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_104">
+        <pose>33.625 -14 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>4.75 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_105">
+        <pose>-12.5 -7.5 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>13 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_106">
+        <pose>-24.5 -1 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>24 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_107">
+        <pose>-24.5 -14 2.05 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>24 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_108">
+        <pose>-22.5 -29.5 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>28 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_109">
+        <pose>-29.5 -15.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>14 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_110">
+        <pose>-7.5 -33 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>21 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_111">
+        <pose>-14.25 -22.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>13.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_112">
+        <pose>-21 -33 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>21 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_113">
+        <pose>6.5 -30.5 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>26 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_114">
+        <pose>-6.5 -30.5 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>26 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_115">
+        <pose>21 -32 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>23 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_116">
+        <pose>14.25 -20.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>13.5 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_117">
+        <pose>7.5 -32 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>23 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_118">
+        <pose>36 -36.5 2.05 0 0 1.570796</pose>
+        <geometry>
+          <box>
+            <size>14 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_119">
+        <pose>33.625 -15.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>4.75 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_120">
+        <pose>25.375 -15.5 2.05 0 0 3.141593</pose>
+        <geometry>
+          <box>
+            <size>4.75 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_121">
+        <pose>23 -29.5 2.05 0 0 -1.570796</pose>
+        <geometry>
+          <box>
+            <size>28 0.36 3.82</size>
+          </box>
+        </geometry>
+      </collision>
+      <light name="light_0" type="point">
+        <pose>-0 64.25 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.91 0.84 0.73 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.85</intensity>
+        <attenuation>
+          <range>12</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_1" type="point">
+        <pose>0.5 44.5 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.91 0.84 0.73 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.85</intensity>
+        <attenuation>
+          <range>12</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_2" type="point">
+        <pose>-17.9375 22.25 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_3" type="point">
+        <pose>-8.8125 22.25 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_4" type="point">
+        <pose>0.3125 22.25 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_5" type="point">
+        <pose>9.4375 22.25 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_6" type="point">
+        <pose>18.5625 22.25 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_7" type="point">
+        <pose>27.6875 22.25 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_8" type="point">
+        <pose>36.8125 22.25 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_9" type="point">
+        <pose>45.9375 22.25 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_10" type="point">
+        <pose>-43.75 -38.625 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_11" type="point">
+        <pose>-43.75 -28.875 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_12" type="point">
+        <pose>-43.75 -19.125 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_13" type="point">
+        <pose>-43.75 -9.375 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_14" type="point">
+        <pose>-43.75 0.375 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_15" type="point">
+        <pose>-43.75 10.125 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_16" type="point">
+        <pose>-46.16667 -51 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_17" type="point">
+        <pose>-36.5 -51 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_18" type="point">
+        <pose>-26.83333 -51 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_19" type="point">
+        <pose>-17.16667 -51 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_20" type="point">
+        <pose>-7.5 -51 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_21" type="point">
+        <pose>2.166667 -51 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_22" type="point">
+        <pose>11.83333 -51 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_23" type="point">
+        <pose>21.5 -51 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_24" type="point">
+        <pose>31.16667 -51 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_25" type="point">
+        <pose>43.25 -24.625 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_26" type="point">
+        <pose>43.25 -14.875 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_27" type="point">
+        <pose>43.25 -5.125 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_28" type="point">
+        <pose>43.25 4.625 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_29" type="point">
+        <pose>43.25 14.375 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_30" type="point">
+        <pose>43.25 24.125 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.86 0.87 0.81 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.68</intensity>
+        <attenuation>
+          <range>10</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_31" type="point">
+        <pose>55.75 -7.5 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.91 0.84 0.73 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.85</intensity>
+        <attenuation>
+          <range>12</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_32" type="point">
+        <pose>-22 7.5 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.91 0.84 0.73 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.85</intensity>
+        <attenuation>
+          <range>12</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_33" type="point">
+        <pose>0.8468547 -2.706815 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.91 0.84 0.73 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.85</intensity>
+        <attenuation>
+          <range>12</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_34" type="point">
+        <pose>15 6.75 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.91 0.84 0.73 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.85</intensity>
+        <attenuation>
+          <range>12</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_35" type="point">
+        <pose>28.25 7.5 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.91 0.84 0.73 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.85</intensity>
+        <attenuation>
+          <range>12</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_36" type="point">
+        <pose>24.25 -8 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.91 0.84 0.73 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.85</intensity>
+        <attenuation>
+          <range>12</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_37" type="point">
+        <pose>-24.5 -7.5 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.91 0.84 0.73 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.85</intensity>
+        <attenuation>
+          <range>12</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_38" type="point">
+        <pose>-29.5 -29.5 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.91 0.84 0.73 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.85</intensity>
+        <attenuation>
+          <range>12</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_39" type="point">
+        <pose>-14.25 -33 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.91 0.84 0.73 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.85</intensity>
+        <attenuation>
+          <range>12</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_40" type="point">
+        <pose>-0 -30.5 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.91 0.84 0.73 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.85</intensity>
+        <attenuation>
+          <range>12</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_41" type="point">
+        <pose>14.25 -32 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.91 0.84 0.73 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.85</intensity>
+        <attenuation>
+          <range>12</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_42" type="point">
+        <pose>29.5 -29.5 3.35 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.91 0.84 0.73 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.85</intensity>
+        <attenuation>
+          <range>12</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+    </link>
+  </model>
+</sdf>

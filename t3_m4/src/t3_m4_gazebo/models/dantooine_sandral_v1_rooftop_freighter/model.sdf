@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_sandral_v1_rooftop_freighter">
+    <static>true</static>
+    <link name="structure">
+      <visual name="v_hull_dark">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_rooftop_freighter/meshes/hull_dark.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/hull_dark.png</albedo_map>
+              <roughness>.91</roughness>
+              <metalness>.48</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_hull">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_rooftop_freighter/meshes/hull.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/hull.png</albedo_map>
+              <roughness>.32</roughness>
+              <metalness>.48</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_hull_stripe">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_rooftop_freighter/meshes/hull_stripe.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/hull_stripe.png</albedo_map>
+              <roughness>.91</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_glow">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_rooftop_freighter/meshes/glow.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <emissive>0.2752941 0.3416471 0.3247059 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/glow.png</albedo_map>
+              <roughness>.91</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_glass">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_rooftop_freighter/meshes/glass.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/glass.png</albedo_map>
+              <roughness>.32</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

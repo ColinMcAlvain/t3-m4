@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_sandral_v1_eastern_landmarks">
+    <static>true</static>
+    <link name="structure">
+      <visual name="v_metal">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_eastern_landmarks/meshes/metal.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/metal.png</albedo_map>
+              <roughness>.32</roughness>
+              <metalness>.48</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_dark">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_eastern_landmarks/meshes/dark.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/dark.png</albedo_map>
+              <roughness>.91</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_trim">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_eastern_landmarks/meshes/trim.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/trim.png</albedo_map>
+              <roughness>.91</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_hull">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_eastern_landmarks/meshes/hull.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/hull.png</albedo_map>
+              <roughness>.32</roughness>
+              <metalness>.48</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_screen">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_eastern_landmarks/meshes/screen.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <emissive>0.05082353 0.1778824 0.2131765 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/screen.png</albedo_map>
+              <roughness>.91</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <collision name="collision_0">
+        <pose>18 0 0.80868 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.2 1.1 1.1</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_1">
+        <pose>22 -5 0.7559773 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.2 1.1 1.1</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_2">
+        <pose>25 -4 0.7648276 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.2 1.1 1.1</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="collision_3">
+        <pose>80 -3 0.3230317 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.42</radius>
+            <length>0.28</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="collision_4">
+        <pose>80 -3 1.483032 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.68 0.44 0.62</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>

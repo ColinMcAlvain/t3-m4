@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_sandral_v1_terrain_03_00">
+    <static>true</static>
+    <link name="structure">
+      <visual name="v_landscape">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_terrain_03_00/meshes/landscape.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/landscape.png</albedo_map>
+              <roughness>.91</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <collision name="collision_mesh">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_terrain_03_00/meshes/collision.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>

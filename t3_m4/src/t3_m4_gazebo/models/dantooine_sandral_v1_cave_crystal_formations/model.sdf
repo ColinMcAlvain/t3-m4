@@ -1,0 +1,354 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_sandral_v1_cave_crystal_formations">
+    <static>true</static>
+    <link name="structure">
+      <visual name="v_crystal_green">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_cave_crystal_formations/meshes/crystal_green.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <emissive>0.168 0.3176471 0.1821176 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/crystal_green.png</albedo_map>
+              <roughness>.32</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_crystal_cyan">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_cave_crystal_formations/meshes/crystal_cyan.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <emissive>0.1581176 0.3091765 0.3077647 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/crystal_cyan.png</albedo_map>
+              <roughness>.32</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_crystal_gold">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_cave_crystal_formations/meshes/crystal_gold.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <emissive>0.3134118 0.2992941 0.1750588 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/crystal_gold.png</albedo_map>
+              <roughness>.32</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="v_crystal_white">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_sandral_v1_cave_crystal_formations/meshes/crystal_white.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.12 0.12 0.12 1</specular>
+          <emissive>0.2611765 0.3176471 0.2894118 1</emissive>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_sandral_v1_materials/materials/textures/crystal_white.png</albedo_map>
+              <roughness>.32</roughness>
+              <metalness>0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <collision name="collision_0">
+        <pose>99.96 54.18 0.5043608 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.0</radius>
+            <length>1.3</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="collision_1">
+        <pose>108.78 57.12 0.3692041 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.0</radius>
+            <length>1.3</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="collision_2">
+        <pose>119.7 55.86 0.2702027 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.0</radius>
+            <length>1.3</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="collision_3">
+        <pose>132.72 58.8 0.2793254 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.0</radius>
+            <length>1.3</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="collision_4">
+        <pose>141.12 55.44 0.3810728 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.0</radius>
+            <length>1.3</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="collision_5">
+        <pose>141.96 42.84 0.2855392 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.0</radius>
+            <length>1.3</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="collision_6">
+        <pose>131.88 39.9 0.4899092 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.0</radius>
+            <length>1.3</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="collision_7">
+        <pose>120.54 42.84 0.5843743 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.0</radius>
+            <length>1.3</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="collision_8">
+        <pose>91.98 46.62 0.4094613 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.0</radius>
+            <length>1.3</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="collision_9">
+        <pose>75.18 28.98 0.491149 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.0</radius>
+            <length>1.3</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="collision_10">
+        <pose>22.26 18.06 0.8562066 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.0</radius>
+            <length>1.3</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="collision_11">
+        <pose>111.72 45.78 0.5129943 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.0</radius>
+            <length>1.3</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="collision_12">
+        <pose>136.92 39.06 0.3850023 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.0</radius>
+            <length>1.3</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="collision_13">
+        <pose>126 59.22 0.2145304 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.0</radius>
+            <length>1.3</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="collision_14">
+        <pose>145.74 48.3 0.2990211 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.0</radius>
+            <length>1.3</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="collision_15">
+        <pose>128.52 41.16 0.5387289 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.0</radius>
+            <length>1.3</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="collision_16">
+        <pose>83.16 32.76 0.3488297 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.0</radius>
+            <length>1.3</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="collision_17">
+        <pose>50.82 24.78 0.6078841 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>1.0</radius>
+            <length>1.3</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <light name="light_0" type="point">
+        <pose>99.96 54.18 1.654361 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4666667 0.8823529 0.5058824 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.55</intensity>
+        <attenuation>
+          <range>7.5</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_1" type="point">
+        <pose>108.78 57.12 1.519204 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4392157 0.8588235 0.854902 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.55</intensity>
+        <attenuation>
+          <range>7.5</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_2" type="point">
+        <pose>119.7 55.86 1.420203 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.8705882 0.8313725 0.4862745 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.55</intensity>
+        <attenuation>
+          <range>7.5</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_3" type="point">
+        <pose>132.72 58.8 1.429325 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.7254902 0.8823529 0.8039216 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.55</intensity>
+        <attenuation>
+          <range>7.5</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_4" type="point">
+        <pose>141.12 55.44 1.531073 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4666667 0.8823529 0.5058824 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.55</intensity>
+        <attenuation>
+          <range>7.5</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_5" type="point">
+        <pose>141.96 42.84 1.435539 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.4392157 0.8588235 0.854902 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.55</intensity>
+        <attenuation>
+          <range>7.5</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_6" type="point">
+        <pose>131.88 39.9 1.639909 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.8705882 0.8313725 0.4862745 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.55</intensity>
+        <attenuation>
+          <range>7.5</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+      <light name="light_7" type="point">
+        <pose>120.54 42.84 1.734374 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <diffuse>0.7254902 0.8823529 0.8039216 1</diffuse>
+        <specular>.12 .12 .12 1</specular>
+        <intensity>0.55</intensity>
+        <attenuation>
+          <range>7.5</range>
+          <constant>.6</constant>
+          <linear>.06</linear>
+          <quadratic>.012</quadratic>
+        </attenuation>
+      </light>
+    </link>
+  </model>
+</sdf>
