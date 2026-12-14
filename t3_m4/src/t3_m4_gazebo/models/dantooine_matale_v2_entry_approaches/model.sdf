@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <model name="dantooine_matale_v2_entry_approaches">
+    <static>true</static>
+    <link name="structure">
+      <visual name="v_marble">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_matale_v2_entry_approaches/meshes/marble.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.74902 0.694118 0.576471 1</ambient>
+          <diffuse>0.74902 0.694118 0.576471 1</diffuse>
+          <specular>0.15 0.15 0.15 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://dantooine_matale_v2_materials/materials/textures/marble_albedo.png</albedo_map>
+              <metalness>0.04</metalness>
+              <roughness>0.52</roughness>
+              <normal_map>model://dantooine_matale_v2_materials/materials/textures/marble_normal.png</normal_map>
+              <roughness_map>model://dantooine_matale_v2_materials/materials/textures/marble_roughness.png</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <collision name="ramp_marble">
+        <geometry>
+          <mesh>
+            <uri>model://dantooine_matale_v2_entry_approaches/meshes/marble.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>

@@ -924,16 +924,6 @@
       <pose>250.105 -228.05 0 0 0 0</pose>
     </include>
     <include>
-      <uri>model://dantooine_matale_v1_estate_exterior</uri>
-      <name>dantooine_matale_v1_estate_exterior</name>
-      <pose>386.214 -259.802 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://dantooine_matale_v1_estate_grounds</uri>
-      <name>dantooine_matale_v1_estate_grounds</name>
-      <pose>367.035 -241.439 0 0 0 0</pose>
-    </include>
-    <include>
       <uri>model://dantooine_matale_v1_estate_security</uri>
       <name>dantooine_matale_v1_estate_security</name>
       <pose>367.269 -241.673 0 0 0 0</pose>
@@ -962,6 +952,81 @@
       <uri>model://dantooine_matale_v1_grass_tufts</uri>
       <name>dantooine_matale_v1_grass_tufts</name>
       <pose>398.74 -257.72 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_v2_reception</uri>
+      <name>dantooine_matale_v2_reception</name>
+      <pose>359.188 -259.061 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_v2_central_gallery</uri>
+      <name>dantooine_matale_v2_central_gallery</name>
+      <pose>379.841 -261.641 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_v2_family_study</uri>
+      <name>dantooine_matale_v2_family_study</name>
+      <pose>380.701 -264.619 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_v2_north_alcove</uri>
+      <name>dantooine_matale_v2_north_alcove</name>
+      <pose>380.554 -253.772 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_v2_private_room</uri>
+      <name>dantooine_matale_v2_private_room</name>
+      <pose>389.524 -254.965 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_v2_infirmary</uri>
+      <name>dantooine_matale_v2_infirmary</name>
+      <pose>385.635 -238.977 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_v2_vault</uri>
+      <name>dantooine_matale_v2_vault</name>
+      <pose>391.897 -235.723 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_v2_droid_workshop</uri>
+      <name>dantooine_matale_v2_droid_workshop</name>
+      <pose>401.472 -246.965 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_v2_garage</uri>
+      <name>dantooine_matale_v2_garage</name>
+      <pose>404.153 -261.377 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_v2_service_control</uri>
+      <name>dantooine_matale_v2_service_control</name>
+      <pose>393.367 -268.077 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_v2_service_storage</uri>
+      <name>dantooine_matale_v2_service_storage</name>
+      <pose>401.567 -275.924 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_v2_south_guest</uri>
+      <name>dantooine_matale_v2_south_guest</name>
+      <pose>374.524 -282.255 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_v2_south_utility</uri>
+      <name>dantooine_matale_v2_south_utility</name>
+      <pose>380.635 -279.663 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_v2_south_suite</uri>
+      <name>dantooine_matale_v2_south_suite</name>
+      <pose>392.635 -282.958 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://dantooine_matale_v2_entry_approaches</uri>
+      <name>dantooine_matale_v2_entry_approaches</name>
+      <pose>386.177 -247.952 0 0 0 0</pose>
     </include>
   </world>
 </sdf>
