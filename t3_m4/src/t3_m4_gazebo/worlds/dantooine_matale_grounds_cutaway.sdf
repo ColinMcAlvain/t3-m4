@@ -1028,5 +1028,10 @@
       <name>dantooine_matale_v2_entry_approaches</name>
       <pose>386.177 -247.952 0 0 0 0</pose>
     </include>
+    <include>
+      <uri>model://dantooine_matale_v3_exterior_facade</uri>
+      <name>dantooine_matale_v3_exterior_facade</name>
+      <pose>384.1 -258.275 0 0 0 0</pose>
+    </include>
   </world>
 </sdf>
