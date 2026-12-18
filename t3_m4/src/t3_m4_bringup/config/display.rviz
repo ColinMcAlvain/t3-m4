@@ -22,6 +22,7 @@ Panels:
         - /CameraInfo2
         - /ParticleCloud1
         - /PointCloud21
+        - /Polygon3
       Splitter Ratio: 0.5
     Tree Height: 695
   - Class: rviz_common/Selection
@@ -519,6 +520,19 @@ Visualization Manager:
       Use Fixed Frame: true
       Use rainbow: true
       Value: true
+    - Alpha: 1
+      Class: rviz_default_plugins/Polygon
+      Color: 25; 255; 0
+      Enabled: true
+      Name: Polygon
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        Filter size: 10
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /local_costmap/published_footprint
+      Value: true
   Enabled: true
   Global Options:
     Background Color: 48; 48; 48
@@ -565,25 +579,25 @@ Visualization Manager:
   Views:
     Current:
       Class: rviz_default_plugins/Orbit
-      Distance: 13.801276206970215
+      Distance: 5.474826335906982
       Enable Stereo Rendering:
         Stereo Eye Separation: 0.05999999865889549
         Stereo Focal Distance: 1
         Swap Stereo Eyes: false
         Value: false
       Focal Point:
-        X: 0.2645193934440613
-        Y: 0.7826780676841736
-        Z: 1.1068874597549438
+        X: 0.5132953524589539
+        Y: -1.1737709045410156
+        Z: 2.063749313354492
       Focal Shape Fixed Size: true
       Focal Shape Size: 0.05000000074505806
       Invert Z Axis: false
       Name: Current View
       Near Clip Distance: 0.009999999776482582
-      Pitch: 0.3247966468334198
+      Pitch: 0.524797260761261
       Target Frame: <Fixed Frame>
       Value: Orbit (rviz)
-      Yaw: 3.510352849960327
+      Yaw: 4.297199249267578
     Saved: ~
 Window Geometry:
   Camera:

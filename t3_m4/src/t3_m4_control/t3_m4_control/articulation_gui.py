@@ -124,8 +124,20 @@ class ArticulationNode(Node):
                 raise ValueError('Controller joint lists do not match the robot description')
             if not set(self.wheel_joints) <= self.continuous_joints:
                 raise ValueError('Wheel controller contains a non-continuous joint')
-            self.max_drive_speed = min(self.limits[name][2] * self.wheel_radii[side]
-                                       for side, names in self.wheel_groups.items() for name in names)
+            wheel_speed_limit = min(self.limits[name][2] * self.wheel_radii[side]
+                                    for side, names in self.wheel_groups.items() for name in names)
+            # Use the tighter of the physical joint limits and the configured
+            # chassis limits. A single slider scales both translational and yaw
+            # commands, and mixed commands are normalized in wheel space.
+            self.max_drive_speed = min(wheel_speed_limit,
+                                       float(drive['linear.x.max_velocity']),
+                                       -float(drive['linear.x.min_velocity']))
+            self.max_turn_speed = min(2.0 * wheel_speed_limit / self.wheel_separation,
+                                      float(drive['angular.z.max_velocity']),
+                                      -float(drive['angular.z.min_velocity']))
+            if not all(math.isfinite(value) and value > 0.0 for value in
+                       (self.max_drive_speed, self.max_turn_speed)):
+                raise ValueError('Invalid configured drive velocity limits')
             self.positions = {name: self.positions[name] for name in self.position_joints}
             self.feedback_positions = {}
             self.feedback_velocities = {}
@@ -440,11 +452,13 @@ class SimulationArticulationGUI(ArticulationGUI):
         self.last_feedback_display = 0.0
         self.targets = {name: self.clamp(name, value, node) for name, value in node.positions.items()}
         super().__init__(root, node)
-        self.drive_direction = None
+        self.drive_axes = (0.0, 0.0)
+        self.drive_keys = set()
+        self.key_release_jobs = {}
+        self.mouse_driving = False
         self.wheel_groups = node.wheel_groups
         self.last_drive_send = 0.0
         self.last_drive_sim_time = None
-        self.ramped_drive_command = (0.0, 0.0)
         self.feedback_status = tk.StringVar(value='Connected to simulated hardware')
         ttk.Label(root, textvariable=self.feedback_status).pack(padx=8, pady=4)
         self.add_drive_tab()
@@ -475,77 +489,198 @@ class SimulationArticulationGUI(ArticulationGUI):
                    and abs(self.node.feedback_velocities.get(name, float('inf'))) <= 0.1
                    for name, target in goals.items())
 
+    DRIVE_KEYS = {'w': (1, 0), 's': (-1, 0),
+                  'a': (0, 1), 'd': (0, -1)}
+    JOYSTICK_CENTER = 100
+    JOYSTICK_RADIUS = 80
+
     def add_drive_tab(self):
         frame = ttk.Frame(self.tabs, padding=12)
         self.tabs.add(frame, text='Drive')
+        self.drive_tab = frame
         maximum = self.node.max_drive_speed
         self.drive_speed = tk.DoubleVar(value=min(0.2, maximum))
         self.drive_status = tk.StringVar(value='Stopped')
         self.drive_feedback = tk.StringVar(value='Waiting for wheel feedback')
-        ttk.Label(frame, text='Click a direction to move. Stop or Esc to stop.').grid(
-            row=0, column=0, columnspan=3, pady=(4, 10))
-        tk.Scale(frame, label='Drive speed (m/s; turn uses equivalent rim speed)', orient='horizontal',
+        ttk.Label(frame, text='Hold and drag joystick, or hold W/A/S/D together. Release or Esc to stop.').grid(
+            row=0, column=0, pady=(4, 10))
+        tk.Scale(frame, label='Drive speed limit (m/s)', orient='horizontal',
                  from_=0.0, to=maximum, resolution=0.02, length=300,
-                 variable=self.drive_speed).grid(row=1, column=0, columnspan=3, sticky='ew', pady=6)
-        for label, direction, row, column in (
-                ('Forward', 'forward', 2, 1), ('Left', 'left', 3, 0),
-                ('Right', 'right', 3, 2), ('Reverse', 'reverse', 4, 1)):
-            button = ttk.Button(frame, text=label,
-                                command=lambda d=direction: self.begin_drive(d))
-            button.grid(row=row, column=column, sticky='ew', padx=4, pady=4, ipady=6)
+                 variable=self.drive_speed).grid(row=1, column=0, sticky='ew', pady=6)
+
+        c = self.JOYSTICK_CENTER
+        r = self.JOYSTICK_RADIUS
+        self.joystick = tk.Canvas(frame, width=2 * c, height=2 * c,
+                                  highlightthickness=1, takefocus=True)
+        self.joystick.grid(row=2, column=0, pady=4)
+        self.joystick.create_oval(c-r, c-r, c+r, c+r, outline='#777777', width=2)
+        self.joystick.create_line(c-r, c, c+r, c, fill='#aaaaaa')
+        self.joystick.create_line(c, c-r, c, c+r, fill='#aaaaaa')
+        self.joystick.create_text(c, 9, text='W')
+        self.joystick.create_text(c, 2*c-9, text='S')
+        self.joystick.create_text(9, c, text='A')
+        self.joystick.create_text(2*c-9, c, text='D')
+        self.joystick_knob = self.joystick.create_oval(c-10, c-10, c+10, c+10,
+                                                       fill='#3879b9', outline='')
+        self.joystick.bind('<ButtonPress-1>', self.on_joystick_press)
+        self.joystick.bind('<B1-Motion>', self.on_joystick_motion)
+        self.joystick.bind('<ButtonRelease-1>', self.on_joystick_release)
+
         ttk.Button(frame, text='Stop', command=self.stop_drive).grid(
-            row=3, column=1, sticky='ew', padx=4, pady=4, ipady=6)
-        ttk.Label(frame, textvariable=self.drive_status).grid(row=5, column=0, columnspan=3, pady=8)
-        ttk.Label(frame, textvariable=self.drive_feedback).grid(row=6, column=0, columnspan=3, pady=4)
-        for column in range(3):
-            frame.columnconfigure(column, weight=1)
+            row=3, column=0, sticky='ew', padx=4, pady=4, ipady=6)
+        ttk.Label(frame, textvariable=self.drive_status).grid(row=4, column=0, pady=8)
+        ttk.Label(frame, textvariable=self.drive_feedback).grid(row=5, column=0, pady=4)
+        frame.columnconfigure(0, weight=1)
         self.root.bind('<Escape>', lambda event: self.stop_drive(), add='+')
+        self.root.bind('<KeyPress>', self.on_drive_key_press, add='+')
+        self.root.bind('<KeyRelease>', self.on_drive_key_release, add='+')
+        self.root.bind('<FocusOut>', self.on_drive_focus_out, add='+')
         self.tabs.bind('<<NotebookTabChanged>>', self.on_drive_tab_changed, add='+')
-        self.drive_tab = frame
+
+    def drive_active(self):
+        return self.mouse_driving or bool(self.drive_keys)
 
     def drive_target(self):
         speed = min(self.node.max_drive_speed, max(0.0, self.drive_speed.get()))
-        angular = 2.0 * speed / self.node.wheel_separation
-        return {
-            None: (0.0, 0.0),
-            'forward': (speed, 0.0),
-            'reverse': (-speed, 0.0),
-            'left': (0.0, angular),
-            'right': (0.0, -angular),
-        }[self.drive_direction]
+        forward, turn = self.drive_axes
+        linear = speed * forward
+        angular = self.node.max_turn_speed * (speed / self.node.max_drive_speed) * turn
+        # Differential-drive rim velocities are v +/- w*b/2.
+        # Normalize both axes together to preserve curvature and avoid
+        # exceeding the selected speed limit on either side.
+        demand = abs(linear) + abs(angular) * self.node.wheel_separation / 2.0
+        if demand > speed:
+            factor = speed / demand
+            linear *= factor
+            angular *= factor
+        return linear, angular
 
     def drive_ready(self):
         last = self.node.last_feedback_wall
         return (self.node.ready() and last is not None and
                 time.monotonic() - last <= 1.0)
 
-    def begin_drive(self, direction):
+    def can_begin_drive(self):
+        if self.tabs.select() != str(self.drive_tab):
+            return False
         if not self.drive_ready():
             self.stop_drive()
             self.drive_status.set('Drive unavailable: waiting for feedback')
-            return
-        if self.drive_direction == direction:
-            return
-        if self.drive_direction is None:
+            return False
+        if not self.drive_active():
             self.last_drive_sim_time = self.node.get_clock().now().nanoseconds / 1e9
-        self.drive_direction = direction
+        return True
+
+    def set_drive_axes(self, forward, turn):
+        magnitude = math.hypot(forward, turn)
+        if magnitude > 1.0:
+            forward /= magnitude
+            turn /= magnitude
+        self.drive_axes = (forward, turn)
+        self.draw_joystick()
         self.update_drive(force=True)
 
+    def draw_joystick(self):
+        forward, turn = self.drive_axes
+        c = self.JOYSTICK_CENTER
+        r = self.JOYSTICK_RADIUS
+        x, y = c - turn*r, c - forward*r
+        self.joystick.coords(self.joystick_knob, x-10, y-10, x+10, y+10)
+
+    def on_joystick_press(self, event):
+        if not self.can_begin_drive():
+            return 'break'
+        self.clear_drive_keys()
+        self.mouse_driving = True
+        self.joystick.focus_set()
+        self.on_joystick_motion(event)
+        return 'break'
+
+    def on_joystick_motion(self, event):
+        if self.mouse_driving:
+            c = self.JOYSTICK_CENTER
+            r = self.JOYSTICK_RADIUS
+            self.set_drive_axes((c - event.y) / r, (c - event.x) / r)
+        return 'break'
+
+    def on_joystick_release(self, event):
+        if self.mouse_driving:
+            self.stop_drive()
+        return 'break'
+
+    def clear_drive_keys(self):
+        for job in self.key_release_jobs.values():
+            self.root.after_cancel(job)
+        self.key_release_jobs.clear()
+        self.drive_keys.clear()
+
+    def update_key_axes(self):
+        forward = sum(self.DRIVE_KEYS[key][0] for key in self.drive_keys)
+        turn = sum(self.DRIVE_KEYS[key][1] for key in self.drive_keys)
+        self.set_drive_axes(forward, turn)
+
+    def on_drive_key_press(self, event):
+        key = event.keysym.lower()
+        if key not in self.DRIVE_KEYS or self.tabs.select() != str(self.drive_tab):
+            return
+        if self.mouse_driving:
+            return 'break'
+        job = self.key_release_jobs.pop(key, None)
+        if job is not None:
+            self.root.after_cancel(job)
+        if key in self.drive_keys:
+            return 'break'
+        if self.can_begin_drive():
+            self.drive_keys.add(key)
+            self.update_key_axes()
+        return 'break'
+
+    def on_drive_key_release(self, event):
+        key = event.keysym.lower()
+        if key not in self.drive_keys:
+            return
+        job = self.key_release_jobs.pop(key, None)
+        if job is not None:
+            self.root.after_cancel(job)
+        # X11 key autorepeat can emit synthetic release/press pairs.
+        # Defer release briefly so the following repeated press cancels it.
+        self.key_release_jobs[key] = self.root.after(
+            25, lambda k=key: self.finish_key_release(k))
+        return 'break'
+
+    def finish_key_release(self, key):
+        self.key_release_jobs.pop(key, None)
+        self.drive_keys.discard(key)
+        if self.drive_keys:
+            self.update_key_axes()
+        else:
+            self.stop_drive()
+
     def stop_drive(self):
-        self.drive_direction = None
-        self.ramped_drive_command = (0.0, 0.0)
+        self.mouse_driving = False
+        self.clear_drive_keys()
+        self.drive_axes = (0.0, 0.0)
+        self.draw_joystick()
         self.last_drive_sim_time = None
         if self.node.stop_base():
-            self.drive_status.set('Stopped')
+            self.drive_status.set('Stop commanded')
         else:
             self.drive_status.set('Drive unavailable: controller disconnected')
 
+    def on_drive_focus_out(self, event):
+        # Focus changes between widgets are not loss of application focus.
+        self.root.after_idle(self.check_drive_focus)
+
+    def check_drive_focus(self):
+        if self.drive_active() and self.root.focus_displayof() is None:
+            self.stop_drive()
+
     def on_drive_tab_changed(self, event):
-        if self.drive_direction is not None and self.tabs.select() != str(self.drive_tab):
+        if self.drive_active() and self.tabs.select() != str(self.drive_tab):
             self.stop_drive()
 
     def update_drive(self, force=False):
-        if self.drive_direction is None:
+        if not self.drive_active():
             return
         if not self.drive_ready():
             self.stop_drive()
@@ -555,29 +690,17 @@ class SimulationArticulationGUI(ArticulationGUI):
         if not force and now - self.last_drive_send < 0.1:
             return
         sim_time = self.node.get_clock().now().nanoseconds / 1e9
-        previous = self.last_drive_sim_time
-        if previous is not None and sim_time < previous:
+        if self.last_drive_sim_time is not None and sim_time < self.last_drive_sim_time:
             self.stop_drive()
             self.drive_status.set('Drive stopped: simulation clock reset')
             return
         self.last_drive_sim_time = sim_time
-        dt = 0.0 if previous is None else min(0.25, max(0.0, sim_time - previous))
-        target = self.drive_target()
-        linear, angular = self.ramped_drive_command
-        linear_step = 12.5 * min(self.node.wheel_radii.values()) * dt
-        angular_step = 2.0 * linear_step / self.node.wheel_separation
-        next_linear = linear + min(linear_step, max(-linear_step, target[0] - linear))
-        next_angular = angular + min(angular_step, max(-angular_step, target[1] - angular))
-        demand = abs(next_linear) + abs(next_angular) * self.node.wheel_separation / 2.0
-        if demand > self.node.max_drive_speed:
-            scale = self.node.max_drive_speed / demand
-            next_linear *= scale
-            next_angular *= scale
-        if self.node.send_drive_velocity(next_linear, next_angular):
-            self.ramped_drive_command = (next_linear, next_angular)
+        linear, angular = self.drive_target()
+        # Let diff_drive_controller apply acceleration/deceleration limits,
+        # so manual and autonomous commands share the same final limiter.
+        if self.node.send_drive_velocity(linear, angular):
             self.last_drive_send = now
-            self.drive_status.set(f'{self.drive_direction.capitalize()} | Target: '
-                                  f'{target[0]:.2f} m/s, {target[1]:.2f} rad/s')
+            self.drive_status.set(f'Target: {linear:.2f} m/s, {angular:.2f} rad/s')
         else:
             self.stop_drive()
 
